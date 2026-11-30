@@ -1,0 +1,19 @@
+{
+  "id": "plain-panel",
+  "name": "Plain panel",
+  "kind": "panel",
+  "size": { "lengthMm": 100, "widthMm": 60 },
+  "panels": {
+    "top": {
+      "outline": { "shape": "rectangle", "cornerRadiusMm": 3 },
+      "holes": [
+        { "x": -44, "y": -24 },
+        { "x": 44, "y": -24 },
+        { "x": -44, "y": 24 },
+        { "x": 44, "y": 24 }
+      ],
+      "parts": []
+    }
+  },
+  "screwSize": "M3"
+}

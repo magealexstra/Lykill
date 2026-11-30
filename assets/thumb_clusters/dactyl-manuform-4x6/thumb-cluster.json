@@ -1,0 +1,29 @@
+{
+  "id": "dactyl-manuform-4x6",
+  "builtIn": true,
+  "name": "Dactyl Manuform 4X6",
+  "hands": {
+    "left": {
+      "primaryKeyId": "L_M3C5",
+      "keys": [
+        {"keyId": "L_M3C5", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1.5, "legend": "Space"},
+        {"keyId": "L_M3C4", "position": [-19.924218, -4.915425, -2.205478], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1.5, "legend": "Raise"},
+        {"keyId": "L_M4C5", "position": [23.021917, -7.468599, -0.153231], "rotationDeg": -27.042456, "tiltXDeg": 8.438835, "tiltYDeg": 9.129644, "unitWidth": 1, "unitHeight": 1, "legend": "Home"},
+        {"keyId": "L_M4C3", "position": [35.413095, -25.424058, -4.364572], "rotationDeg": -36.954839, "tiltXDeg": 3.517508, "tiltYDeg": 10.984023, "unitWidth": 1, "unitHeight": 1, "legend": "`"},
+        {"keyId": "L_M4C4", "position": [6.136503, -26.784085, -5.128511], "rotationDeg": -33.745326, "tiltXDeg": -0.174995, "tiltYDeg": 9.607953, "unitWidth": 1, "unitHeight": 1, "legend": "Tab"},
+        {"keyId": "L_M4C2", "position": [21.635237, -40.936888, -9.601856], "rotationDeg": -38.902427, "tiltXDeg": -7.705726, "tiltYDeg": 9.231164, "unitWidth": 1, "unitHeight": 1, "legend": "Bksp"}
+      ]
+    },
+    "right": {
+      "primaryKeyId": "R_M8C0",
+      "keys": [
+        {"keyId": "R_M9C2", "position": [-35.413095, -25.424058, -4.364572], "rotationDeg": 36.954839, "tiltXDeg": 3.517508, "tiltYDeg": -10.984023, "unitWidth": 1, "unitHeight": 1, "legend": "Super"},
+        {"keyId": "R_M9C0", "position": [-23.021917, -7.468599, -0.153231], "rotationDeg": 27.042456, "tiltXDeg": 8.438835, "tiltYDeg": -9.129644, "unitWidth": 1, "unitHeight": 1, "legend": "End"},
+        {"keyId": "R_M9C3", "position": [-21.635237, -40.936888, -9.601856], "rotationDeg": 38.902427, "tiltXDeg": -7.705726, "tiltYDeg": -9.231164, "unitWidth": 1, "unitHeight": 1, "legend": "Alt"},
+        {"keyId": "R_M9C1", "position": [-6.136503, -26.784085, -5.128511], "rotationDeg": 33.745326, "tiltXDeg": -0.174995, "tiltYDeg": -9.607953, "unitWidth": 1, "unitHeight": 1, "legend": "Del"},
+        {"keyId": "R_M8C0", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1.5, "legend": "Enter"},
+        {"keyId": "R_M8C1", "position": [19.924218, -4.915425, -2.205478], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1.5, "legend": "Lower"}
+      ]
+    }
+  }
+}

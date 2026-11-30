@@ -1,0 +1,367 @@
+{
+  "name": "nice!nano v2 (nRF52840 BLE)",
+  "category": "microcontrollers",
+  "sub_category": "nice_nano",
+  "processor": "nRF52840 (32-bit ARM Cortex-M4F)",
+  "footprint_type": "24_pin_dip_pro_micro",
+  "pcb_width_x_mm": 17.78,
+  "pcb_length_y_mm": 33.02,
+  "pcb_thickness_mm": 1.6,
+  "pin_count": 24,
+  "pin_pitch_mm": 2.54,
+  "row_spacing_mm": 15.24,
+  "pin_hole_diameter_mm": 1.02,
+  "pad_diameter_mm": 1.6,
+  "edge_offset_x_mm": 1.27,
+  "edge_offset_y_mm": 2.54,
+  "pinHolesMm": [
+    [
+      -7.62,
+      -15.24
+    ],
+    [
+      7.62,
+      -15.24
+    ],
+    [
+      -7.62,
+      -12.7
+    ],
+    [
+      7.62,
+      -12.7
+    ],
+    [
+      -7.62,
+      -10.16
+    ],
+    [
+      7.62,
+      -10.16
+    ],
+    [
+      -7.62,
+      -7.62
+    ],
+    [
+      7.62,
+      -7.62
+    ],
+    [
+      -7.62,
+      -5.08
+    ],
+    [
+      7.62,
+      -5.08
+    ],
+    [
+      -7.62,
+      -2.54
+    ],
+    [
+      7.62,
+      -2.54
+    ],
+    [
+      -7.62,
+      -0.0
+    ],
+    [
+      7.62,
+      -0.0
+    ],
+    [
+      -7.62,
+      2.54
+    ],
+    [
+      7.62,
+      2.54
+    ],
+    [
+      -7.62,
+      5.08
+    ],
+    [
+      7.62,
+      5.08
+    ],
+    [
+      -7.62,
+      7.62
+    ],
+    [
+      7.62,
+      7.62
+    ],
+    [
+      -7.62,
+      10.16
+    ],
+    [
+      7.62,
+      10.16
+    ],
+    [
+      -7.62,
+      12.7
+    ],
+    [
+      7.62,
+      12.7
+    ]
+  ],
+  "componentHeightMm": 2.71,
+  "portProfiles": {
+    "usb-c": {
+      "shape": "rect",
+      "sizeMm": [
+        12.35,
+        6.5
+      ],
+      "cornerMm": 1.5,
+      "clearanceMm": 0.4,
+      "source": "the USB Type-C plug's overmold at the USB-IF maximum (12.35 wide, 6.5 tall), the hole one shape the whole way through; the r 1.5 corners and the 0.4 mm clearance a side are Mage's: the hole as cut 13.15 x 7.3, corners r 1.9"
+    }
+  },
+  "ports": [
+    {
+      "name": "USB-C",
+      "profile": "usb-c",
+      "faceCentreMm": [
+        0.0,
+        17.649,
+        1.6
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "widthAxis": [
+        1,
+        0,
+        0
+      ],
+      "holeStartBehindFaceMm": 3.9,
+      "shellMm": [
+        8.94,
+        3.16
+      ],
+      "source": {
+        "frame": "the MCU's board frame (its model's: x across, y along with the port at +y, z up from the board's underside)",
+        "faceCentreMm": "read off nicenano.glb with trimesh: the receptacle's front face is the model's +y extent, y 17.649; its shell runs z 0.02 to 3.18 (centre 1.6) and x -4.46 to 4.46 on the centre line",
+        "shellMm": "the receptacle's shell as the model has it, 8.94 wide x 3.16 tall (the part's own size, not cut to)",
+        "holeStartBehindFaceMm": "the mount's end plate (nice-nano_mount_NV1.glb) runs z -22.0 to -18.5 round its USB-C window, 3.5 behind the face; 0.4 mm more, the nozzle's width, so nothing of it is left behind the hole's start"
+      }
+    }
+  ],
+  "box": {
+    "planMm": {
+      "min": [
+        -8.89,
+        -16.51
+      ],
+      "max": [
+        8.89,
+        18.223
+      ]
+    },
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "planMm: the plan of promicro.glb (x across, y along with the port at +y) in its model frame, read with trimesh 2026-10-14; clearanceMm: the MCU box by rule, per face of its outline: 0 mm below its board (flush with its underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its port side, nothing over its tallest component, the real body (Mage 2026-10-17; componentHeightMm over the board's top face, pcb_thickness_mm over its underside)"
+  },
+  "part": {
+    "kind": "mcu",
+    "kindName": "MCU",
+    "categories": [
+      "microcontrollers"
+    ],
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "faced": "double",
+    "landing": "back",
+    "modelFrame": "board",
+    "mount": {
+      "file": "nice-nano_mount_NV1.glb",
+      "boxMm": {
+        "min": [
+          -12.0,
+          0.0,
+          -22.0
+        ],
+        "max": [
+          12.0,
+          10.0,
+          19.24
+        ]
+      },
+      "boardSeatYMm": 2.0,
+      "faceEnd": "lowZ",
+      "openings": [
+        {
+          "name": "USB-C",
+          "shape": "rect",
+          "sizeMm": [
+            15.0,
+            7.0
+          ],
+          "centreMm": [
+            0.0,
+            4.5
+          ],
+          "frame": "the end face: x across, y up from the mount floor"
+        }
+      ],
+      "bodyBoxMm": {
+        "min": [
+          -12.0,
+          0.0,
+          -22.0
+        ],
+        "max": [
+          12.0,
+          10.0,
+          19.24
+        ]
+      },
+      "bodyBoxNote": "the mount encloses the part on its seat: the keep-out is the mount box itself",
+      "arms": [
+        {
+          "name": "pad-nx-1",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "centreMm": [
+            -12.0,
+            1.75,
+            -9.0
+          ],
+          "rectMm": [
+            3.0,
+            6.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 18.0,
+          "shellOffsetMm": -11.0
+        },
+        {
+          "name": "pad-nx-2",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "centreMm": [
+            -12.0,
+            1.75,
+            9.0
+          ],
+          "rectMm": [
+            3.0,
+            6.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 18.0,
+          "shellOffsetMm": -11.0
+        },
+        {
+          "name": "pad-px-1",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "centreMm": [
+            12.0,
+            1.75,
+            -9.0
+          ],
+          "rectMm": [
+            3.0,
+            6.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 18.0,
+          "shellOffsetMm": 11.0
+        },
+        {
+          "name": "pad-px-2",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "centreMm": [
+            12.0,
+            1.75,
+            9.0
+          ],
+          "rectMm": [
+            3.0,
+            6.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 18.0,
+          "shellOffsetMm": 11.0
+        }
+      ],
+      "armsNote": "the arm roots: each a pad face of the mount in its own frame (the file axes), the engine builds the arm from it to the shell (shellOffsetMm: the plane the arm reaches, the body wall the pad stands 1 mm out of); the four side pads read off nice-nano_mount_NV1.glb (a 3 x 6 face at x -12 and at x 12, each side two, y 0.25 to 3.25, z -12 to -6 and 6 to 12, over the body wall at x -11 and 11); the model has no pad on its back end, which is one flat face at z 19.24 across the body, so there is no back arm root",
+      "band": {
+        "widthMm": 22.0,
+        "heightMm": 10.0,
+        "depthMm": 5.24,
+        "centreMm": [
+          0.0,
+          5.0
+        ],
+        "faceZMm": -22.0,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off nice-nano_mount_NV1.glb: the outer outline of the section just inside the end face, a 22 x 10 rectangle (area 220.0) at every z from -22.0 to -16.76 and broken up behind it"
+      }
+    },
+    "id": "nice_nano",
+    "label": "nice!nano v2 (nRF52840 BLE)",
+    "desc": "Wireless Bluetooth Low Energy controller in standard 24-pin Pro Micro footprint",
+    "model": "nicenano.glb",
+    "thumb": "nicenano.thumb.png",
+    "mcu": {
+      "architecture": "nRF52840 (32-bit ARM Cortex-M4F)",
+      "connectivity": "wireless",
+      "pinCount": 24,
+      "headerStandoffMm": 1.0,
+      "footprintNames": [
+        "nice!nano",
+        "nice_nano"
+      ],
+      "boardMm": [
+        17.78,
+        33.02
+      ],
+      "boardHeightMm": 3.2
+    }
+  }
+}

@@ -1,0 +1,384 @@
+/* Dynamic Design Tokens - Lykill Modular Theming Engine */
+/* Strictly zero emojis. B2B Winter Nordic Forest Palette & Vitni Action System Standard. */
+
+:root,
+[data-theme="winter-nordic"] {
+  /* Surfaces & Insets */
+  --nordic-void: #0A1118;
+  --nordic-void-rgb: 10 17 24;
+  --nordic-card: #141E26;
+  --nordic-card-rgb: 20 30 38;
+  --nordic-form: #0E161C;
+  --nordic-form-rgb: 14 22 28;
+  --nordic-forest-void: #152121;
+  --nordic-forest-void-rgb: 21 33 33;
+  --nordic-forest-surface: #182E2B;
+  --nordic-forest-surface-rgb: 24 46 43;
+  --nordic-pine: #2A3B4C;
+  --nordic-pine-rgb: 42 59 76;
+
+  /* Nordic Forest Green Spectrum */
+  --nordic-pine-green: #1E4D38;
+  --nordic-pine-green-rgb: 30 77 56;
+  --nordic-moss: #2D6B50;
+  --nordic-moss-rgb: 45 107 80;
+  --nordic-cobalt: #3B82F6;
+  --nordic-cobalt-rgb: 59 130 246;
+  --nordic-cobalt-deep: #2563EB;
+  --nordic-cobalt-deep-rgb: 37 99 235;
+  --nordic-eucalyptus: #4A6965;
+  --nordic-eucalyptus-rgb: 74 105 101;
+  --nordic-spruce: #577377;
+  --nordic-spruce-rgb: 87 115 119;
+  --nordic-sage: #22C55E;
+  --nordic-sage-rgb: 34 197 94;
+
+  /* Auxiliary Accents */
+  --nordic-waters: #88C0D0;
+  --nordic-waters-rgb: 136 192 208;
+  --nordic-blue: #3B82F6;
+  --nordic-blue-rgb: 59 130 246;
+  --nordic-aurora: #EAB308;
+  --nordic-aurora-rgb: 234 179 8;
+  --nordic-coral: #EF4444;
+  --nordic-coral-rgb: 239 68 68;
+  --nordic-amethyst: #A855F7;
+  --nordic-amethyst-rgb: 168 85 247;
+  --nordic-rust: #F97316;
+  --nordic-rust-rgb: 249 115 22;
+
+  /* Typography */
+  --nordic-pastel: #E6EDF0;
+  --nordic-pastel-rgb: 230 237 240;
+  --nordic-wool: #A3B1B8;
+  --nordic-wool-rgb: 163 177 184;
+  --nordic-text-dim: #4C566A;
+  --nordic-text-dim-rgb: 76 86 106;
+
+  /* Alpha-Tiered Border System */
+  --nordic-border-subtle: rgba(94, 129, 172, 0.15);
+  --nordic-border: rgba(94, 129, 172, 0.22);
+  --nordic-border-hover: rgba(94, 129, 172, 0.40);
+  --nordic-border-active: rgba(76, 120, 100, 0.50);
+  --nordic-border-focus: rgba(163, 190, 140, 0.70);
+
+  /* Vitni Semantic Action System */
+  --nordic-action-create: #4C7864;
+  --nordic-action-create-bg: rgba(76, 120, 100, 0.15);
+  --nordic-action-create-border: rgba(76, 120, 100, 0.45);
+  --nordic-action-create-glow: 0 0 10px rgba(76, 120, 100, 0.35);
+
+  --nordic-action-destruct: #BF616A;
+  --nordic-action-destruct-bg: rgba(191, 97, 106, 0.15);
+  --nordic-action-destruct-border: rgba(191, 97, 106, 0.40);
+  --nordic-action-destruct-glow: 0 0 10px rgba(191, 97, 106, 0.30);
+
+  /* The viewport's plus and trash sprites (AddButton, DeleteButton): the create green, and each sprite's hovered icon */
+  --nordic-sprite-create: #A3BE8C;
+  --nordic-sprite-create-ink: #0A1118;
+  --nordic-sprite-destruct-ink: #FFFFFF;
+
+  --nordic-action-info: #EBCB8B;
+  --nordic-action-info-bg: rgba(235, 203, 139, 0.15);
+  --nordic-action-info-border: rgba(235, 203, 139, 0.40);
+  --nordic-action-info-glow: 0 0 10px rgba(235, 203, 139, 0.25);
+
+  --nordic-action-hardware: #B48EAD;
+  --nordic-action-hardware-bg: rgba(180, 142, 173, 0.15);
+  --nordic-action-hardware-border: rgba(180, 142, 173, 0.40);
+  --nordic-action-hardware-glow: 0 0 10px rgba(180, 142, 173, 0.25);
+
+  /* Shadows and Glows */
+  --nordic-waters-30: rgba(136, 192, 208, 0.3);
+  --nordic-blue-20: rgba(94, 129, 172, 0.2);
+  --nordic-pine-20: rgba(76, 120, 100, 0.2);
+
+  /*
+   * The mobile d-pad navigator's bottom inset. `MobileDpadNavigator`
+   * sets this to its rendered height plus a 16 px gap while mounted (touch
+   * devices only) and clears it on unmount. The default here is the
+   * desktop/no-pad fallback so the bottom-left viewport control (`KeyboardCanvas`'s compass
+   * toggle) never needs a conditional for it -- its
+   * `marginBottom: var(--mobile-dpad-inset, 0px)` just resolves to zero. (The thickness
+   * HUD is a header popout and does not use it.)
+   *
+   * It is also the one shared value every phone scrolling panel reads as extra bottom padding
+   * (`pb-[calc(0.75rem+var(--mobile-dpad-inset,0px))]` on the studio tab content), so a page
+   * scrolls clear of the pad and of the phone's bar. The pad's own `bottom` (the safe-area inset, the live
+   * visual-viewport gap, or the 3vh floor) is inside the measured footprint.
+   */
+  --mobile-dpad-inset: 0px;
+}
+
+[data-theme="glacier-light"] {
+  --nordic-void: #C5C8CE;
+  --nordic-void-rgb: 197 200 206;
+  --nordic-card: #9EA0A3;
+  --nordic-card-rgb: 158 160 163;
+  --nordic-form: #8F9399;
+  --nordic-form-rgb: 143 147 153;
+  --nordic-forest-void: #A3ABA6;
+  --nordic-forest-void-rgb: 163 171 166;
+  --nordic-forest-surface: #97A8A2;
+  --nordic-forest-surface-rgb: 151 168 162;
+  --nordic-pine: #4C6F9C;
+  --nordic-pine-rgb: 76 111 156;
+
+  --nordic-pine-green: #2D6B50;
+  --nordic-pine-green-rgb: 45 107 80;
+  --nordic-moss: #225E43;
+  --nordic-moss-rgb: 34 94 67;
+  --nordic-cobalt: #2563EB;
+  --nordic-cobalt-rgb: 37 99 235;
+  --nordic-cobalt-deep: #1D4ED8;
+  --nordic-cobalt-deep-rgb: 29 78 216;
+  --nordic-eucalyptus: #3B6B5E;
+  --nordic-eucalyptus-rgb: 59 107 94;
+  --nordic-spruce: #395D69;
+  --nordic-spruce-rgb: 57 93 105;
+  --nordic-sage: #2D6B50;
+  --nordic-sage-rgb: 45 107 80;
+
+  --nordic-waters: #2A6F91;
+  --nordic-waters-rgb: 42 111 145;
+  --nordic-blue: #4C6F9C;
+  --nordic-blue-rgb: 76 111 156;
+  --nordic-aurora: #B56B24;
+  --nordic-aurora-rgb: 181 107 36;
+  --nordic-coral: #B93844;
+  --nordic-coral-rgb: 185 56 68;
+  --nordic-amethyst: #8C5383;
+  --nordic-amethyst-rgb: 140 83 131;
+  --nordic-rust: #B56042;
+  --nordic-rust-rgb: 181 96 66;
+
+  --nordic-pastel: #0F141C;
+  --nordic-pastel-rgb: 15 20 28;
+  --nordic-wool: #1E2634;
+  --nordic-wool-rgb: 30 38 52;
+  --nordic-text-dim: #2B364A;
+  --nordic-text-dim-rgb: 43 54 74;
+
+  --nordic-border-subtle: rgba(67, 78, 97, 0.12);
+  --nordic-border: rgba(67, 78, 97, 0.20);
+  --nordic-border-hover: rgba(67, 78, 97, 0.35);
+  --nordic-border-active: rgba(45, 107, 80, 0.45);
+  --nordic-border-focus: rgba(34, 94, 67, 0.70);
+
+  --nordic-action-create: #2D6B50;
+  --nordic-action-create-bg: rgba(45, 107, 80, 0.12);
+  --nordic-action-create-border: rgba(45, 107, 80, 0.40);
+  --nordic-action-create-glow: 0 0 10px rgba(45, 107, 80, 0.30);
+
+  --nordic-action-destruct: #B93844;
+  --nordic-action-destruct-bg: rgba(185, 56, 68, 0.12);
+  --nordic-action-destruct-border: rgba(185, 56, 68, 0.35);
+  --nordic-action-destruct-glow: 0 0 10px rgba(185, 56, 68, 0.25);
+
+  /* The viewport's plus and trash sprites (AddButton, DeleteButton): the create green, and each sprite's hovered icon */
+  --nordic-sprite-create: #2D6B50;
+  --nordic-sprite-create-ink: #FFFFFF;
+  --nordic-sprite-destruct-ink: #FFFFFF;
+
+  --nordic-action-info: #B56B24;
+  --nordic-action-info-bg: rgba(181, 107, 36, 0.12);
+  --nordic-action-info-border: rgba(181, 107, 36, 0.35);
+  --nordic-action-info-glow: 0 0 10px rgba(181, 107, 36, 0.20);
+
+  --nordic-action-hardware: #8C5383;
+  --nordic-action-hardware-bg: rgba(140, 83, 131, 0.12);
+  --nordic-action-hardware-border: rgba(140, 83, 131, 0.35);
+  --nordic-action-hardware-glow: 0 0 10px rgba(140, 83, 131, 0.20);
+
+  --nordic-waters-30: rgba(42, 111, 145, 0.25);
+  --nordic-blue-20: rgba(76, 111, 156, 0.2);
+  --nordic-pine-20: rgba(45, 107, 80, 0.2);
+}
+
+[data-theme="midnight-aurora"] {
+  --nordic-void: #04070A;
+  --nordic-void-rgb: 4 7 10;
+  --nordic-card: #0C121A;
+  --nordic-card-rgb: 12 18 26;
+  --nordic-form: #070B10;
+  --nordic-form-rgb: 7 11 16;
+  --nordic-forest-void: #0D1616;
+  --nordic-forest-void-rgb: 13 22 22;
+  --nordic-forest-surface: #101E1C;
+  --nordic-forest-surface-rgb: 16 30 28;
+  --nordic-pine: #1A2836;
+  --nordic-pine-rgb: 26 40 54;
+
+  --nordic-pine-green: #5B8C74;
+  --nordic-pine-green-rgb: 91 140 116;
+  --nordic-moss: #8FBCBB;
+  --nordic-moss-rgb: 143 188 187;
+  --nordic-cobalt: #3B82F6;
+  --nordic-cobalt-rgb: 59 130 246;
+  --nordic-cobalt-deep: #2563EB;
+  --nordic-cobalt-deep-rgb: 37 99 235;
+  --nordic-eucalyptus: #5E827B;
+  --nordic-eucalyptus-rgb: 94 130 123;
+  --nordic-spruce: #65888C;
+  --nordic-spruce-rgb: 101 136 140;
+  --nordic-sage: #8FBCBB;
+  --nordic-sage-rgb: 143 188 187;
+
+  --nordic-waters: #88C0D0;
+  --nordic-waters-rgb: 136 192 208;
+  --nordic-blue: #5E81AC;
+  --nordic-blue-rgb: 94 129 172;
+  --nordic-aurora: #B48EAD;
+  --nordic-aurora-rgb: 180 142 173;
+  --nordic-coral: #E06C75;
+  --nordic-coral-rgb: 224 108 117;
+  --nordic-amethyst: #C792EA;
+  --nordic-amethyst-rgb: 199 146 234;
+  --nordic-rust: #E58A6D;
+  --nordic-rust-rgb: 229 138 109;
+
+
+  --nordic-pastel: #F8FAFC;
+  --nordic-pastel-rgb: 248 250 252;
+  --nordic-wool: #94A7B5;
+  --nordic-wool-rgb: 148 167 181;
+  --nordic-text-dim: #4B5A68;
+  --nordic-text-dim-rgb: 75 90 104;
+
+  --nordic-border-subtle: rgba(136, 192, 208, 0.12);
+  --nordic-border: rgba(136, 192, 208, 0.20);
+  --nordic-border-hover: rgba(136, 192, 208, 0.35);
+  --nordic-border-active: rgba(91, 140, 116, 0.45);
+  --nordic-border-focus: rgba(143, 188, 187, 0.70);
+
+  --nordic-action-create: #5B8C74;
+  --nordic-action-create-bg: rgba(91, 140, 116, 0.15);
+  --nordic-action-create-border: rgba(91, 140, 116, 0.45);
+  --nordic-action-create-glow: 0 0 10px rgba(91, 140, 116, 0.35);
+
+  --nordic-action-destruct: #E06C75;
+  --nordic-action-destruct-bg: rgba(224, 108, 117, 0.15);
+  --nordic-action-destruct-border: rgba(224, 108, 117, 0.40);
+  --nordic-action-destruct-glow: 0 0 10px rgba(224, 108, 117, 0.30);
+
+  /* The viewport's plus and trash sprites (AddButton, DeleteButton): the create green, and each sprite's hovered icon */
+  --nordic-sprite-create: #A3BE8C;
+  --nordic-sprite-create-ink: #04070A;
+  --nordic-sprite-destruct-ink: #04070A;
+
+  --nordic-action-info: #EBCB8B;
+  --nordic-action-info-bg: rgba(235, 203, 139, 0.15);
+  --nordic-action-info-border: rgba(235, 203, 139, 0.40);
+  --nordic-action-info-glow: 0 0 10px rgba(235, 203, 139, 0.25);
+
+  --nordic-action-hardware: #C792EA;
+  --nordic-action-hardware-bg: rgba(199, 146, 234, 0.15);
+  --nordic-action-hardware-border: rgba(199, 146, 234, 0.40);
+  --nordic-action-hardware-glow: 0 0 10px rgba(199, 146, 234, 0.25);
+
+  --nordic-waters-30: rgba(136, 192, 208, 0.3);
+  --nordic-blue-20: rgba(94, 129, 172, 0.2);
+  --nordic-pine-20: rgba(91, 140, 116, 0.2);
+}
+
+/*
+ * The three axis colours, one source for everything that names an axis: the selection gizmo's handles, the
+ * viewport's axis compass, the part-info chart's columns and the nudge buttons. The dark theme's red, green and
+ * blue, bright enough to read on the viewport's fixed background and on the studio's dark cards; deliberately NOT
+ * theme-scoped, since the viewport's background never changes with the theme and the gizmo must match it in
+ * every theme. `ViewportAxisCompass.tsx` and `SelectionGizmo.view.tsx` read these via `getComputedStyle`.
+ */
+:root {
+  --axis-x: #EF4444;
+  --axis-y: #22C55E;
+  --axis-z: #3B82F6;
+}
+
+/*
+ * The switch and keycap palette (`RealisticSwitchAndKeycap.tsx`). Like the axis colours above, NOT theme-scoped: the
+ * viewport's background never changes with the app theme. `--key-deficit` is a clearance-deficit cap, a fault's
+ * colour, painted on the cap body and its emissive; `--key-deficit-legend` is the dark legend that stays readable on
+ * it (a white legend is never left on a saturated cap). `--key-legend` is the keycap legend text colour (always white,
+ * regardless of selection).
+ */
+:root {
+  --key-selected: #0369A1;
+  --key-selected-emissive: #075985;
+  --key-colliding: #DC2626;
+  --key-colliding-emissive: #B91C1C;
+  --key-deficit: #EF4444;
+  /* The same colour as channels, so the geometry health pill can tint it (`bg-deficit/20`); change both together. */
+  --key-deficit-rgb: 239 68 68;
+  --key-deficit-legend: var(--key-default);
+  --key-thin-web: #EF4444;
+  --key-thumb: #26354A;
+  --key-default: #1E293B;
+  --key-legend: #F8FAFC;
+  /* The one colour every part in a socket wears (a switch, an encoder): the switches' colour,
+     the white of the GLB loader's default material the switch models (which carry none) drew with. */
+  --key-part: #FFFFFF;
+  /*
+   * The Assign panel's key roles in the viewport: the armed group, a key in any other group
+   * (a calmer tone so unassigned keys stand out), a home key, and the primary thumb.
+   */
+  --key-assign-armed: var(--nordic-cobalt);
+  --key-assign-assigned: var(--nordic-eucalyptus);
+  --key-assign-home: var(--nordic-aurora);
+  --key-assign-primary: var(--nordic-sage);
+  /* The dark legend that stays readable on the two bright roles (home, primary); the other roles keep the light legend. */
+  --key-assign-legend: var(--key-default);
+}
+
+/*
+ * The global type scale: the root font size raised once so every rem-based Tailwind utility (text-xs, text-sm, w-14,
+ * p-3, ...) scales together (16px to 18px). The small text sizes are the named rem sizes in `tailwind.config.js`
+ * (`text-3xs`, `text-2xs`, `text-xs-plus`), never a pixel value, so they ride the same scale.
+ */
+html {
+  font-size: 18px;
+}
+
+/*
+ * Fixed viewport and texture colours: theme-independent. Read by `components/viewport/useViewportTokens.ts`
+ * and `components/viewport/caseMaterials.ts` (three.js cannot resolve `var(...)`).
+ * `--viewport-light` is the ambient light and the hemisphere light's sky.
+ */
+:root {
+  --viewport-background: #26374A;
+  --viewport-light: #FFFFFF;
+  --viewport-ground: #64748B;
+  /* The textures (`types/keyboardTypes.texture.ts`): one colour on every theme, whichever piece wears them. */
+  --texture-slate-nylon: #141E26;
+  --texture-anodized-aluminum: #2F353B;
+  --texture-mill-aluminum: #B5B3AC;
+  --texture-raw-titanium: #878681;
+  --texture-anodized-brass: #B5A642;
+  --texture-fr4-matte-black: #0E161C;
+  --texture-retro-beige: #A89C80;
+  --texture-slate-blue: #434E61;
+  --texture-wood: #382215;
+  --texture-river-hemlock: #2A3B39;
+  --texture-frosted-acrylic: #94A3B8;
+  --texture-clear-polycarbonate: #FFFFFF;
+  /* The PCB substrate's solder-mask green: the fallback material of PcbBoardMesh (a GLB with no material of its own). */
+  --pcb-mask: #1A472A;
+  /* The zones drawn over a PCB's model (the footprints' boxes and the holes): a marked zone, an unmarked one, the selected one. */
+  --pcb-zone-marked: #EBCB8B;
+  --pcb-zone-faint: #A3B1B8;
+  --pcb-zone-selected: #0284C7;
+  /* The items drawn over a PCB's model in Markup, told apart by colour as by shape: a pad with no drill (a square), a
+     pad with its drill (a disc), a drill with no pad (a ring). A selected item takes --pcb-zone-selected. */
+  --pcb-item-pad: #88C0D0;
+  --pcb-item-through: #D08770;
+  --pcb-item-hole: #B48EAD;
+  /* The edit gizmos (`flatEdits.gizmoColors.ts`): one set in every theme and every tab, never a tab's or a theme's tone. */
+  --gizmo-plate: #3B82F6;
+  --gizmo-wall-bottom: #22C55E;
+  --gizmo-selected: #EF4444;
+  --gizmo-hovered: #EAB308;
+  --gizmo-rejected: #BF616A;
+  --gizmo-screw: #3B82F6;
+  --gizmo-baseplate-screw: #4A6965;
+  --gizmo-magnet: #A855F7;
+  --gizmo-foot: #F97316;
+}

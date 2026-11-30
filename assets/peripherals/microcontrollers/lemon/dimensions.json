@@ -1,0 +1,783 @@
+{
+  "name": "Lemon Controller Board (Wired RP2040 and Wireless nRF52840)",
+  "category": "microcontrollers",
+  "sub_category": "lemon",
+  "manufacturer": "Cosmos Keyboard Project / rianadon",
+  "processor": "Raspberry Pi RP2040 (Wired) / Nordic nRF52840 (Wireless)",
+  "footprint_type": "lemon_cosmos_split",
+  "pcb_width_x_mm": 31.94,
+  "pcb_length_y_mm": 36.0,
+  "pcb_thickness_mm": 1.6,
+  "overall_height_z_mm": 4.9,
+  "usb_connector": "Dual USB Type-C (Wired) / Single USB Type-C (Wireless)",
+  "cutout_dimensions_mm": [
+    11.0,
+    11.0
+  ],
+  "cutout_offset_x_mm": 0.0,
+  "cutout_offset_y_mm": -16.0,
+  "usb_left_offset_x_mm": -7.0,
+  "usb_right_offset_x_mm": 7.0,
+  "usb_overhang_y_mm": 1.33,
+  "logic_voltage_v": 3.3,
+  "input_voltage_v_range": [
+    4.5,
+    5.5
+  ],
+  "cad_model": "lemon.step",
+  "mesh_model": "lemon.stl",
+  "datasheet_reference": "lemon_datasheet.pdf",
+  "variants": {
+    "lemon_wired": {
+      "name": "Lemon Wired RP2040",
+      "processor": "Raspberry Pi RP2040 Dual ARM Cortex-M0+ at 133 MHz",
+      "flash_memory_mb": 16,
+      "pcb_width_x_mm": 31.94,
+      "pcb_length_y_mm": 36.0,
+      "overall_height_z_mm": 4.9,
+      "usb_connector": "Dual USB Type-C (Host + Split Interconnect)",
+      "gpio_count": 25,
+      "cutout_dimensions_mm": [
+        11.0,
+        11.0
+      ],
+      "cutout_offset_mm": [
+        0.0,
+        -16.0
+      ],
+      "cad_model": "lemon.step",
+      "mesh_model": "lemon_wired.stl",
+      "pinHolesMm": [
+        [
+          13.97,
+          -16.619
+        ],
+        [
+          13.97,
+          -14.079
+        ],
+        [
+          13.97,
+          -11.539
+        ],
+        [
+          -13.97,
+          -8.999
+        ],
+        [
+          13.97,
+          -8.999
+        ],
+        [
+          -13.97,
+          -6.459
+        ],
+        [
+          13.97,
+          -6.459
+        ],
+        [
+          -13.97,
+          -3.919
+        ],
+        [
+          13.97,
+          -3.919
+        ],
+        [
+          -13.97,
+          -1.379
+        ],
+        [
+          13.97,
+          -1.379
+        ],
+        [
+          -13.97,
+          1.161
+        ],
+        [
+          13.97,
+          1.161
+        ],
+        [
+          -13.97,
+          3.701
+        ],
+        [
+          13.97,
+          3.701
+        ],
+        [
+          -13.97,
+          6.241
+        ],
+        [
+          13.97,
+          6.241
+        ],
+        [
+          -13.97,
+          8.781
+        ],
+        [
+          13.97,
+          8.781
+        ],
+        [
+          -13.97,
+          11.321
+        ],
+        [
+          13.97,
+          11.321
+        ],
+        [
+          -13.97,
+          13.861
+        ],
+        [
+          13.97,
+          13.861
+        ],
+        [
+          -13.97,
+          16.401
+        ],
+        [
+          13.97,
+          16.401
+        ]
+      ],
+      "componentHeightMm": 3.3,
+      "box": {
+        "planMm": {
+          "min": [
+            -15.97,
+            -36.0
+          ],
+          "max": [
+            15.97,
+            1.326
+          ]
+        },
+        "source": "planMm: the plan of lemon-wired.glb (x across, y along with the port at +y) in its model frame, read with trimesh 2026-10-14"
+      }
+    },
+    "lemon_wireless": {
+      "name": "Lemon Wireless nRF52840",
+      "processor": "Nordic Semiconductor nRF52840 ARM Cortex-M4F at 64 MHz with BLE 5.0",
+      "flash_memory_mb": 1,
+      "ram_kb": 256,
+      "pcb_width_x_mm": 29.9,
+      "pcb_length_y_mm": 42.0,
+      "overall_height_z_mm": 7.09,
+      "usb_connector": "Single USB Type-C + Power Slide Switch",
+      "battery_support": "3.7V LiPo with 2-pin JST (100mA / 500mA charge)",
+      "cutout_dimensions_mm": [
+        9.0,
+        9.0
+      ],
+      "cutout_offset_mm": [
+        -3.6,
+        -31.1
+      ],
+      "cad_model": "lemon.step",
+      "mesh_model": "lemon_wireless.stl",
+      "pinHolesMm": [
+        [
+          10.41,
+          -11.079
+        ],
+        [
+          12.95,
+          -11.079
+        ],
+        [
+          10.41,
+          -8.539
+        ],
+        [
+          12.95,
+          -8.539
+        ],
+        [
+          10.41,
+          -5.999
+        ],
+        [
+          12.95,
+          -5.999
+        ],
+        [
+          10.41,
+          -3.459
+        ],
+        [
+          12.95,
+          -3.459
+        ],
+        [
+          10.41,
+          -0.919
+        ],
+        [
+          12.95,
+          -0.919
+        ],
+        [
+          10.41,
+          1.621
+        ],
+        [
+          12.95,
+          1.621
+        ],
+        [
+          10.41,
+          4.161
+        ],
+        [
+          12.95,
+          4.161
+        ],
+        [
+          12.95,
+          6.701
+        ],
+        [
+          12.95,
+          9.241
+        ],
+        [
+          12.95,
+          11.781
+        ],
+        [
+          12.95,
+          14.321
+        ],
+        [
+          12.95,
+          16.861
+        ],
+        [
+          12.95,
+          19.401
+        ]
+      ],
+      "componentHeightMm": 5.49,
+      "box": {
+        "planMm": {
+          "min": [
+            -14.95,
+            -42.0
+          ],
+          "max": [
+            14.95,
+            1.319
+          ]
+        },
+        "source": "planMm: the plan of lemon-wireless.glb (x across, y along with the port at +y) in its model frame, read with trimesh 2026-10-14"
+      }
+    }
+  },
+  "portProfiles": {
+    "usb-c": {
+      "shape": "rect",
+      "sizeMm": [
+        12.35,
+        6.5
+      ],
+      "cornerMm": 1.5,
+      "clearanceMm": 0.4,
+      "source": "the USB Type-C plug's overmold at the USB-IF maximum (12.35 wide, 6.5 tall), the hole one shape the whole way through; the r 1.5 corners and the 0.4 mm clearance a side are Mage's: the hole as cut 13.15 x 7.3, corners r 1.9"
+    }
+  },
+  "ports": {
+    "lemon_wired": [
+      {
+        "name": "USB-C left",
+        "profile": "usb-c",
+        "faceCentreMm": [
+          -7.0,
+          1.33,
+          3.3
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "widthAxis": [
+          1,
+          0,
+          0
+        ],
+        "holeStartBehindFaceMm": 1.6,
+        "shellMm": [
+          8.94,
+          3.2
+        ],
+        "source": {
+          "frame": "the MCU's board frame (its model's: x across, y along with the port at +y, z up from the board's underside)",
+          "faceCentreMm": "the connector on lemon-wired.glb (x -11.50 to -2.56, z 1.60 to 4.90; its front face at y 1.326, trimesh; the file's usb_overhang_y_mm 1.33)",
+          "shellMm": "the receptacle's shell, 8.94 x 3.2 (the part's own size, not cut to)",
+          "holeStartBehindFaceMm": "the mount's sunk end (its end plate, lemon_wired_mount_V2.stl, z -2.25 to -0.2) runs 1.13 behind the face; 0.4 mm more, the nozzle's width, so nothing of it is left behind the hole's start"
+        }
+      },
+      {
+        "name": "USB-C right",
+        "profile": "usb-c",
+        "faceCentreMm": [
+          7.0,
+          1.33,
+          3.3
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "widthAxis": [
+          1,
+          0,
+          0
+        ],
+        "holeStartBehindFaceMm": 1.6,
+        "shellMm": [
+          8.94,
+          3.2
+        ],
+        "source": {
+          "frame": "the MCU's board frame (its model's: x across, y along with the port at +y, z up from the board's underside)",
+          "faceCentreMm": "the connector on lemon-wired.glb (x 2.50 to 11.44, z 1.60 to 4.90; its front face at y 1.319, trimesh; the file's usb_overhang_y_mm 1.33)",
+          "shellMm": "the receptacle's shell, 8.94 x 3.2 (the part's own size, not cut to)",
+          "holeStartBehindFaceMm": "the mount's sunk end (its end plate, lemon_wired_mount_V2.stl, z -2.25 to -0.2) runs 1.13 behind the face; 0.4 mm more, the nozzle's width, so nothing of it is left behind the hole's start"
+        }
+      }
+    ],
+    "lemon_wireless": [
+      {
+        "name": "USB-C",
+        "profile": "usb-c",
+        "faceCentreMm": [
+          5.95,
+          1.32,
+          3.24
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "widthAxis": [
+          1,
+          0,
+          0
+        ],
+        "holeStartBehindFaceMm": 1.7,
+        "shellMm": [
+          8.94,
+          3.2
+        ],
+        "source": {
+          "frame": "the MCU's board frame (its model's: x across, y along with the port at +y, z up from the board's underside)",
+          "faceCentreMm": "the connector on lemon-wireless.glb (x 1.48 to 10.42, z 1.60 to 4.90; its front face at y 1.319, trimesh; the file's usb_overhang_y_mm 1.33)",
+          "shellMm": "the receptacle's shell, 8.94 x 3.2 (the part's own size, not cut to)",
+          "holeStartBehindFaceMm": "the mount's sunk end (its end plate, lemon_wireless_mount_V4.stl, z -1.0 to -0.1) runs 1.22 behind the face; 0.4 mm more, the nozzle's width, so nothing of it is left behind the hole's start"
+        }
+      }
+    ]
+  },
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box by rule, per face of its outline: 0 mm below its board (flush with its underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its port side, nothing over its tallest component, the real body (Mage 2026-10-17; componentHeightMm over the board's top face, pcb_thickness_mm over its underside)"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "mcu",
+    "kindName": "MCU",
+    "categories": ["microcontrollers"],
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "faced": "double",
+    "landing": "back",
+    "modelFrame": "board",
+    "variants": {
+      "lemon_wired": {
+        "id": "lemon_wired",
+        "label": "Lemon Wired Controller",
+        "desc": "Dedicated ergonomic wired controller with USB-C bus and RP2040 processing",
+        "model": "lemon-wired.glb",
+        "thumb": "lemon-wired.thumb.png",
+        "mcu": {
+          "architecture": "RP2040 (Dual ARM Cortex-M0+)",
+          "connectivity": "wired",
+          "halfLink": "usb",
+          "pinCount": 24,
+          "headerStandoffMm": 1.0,
+          "footprintNames": [],
+          "boardMm": [
+            31.94,
+            36.0
+          ],
+          "boardHeightMm": 4.9
+        },
+        "mount": {
+          "file": "lemon_wired_mount_NV2.glb",
+          "boxMm": {
+            "min": [
+              -19.22,
+              0.0,
+              -7.25
+            ],
+            "max": [
+              19.22,
+              14.5,
+              38.25
+            ]
+          },
+          "boardSeatYMm": 4.0,
+          "faceEnd": "lowZ",
+          "openings": [
+            {
+              "name": "USB-C left and right, one window",
+              "shape": "rect",
+              "sizeMm": [
+                30.0,
+                8.0
+              ],
+              "centreMm": [
+                0.0,
+                7.25
+              ],
+              "frame": "the end face: x across, y up from the mount floor"
+            }
+          ],
+          "bodyBoxMm": {
+            "min": [
+              -19.22,
+              0.0,
+              -7.25
+            ],
+            "max": [
+              19.22,
+              14.5,
+              38.25
+            ]
+          },
+          "bodyBoxNote": "the mount encloses the part on its seat: the keep-out is the mount box itself",
+          "arms": [
+            {
+              "name": "pad-nx-1",
+              "normal": [
+                -1,
+                0,
+                0
+              ],
+              "centreMm": [
+                -19.22,
+                3.5,
+                3.75
+              ],
+              "rectMm": [
+                4.0,
+                4.0
+              ],
+              "rectAxes": [
+                "y",
+                "z"
+              ],
+              "areaMm2": 16.0,
+              "shellOffsetMm": -18.22
+            },
+            {
+              "name": "pad-nx-2",
+              "normal": [
+                -1,
+                0,
+                0
+              ],
+              "centreMm": [
+                -19.22,
+                3.5,
+                18.0
+              ],
+              "rectMm": [
+                4.0,
+                4.0
+              ],
+              "rectAxes": [
+                "y",
+                "z"
+              ],
+              "areaMm2": 16.0,
+              "shellOffsetMm": -18.22
+            },
+            {
+              "name": "pad-nx-3",
+              "normal": [
+                -1,
+                0,
+                0
+              ],
+              "centreMm": [
+                -19.22,
+                3.5,
+                32.25
+              ],
+              "rectMm": [
+                4.0,
+                4.0
+              ],
+              "rectAxes": [
+                "y",
+                "z"
+              ],
+              "areaMm2": 16.0,
+              "shellOffsetMm": -18.22
+            },
+            {
+              "name": "pad-px-1",
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "centreMm": [
+                19.22,
+                3.5,
+                3.75
+              ],
+              "rectMm": [
+                4.0,
+                4.0
+              ],
+              "rectAxes": [
+                "y",
+                "z"
+              ],
+              "areaMm2": 16.0,
+              "shellOffsetMm": 18.22
+            },
+            {
+              "name": "pad-px-2",
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "centreMm": [
+                19.22,
+                3.5,
+                18.0
+              ],
+              "rectMm": [
+                4.0,
+                4.0
+              ],
+              "rectAxes": [
+                "y",
+                "z"
+              ],
+              "areaMm2": 16.0,
+              "shellOffsetMm": 18.22
+            },
+            {
+              "name": "pad-px-3",
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "centreMm": [
+                19.22,
+                3.5,
+                32.25
+              ],
+              "rectMm": [
+                4.0,
+                4.0
+              ],
+              "rectAxes": [
+                "y",
+                "z"
+              ],
+              "areaMm2": 16.0,
+              "shellOffsetMm": 18.22
+            }
+          ],
+          "armsNote": "the arm roots: each a pad face of the mount in its own frame (the file axes), the engine builds the arm from it to the shell (shellOffsetMm: the plane the arm reaches); read off the old mount record 2026-10-15, every face present on this model at the same plane and size",
+          "band": {
+            "widthMm": 36.44,
+            "heightMm": 14.5,
+            "depthMm": 5.8,
+            "centreMm": [
+              0.0,
+              7.25
+            ],
+            "faceZMm": -7.25,
+            "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+            "source": "read off lemon_wired_mount_NV2.stl and .glb 2026-11-17: the outer outline of the section just inside the end face (36.44 x 14.5), constant from the face at z -7.25 to z -1.45"
+          }
+        }
+      },
+      "lemon_wireless": {
+        "id": "lemon_wireless",
+        "label": "Lemon Wireless BLE Controller",
+        "desc": "Dedicated wireless BLE ergonomic controller with onboard power management",
+        "model": "lemon-wireless.glb",
+        "thumb": "lemon-wireless.thumb.png",
+        "mcu": {
+          "architecture": "nRF52840 (32-bit ARM Cortex-M4F)",
+          "connectivity": "wireless",
+          "pinCount": 24,
+          "headerStandoffMm": 1.0,
+          "footprintNames": [],
+          "boardMm": [
+            29.9,
+            42.0
+          ],
+          "boardHeightMm": 7.09
+        },
+        "mount": {
+          "file": "lemon_wireless_mount_NV5.glb",
+          "boxMm": {
+            "min": [
+              -16.948,
+              -6.0,
+              -5.5
+            ],
+            "max": [
+              17.005,
+              9.0,
+              43.486
+            ]
+          },
+          "boardSeatYMm": 0.0,
+          "faceEnd": "lowZ",
+          "openings": [
+            {
+              "name": "USB-C",
+              "shape": "rect",
+              "sizeMm": [
+                12.09,
+                7.09
+              ],
+              "centreMm": [
+                5.9,
+                3.25
+              ],
+              "frame": "the end face: x across, y up from the mount floor"
+            },
+            {
+              "name": "slot",
+              "shape": "rect",
+              "sizeMm": [
+                4.0,
+                2.0
+              ],
+              "centreMm": [
+                -8.75,
+                2.25
+              ],
+              "frame": "the end face: x across, y up from the mount floor"
+            }
+          ],
+          "bodyBoxMm": {
+            "min": [
+              -16.948,
+              -6.0,
+              -5.5
+            ],
+            "max": [
+              17.005,
+              9.0,
+              43.486
+            ]
+          },
+          "bodyBoxNote": "the mount encloses the part on its seat: the keep-out is the mount box itself",
+          "frameNote": "the STL is drawn in the mount frame (y up, z along, the port end at low z); the GLB is the STL converted with --keep-axes, no turn and no shift, so both models share the frame",
+          "arms": [
+            {
+              "name": "pad-nx-1",
+              "normal": [
+                -1,
+                0,
+                0
+              ],
+              "centreMm": [
+                -16.948,
+                -0.715,
+                39.809
+              ],
+              "rectMm": [
+                6.0,
+                4.0
+              ],
+              "rectAxes": [
+                "y",
+                "z"
+              ],
+              "areaMm2": 24.0,
+              "shellOffsetMm": -15.948
+            },
+            {
+              "name": "pad-px-1",
+              "normal": [
+                1,
+                0,
+                0
+              ],
+              "centreMm": [
+                17.005,
+                -0.715,
+                37.986
+              ],
+              "rectMm": [
+                6.0,
+                4.0
+              ],
+              "rectAxes": [
+                "y",
+                "z"
+              ],
+              "areaMm2": 24.0,
+              "shellOffsetMm": 16.005
+            }
+          ],
+          "armsNote": "the arm roots: each a pad face of the mount in its own frame (the file axes), the engine builds the arm from it to the shell (shellOffsetMm: the plane the arm reaches); read off lemon_wireless_mount_NV5 (STL and GLB): the two side pads, each a 1 mm raised rectangle on its side wall; the back wall (z 43.486, the old back pads' shell plane) and the low side's pad carry no pad on this model",
+          "band": {
+            "widthMm": 31.953,
+            "heightMm": 15.0,
+            "depthMm": 4.5,
+            "centreMm": [
+              0.0285,
+              1.5
+            ],
+            "faceZMm": -5.5,
+            "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+            "source": "read off lemon_wireless_mount_NV5.glb and its STL: the outer outline of the section just inside the end face, constant to this depth"
+          }
+        }
+      }
+    }
+  }
+}

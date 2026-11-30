@@ -1,0 +1,115 @@
+{
+  "name": "CH334F mini USB 2-port hub",
+  "category": "connectors",
+  "sub_category": "usb_hub",
+  "cad_model": "CH334F_mini_USB_2-port_hub_V1.stl",
+  "mesh_model": "CH334F_mini_USB_2-port_hub_V1.stl",
+  "pcb_thickness_mm": 1.6,
+  "componentHeightMm": 3.0,
+  "box": {
+    "planMm": {
+      "min": [
+        -10.25,
+        -12.9
+      ],
+      "max": [
+        10.25,
+        11.4
+      ]
+    },
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "planMm: the board on CH334F_mini_USB_2-port_hub_V1.stl in the mount frame (x across, z along, the USB-C end at low z), trimesh 2026-10-15; clearanceMm: the MCU box rule, Below 0 (flush with the body's underside; raised on the Part Fit card)"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "usbHub",
+    "kindName": "USB hub",
+    "categories": ["usbC"],
+    "id": "ch334f_mini_usb_hub",
+    "label": "CH334F mini USB 2-port hub",
+    "desc": "A CH334F USB 2.0 hub on a 20.5 x 24.3 mm board: its USB-C upstream port through the wall, two downstream ports on its pin rows",
+    "model": "CH334F_mini_USB_2-port_hub_V1.glb",
+    "thumb": "CH334F_mini_USB_2-port_hub_V1.thumb.png",
+    "modelFrame": "mount",
+    "boardHeightMm": 4.6,
+    "modelNote": "the GLB is the STL lifted 1.6 mm in y so the board's underside is at y 0 (the mount frame's seat), 2026-10-15",
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "landing": "back",
+    "mount": {
+      "file": "CH334F_mount_NV1.glb",
+      "boxMm": {
+        "min": [
+          -10.25,
+          -6.0,
+          -16.9
+        ],
+        "max": [
+          10.25,
+          8.0,
+          5.65
+        ]
+      },
+      "boardSeatYMm": 0.0,
+      "faceEnd": "lowZ",
+      "openings": [
+        {
+          "name": "USB-C",
+          "shape": "rect",
+          "sizeMm": [
+            14.0,
+            7.0
+          ],
+          "centreMm": [
+            0.0,
+            3.1
+          ],
+          "frame": "the end face: x across, y up from the mount floor"
+        }
+      ],
+      "bodyBoxMm": {
+        "min": [
+          -10.25,
+          -6.0,
+          -16.9
+        ],
+        "max": [
+          10.25,
+          8.0,
+          5.65
+        ]
+      },
+      "bodyBoxNote": "the mount encloses the part on its seat: the keep-out is the mount box itself",
+      "arms": [],
+      "band": {
+        "widthMm": 20.5,
+        "heightMm": 10.0,
+        "depthMm": 4.8,
+        "centreMm": [
+          0.0,
+          3.0
+        ],
+        "faceZMm": -16.9,
+        "cornerMm": 0,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off CH334F_mount_NV1.glb (the exact conversion of CH334F_mount_NV1.stl) 2026-10-15: the outer outline of the section just inside the end face, constant 4.8 mm deep"
+      }
+    }
+  }
+}

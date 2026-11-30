@@ -1,0 +1,88 @@
+{
+  "name": "Round momentary switch with 12 V LED, 15.8 mm",
+  "category": "buttons",
+  "sub_category": "round",
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "button",
+    "kindName": "Button",
+    "categories": [
+      "switchesAndButtons"
+    ],
+    "id": "round_momentary_led_15_8",
+    "label": "Round momentary switch with 12 V LED, 15.8 mm",
+    "desc": "A 15.8 mm round momentary switch with a 12 V LED ring in its socket, set through a wall of the case with its bezel flush with the wall's outside",
+    "model": "15.8mm_round_momentary_switch_led_12v.glb",
+    "modelFrame": "mount",
+    "thumb": "15.8mm_round_momentary_switch_led_12v.thumb.png",
+    "modelNote": "the switch in the socket's axes, from 15.8mm_round_momentary_switch_led_12v.stl (the STL stands y up and already has the socket's front face at 0: turned a quarter about x into the socket's axes, full quality, no lowering): its bezel's underside (17.8 mm across) on the socket's front face (z 0), the 15.9 mm body and the LED and contacts behind it (z to -40), the bezel and the cap in front (z to 5.0). boxMm is the part behind the front face: what the keys keep clear of.",
+    "attach": "wall",
+    "landing": "back",
+    "mounting": {
+      "rule": "topFaceDown",
+      "note": "a normal socket, its front face flush with the plate's top, covered down by the plate's thickness, never past its 5 mm band"
+    },
+    "mount": {
+      "file": "15.8mm_round_momentary_switch_led_12v_mount_NV1.glb",
+      "boxMm": {
+        "min": [
+          -11.0,
+          -11.0,
+          -5.0
+        ],
+        "max": [
+          11.0,
+          11.0,
+          0.0
+        ]
+      },
+      "boardSeatYMm": 0.0,
+      "faceEnd": "highZ",
+      "bodyBoxMm": {
+        "min": [
+          -8.9,
+          -8.887,
+          -40.0
+        ],
+        "max": [
+          8.9,
+          8.887,
+          0.0
+        ]
+      },
+      "bodyBoxNote": "the switch behind the socket's front face, from its model: what the keys keep clear of",
+      "frameNote": "The file's own axes: x across, y along the band, z through the socket; the front face (the wall's outside) at z 0, the back face at z -5.",
+      "band": {
+        "widthMm": 22.0,
+        "heightMm": 22.0,
+        "depthMm": 5.0,
+        "centreMm": [
+          0.0,
+          0.0
+        ],
+        "faceZMm": 0.0,
+        "cornerMm": 0,
+        "frame": "the socket file axes: width along x, height along y (the band), the front face at z 0, the body to z -5",
+        "source": "the socket's own box: a socket is its band, set in whole (the 15.8 round 22 x 22, 5 deep), read from 15.8mm_round_momentary_switch_led_12v_mount_NV1.glb 2026-10-18"
+      },
+      "arms": []
+    }
+  }
+}

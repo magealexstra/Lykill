@@ -1,0 +1,246 @@
+{
+  "name": "Seeed Studio XIAO ESP32-C3 and mount",
+  "category": "microcontrollers",
+  "sub_category": "seeed_xiao_esp32_c3",
+  "manufacturer": "Seeed Studio",
+  "footprint_type": "14_pin_castellated_postage_stamp",
+  "pcb_width_x_mm": 17.75,
+  "pcb_length_y_mm": 21.1,
+  "pcb_thickness_mm": 1.2,
+  "pin_count": 14,
+  "pin_pitch_mm": 2.5,
+  "usb_connector": "USB Type-C",
+  "usb_overhang_y_mm": 1.75,
+  "mesh_model": "xiao_esp32_c3.stl",
+  "glb_model": "xiao_esp32_c3.glb",
+  "cad_model": "xiao_esp32_c3_mount_NV1.stl",
+  "model_extents_mm": [
+    17.75,
+    22.85,
+    4.7
+  ],
+  "model_frame": "Model frame (same as promicro.glb): x width, y length with the USB port at +y, board centred on the origin, z up from the board's underside, mm.",
+  "source": "board read from xiao_esp32_c3.stl (x 17.75, y 21.1 plus 1.75 USB overhang, PCB 1.2 thick, the USB-C receptacle's top 3.4 over the PCB's top face; the STL stands y up, the port at -z); the glb is the STL turned a quarter about x into the model frame and raised 1.2 mm so the PCB's underside is z 0 (the solder on the underside runs to z -0.1), full quality, 2026-10-18",
+  "pinHolesMm": [
+    [
+      -7.375,
+      -7.45
+    ],
+    [
+      7.375,
+      -7.45
+    ],
+    [
+      -7.375,
+      -4.95
+    ],
+    [
+      7.375,
+      -4.95
+    ],
+    [
+      -7.375,
+      -2.45
+    ],
+    [
+      7.375,
+      -2.45
+    ],
+    [
+      -7.375,
+      0.05
+    ],
+    [
+      7.375,
+      0.05
+    ],
+    [
+      -7.375,
+      2.55
+    ],
+    [
+      7.375,
+      2.55
+    ],
+    [
+      -7.375,
+      5.05
+    ],
+    [
+      7.375,
+      5.05
+    ],
+    [
+      -7.375,
+      7.55
+    ],
+    [
+      7.375,
+      7.55
+    ]
+  ],
+  "row_spacing_mm": 14.75,
+  "pins_per_row": 7,
+  "componentHeightMm": 3.4,
+  "boardSource": "pcb_thickness_mm and componentHeightMm: xiao_esp32_c3.glb read with trimesh 2026-10-18, in its model frame: the PCB's two faces at z 0 and 1.20, the USB-C receptacle (the tallest component) top at z 4.6, 3.4 over the board's top face; pinHolesMm the 14 square pads, 1 mm, centres read from the PCB section",
+  "portProfiles": {
+    "usb-c": {
+      "shape": "rect",
+      "sizeMm": [
+        12.35,
+        6.5
+      ],
+      "cornerMm": 1.5,
+      "clearanceMm": 0.4,
+      "source": "the USB Type-C plug's overmold at the USB-IF maximum (12.35 wide, 6.5 tall), the hole one shape the whole way through; the r 1.5 corners and the 0.4 mm clearance a side are Mage's: the hole as cut 13.15 x 7.3, corners r 1.9"
+    }
+  },
+  "ports": [
+    {
+      "name": "USB-C",
+      "profile": "usb-c",
+      "faceCentreMm": [
+        0.0,
+        12.3,
+        2.95
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "widthAxis": [
+        1,
+        0,
+        0
+      ],
+      "holeStartBehindFaceMm": 0.4,
+      "shellMm": [
+        8.995,
+        3.3
+      ],
+      "source": {
+        "frame": "the MCU's board frame (its model's: x across, y along with the port at +y, z up from the board's underside)",
+        "faceCentreMm": "the USB-C receptacle on xiao_esp32_c3.glb (x -4.498 to 4.498, z 1.3 to 4.6, so its centre at z 2.95; its front face at y 12.3, trimesh 2026-10-18)",
+        "shellMm": "the receptacle's shell, 8.995 x 3.3 (the part's own size, not cut to)",
+        "holeStartBehindFaceMm": "the nozzle's width, 0.4 mm, as the MCUs take past their mount's end"
+      }
+    }
+  ],
+  "box": {
+    "planMm": {
+      "min": [
+        -8.875,
+        -10.55
+      ],
+      "max": [
+        8.875,
+        12.3
+      ]
+    },
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "planMm: the plan of xiao_esp32_c3.glb (x across, y along with the port at +y) in its model frame, read with trimesh 2026-10-18; clearanceMm: the MCU box by rule, per face of its outline: 0 mm below its board (flush with its underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its port side, nothing over its tallest component, the real body (Mage 2026-10-17; componentHeightMm over the board's top face, pcb_thickness_mm over its underside)"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "mcu",
+    "kindName": "MCU",
+    "categories": [
+      "microcontrollers"
+    ],
+    "id": "xiao_esp32_c3",
+    "label": "Seeed Studio XIAO ESP32-C3",
+    "desc": "Ultra-compact Wi-Fi and Bluetooth LE stamp controller on the XIAO footprint, with its own wall mount",
+    "model": "xiao_esp32_c3.glb",
+    "modelFrame": "board",
+    "thumb": "xiao_esp32_c3.thumb.png",
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "faced": "double",
+    "landing": "back",
+    "mount": {
+      "file": "xiao_esp32_c3_mount_NV1.glb",
+      "boxMm": {
+        "min": [
+          -11.125,
+          0.0,
+          -15.55
+        ],
+        "max": [
+          11.125,
+          10.45,
+          12.8
+        ]
+      },
+      "boardSeatYMm": 2.25,
+      "faceEnd": "lowZ",
+      "openings": [
+        {
+          "name": "USB-C",
+          "shape": "rect",
+          "sizeMm": [
+            13.99,
+            7.0
+          ],
+          "centreMm": [
+            0.0,
+            5.2
+          ],
+          "frame": "the end face: x across, y up from the mount floor"
+        }
+      ],
+      "bodyBoxMm": {
+        "min": [
+          -11.125,
+          0.0,
+          -15.55
+        ],
+        "max": [
+          11.125,
+          10.45,
+          12.8
+        ]
+      },
+      "bodyBoxNote": "the mount encloses the part on its seat: the keep-out is the mount box itself",
+      "frameNote": "xiao_esp32_c3_mount_NV1.glb is Mage's STL at full quality in its own axes (x across, y up, z along, the port end at low z), lifted 3.45 mm so its floor is y 0",
+      "arms": [],
+      "armsNote": "none: the mount's two sides are plain faces the whole length, no pad to build an arm from (xiao_esp32_c3_mount_NV1.glb, 2026-10-18)",
+      "band": {
+        "widthMm": 22.25,
+        "heightMm": 10.45,
+        "depthMm": 5.0,
+        "centreMm": [
+          0.0,
+          5.225
+        ],
+        "faceZMm": -15.55,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off xiao_esp32_c3_mount_NV1.glb 2026-10-18: the outer outline of the section just inside the end face, constant 5.0 mm deep (the end wall)"
+      },
+      "source": "board seat: the board's PCB underside at y 2.25 in the mount's frame (the STL pair stands it at -1.2 over a floor at -3.45, the pocket floor 0.25 under it); the opening the bore's constant section 13.99 x 7.0 (x -6.995 to 6.995, y 5.2 +- 3.5), chamfered to 16 x 9 at the face and stepping down to 10 x 4 at 3 mm in; the USB-C's centre on the seat, y 2.25 + 2.95 = 5.2; read with trimesh 2026-10-18"
+    },
+    "mcu": {
+      "architecture": "ESP32-C3 (32-bit RISC-V)",
+      "connectivity": "wireless",
+      "pinCount": 14,
+      "headerStandoffMm": 1.0,
+      "footprintNames": []
+    }
+  }
+}

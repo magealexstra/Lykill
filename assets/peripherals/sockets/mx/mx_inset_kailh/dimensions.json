@@ -1,0 +1,43 @@
+{
+  "category": "sockets",
+  "sub_category": "mx",
+  "part": {
+    "kind": "keySocket",
+    "kindName": "Key socket",
+    "id": "mx_inset_kailh",
+    "label": "MX Inset Kailh",
+    "desc": "The MX inset socket for Kailh switches, whose shoulder lip is smaller on the sides than on the front and back, for hand-wired and PCB boards: 18 x 18 x 5 mm, the switch inset: its 1 mm shoulder in the 1 mm recess, the shoulder's top level with the socket's top face",
+    "model": "socket-mx_inset_kailh.glb",
+    "modelFrame": "socket",
+    "socket": {
+      "sublabel": "Inset socket, Kailh shoulder lip",
+      "takes": [
+        "MX"
+      ],
+      "pcbOnly": false,
+      "handWiredOnly": false,
+      "clearanceMm": 5,
+      "modelHeightMm": 5,
+      "seatAboveMm": -1,
+      "band": [
+        {
+          "path": "assets/peripherals/sockets/mx/mx_inset_kailh/socket-mx_inset_kailh.glb",
+          "widthXMm": 18,
+          "lengthYMm": 18,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -5,
+          "bandTopZMm": 0,
+          "heightMm": 5,
+          "datumShiftMm": 0,
+          "aboveMm": 0,
+          "belowMm": 0,
+          "solids": 1,
+          "sha256": "be72f55bec5dd8b951626be84df7041cbb69dd3a4773ded5562b44f1257bcc66",
+          "measured": "2026-11-08"
+        }
+      ],
+      "bandNote": "written by `npm run sockets:measure -- --bands`; never by hand"
+    }
+  }
+}

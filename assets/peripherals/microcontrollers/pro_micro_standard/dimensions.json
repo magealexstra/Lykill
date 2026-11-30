@@ -1,0 +1,446 @@
+{
+  "name": "SparkFun Pro Micro 5V/16MHz ATmega32U4 Standard Form Factor",
+  "category": "microcontrollers",
+  "sub_category": "pro_micro_standard",
+  "manufacturer": "SparkFun Electronics",
+  "processor": "Microchip ATmega32U4 8-bit AVR at 16 MHz",
+  "footprint_type": "24_pin_dip_pro_micro",
+  "pcb_width_x_mm": 17.78,
+  "pcb_length_y_mm": 33.02,
+  "pcb_thickness_mm": 1.6,
+  "overall_height_z_mm": 5.5,
+  "pin_count": 24,
+  "pin_pitch_mm": 2.54,
+  "row_spacing_mm": 15.24,
+  "pin_hole_diameter_mm": 1.02,
+  "pad_diameter_mm": 1.6,
+  "edge_offset_x_mm": 1.27,
+  "edge_offset_y_mm": 2.54,
+  "usb_connector": "Micro-USB Type-B (or USB Type-C on variants)",
+  "logic_voltage_v": 5.0,
+  "voltage_tolerance_5v": true,
+  "input_voltage_v_range": [
+    5.0,
+    12.0
+  ],
+  "flash_memory_kb": 32,
+  "ram_kb": 2.5,
+  "eeprom_kb": 1.0,
+  "cad_model": "pro_micro_standard.step",
+  "mesh_model": "pro_micro_standard.stl",
+  "datasheet_reference": "pro_micro_standard_datasheet.pdf",
+  "compatible_models": [
+    "SparkFun Pro Micro",
+    "Elite-C",
+    "nice!nano v2 (Wireless)",
+    "Bit-C",
+    "Liatris",
+    "SuperMini NRF52840",
+    "RP2040 Pro Micro",
+    "Helios"
+  ],
+  "pinHolesMm": [
+    [
+      -7.62,
+      -15.24
+    ],
+    [
+      7.62,
+      -15.24
+    ],
+    [
+      -7.62,
+      -12.7
+    ],
+    [
+      7.62,
+      -12.7
+    ],
+    [
+      -7.62,
+      -10.16
+    ],
+    [
+      7.62,
+      -10.16
+    ],
+    [
+      -7.62,
+      -7.62
+    ],
+    [
+      7.62,
+      -7.62
+    ],
+    [
+      -7.62,
+      -5.08
+    ],
+    [
+      7.62,
+      -5.08
+    ],
+    [
+      -7.62,
+      -2.54
+    ],
+    [
+      7.62,
+      -2.54
+    ],
+    [
+      -7.62,
+      -0.0
+    ],
+    [
+      7.62,
+      -0.0
+    ],
+    [
+      -7.62,
+      2.54
+    ],
+    [
+      7.62,
+      2.54
+    ],
+    [
+      -7.62,
+      5.08
+    ],
+    [
+      7.62,
+      5.08
+    ],
+    [
+      -7.62,
+      7.62
+    ],
+    [
+      7.62,
+      7.62
+    ],
+    [
+      -7.62,
+      10.16
+    ],
+    [
+      7.62,
+      10.16
+    ],
+    [
+      -7.62,
+      12.7
+    ],
+    [
+      7.62,
+      12.7
+    ]
+  ],
+  "componentHeightMm": 2.71,
+  "portProfiles": {
+    "usb-c": {
+      "shape": "rect",
+      "sizeMm": [
+        12.35,
+        6.5
+      ],
+      "cornerMm": 1.5,
+      "clearanceMm": 0.4,
+      "source": "the USB Type-C plug's overmold at the USB-IF maximum (12.35 wide, 6.5 tall), the hole one shape the whole way through; the r 1.5 corners and the 0.4 mm clearance a side are Mage's: the hole as cut 13.15 x 7.3, corners r 1.9"
+    }
+  },
+  "ports": [
+    {
+      "name": "USB-C",
+      "profile": "usb-c",
+      "faceCentreMm": [
+        0.0,
+        18.22,
+        3.23
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "widthAxis": [
+        1,
+        0,
+        0
+      ],
+      "holeStartBehindFaceMm": 2.6,
+      "shellMm": [
+        8.94,
+        3.26
+      ],
+      "source": {
+        "frame": "the MCU's board frame (its model's: x across, y along with the port at +y, z up from the board's underside)",
+        "faceCentreMm": "x and z: the USB Type-C receptacle's mouth on the centre line, 1.63 over the board's top (the UJ20 drawing's CH 1.63) on a 1.6 mm board; y: the connector's front face on promicro.glb (y 18.22, trimesh), the model the part draws (it carries a micro-USB)",
+        "shellMm": "the receptacle's shell, 8.94 x 3.26 (the part's own size, not cut to)",
+        "holeStartBehindFaceMm": "the mount's sunk end (its end plate and the lips over the board's end, promicro_mount_V5.stl, z -18.0 to -16.1) runs 2.12 behind the face; 0.4 mm more, the nozzle's width, so nothing of it is left behind the hole's start"
+      }
+    }
+  ],
+  "box": {
+    "planMm": {
+      "min": [
+        -8.89,
+        -16.51
+      ],
+      "max": [
+        8.89,
+        18.223
+      ]
+    },
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "planMm: the plan of promicro.glb (x across, y along with the port at +y) in its model frame, read with trimesh 2026-10-14; clearanceMm: the MCU box by rule, per face of its outline: 0 mm below its board (flush with its underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its port side, nothing over its tallest component, the real body (Mage 2026-10-17; componentHeightMm over the board's top face, pcb_thickness_mm over its underside)"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "mcu",
+    "kindName": "MCU",
+    "categories": [
+      "microcontrollers"
+    ],
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "faced": "double",
+    "landing": "back",
+    "modelFrame": "board",
+    "mount": {
+      "file": "pro-micro_mount_NV6.glb",
+      "boxMm": {
+        "min": [
+          -11.0,
+          0.0,
+          -22.0
+        ],
+        "max": [
+          11.0,
+          10.0,
+          19.0
+        ]
+      },
+      "boardSeatYMm": 2.0,
+      "faceEnd": "lowZ",
+      "openings": [
+        {
+          "name": "USB-C",
+          "shape": "rect",
+          "sizeMm": [
+            15.0,
+            7.0
+          ],
+          "centreMm": [
+            0.0,
+            4.5
+          ],
+          "frame": "the end face: x across, y up from the mount floor"
+        }
+      ],
+      "bodyBoxMm": {
+        "min": [
+          -11.0,
+          0.0,
+          -22.0
+        ],
+        "max": [
+          11.0,
+          10.0,
+          19.0
+        ]
+      },
+      "bodyBoxNote": "the mount encloses the part on its seat: the keep-out is the mount box itself",
+      "arms": [
+        {
+          "name": "pad-nx-1",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "centreMm": [
+            -11.0,
+            1.625,
+            -9.0
+          ],
+          "rectMm": [
+            3.0,
+            6.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 18.0,
+          "shellOffsetMm": -10.0
+        },
+        {
+          "name": "pad-nx-2",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "centreMm": [
+            -11.0,
+            1.625,
+            9.0
+          ],
+          "rectMm": [
+            3.0,
+            6.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 18.0,
+          "shellOffsetMm": -10.0
+        },
+        {
+          "name": "pad-px-1",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "centreMm": [
+            11.0,
+            1.625,
+            -9.0
+          ],
+          "rectMm": [
+            3.0,
+            6.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 18.0,
+          "shellOffsetMm": 10.0
+        },
+        {
+          "name": "pad-px-2",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "centreMm": [
+            11.0,
+            1.625,
+            9.0
+          ],
+          "rectMm": [
+            3.0,
+            6.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 18.0,
+          "shellOffsetMm": 10.0
+        },
+        {
+          "name": "pad-pz-1",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "centreMm": [
+            -5.0,
+            1.625,
+            19.0
+          ],
+          "rectMm": [
+            4.0,
+            3.0
+          ],
+          "rectAxes": [
+            "x",
+            "y"
+          ],
+          "areaMm2": 12.0,
+          "shellOffsetMm": 18.0
+        },
+        {
+          "name": "pad-pz-2",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "centreMm": [
+            5.0,
+            1.625,
+            19.0
+          ],
+          "rectMm": [
+            4.0,
+            3.0
+          ],
+          "rectAxes": [
+            "x",
+            "y"
+          ],
+          "areaMm2": 12.0,
+          "shellOffsetMm": 18.0
+        }
+      ],
+      "armsNote": "the arm roots: each a pad face of the mount in its own frame (the file axes), the engine builds the arm from it to the shell (shellOffsetMm: the plane the arm reaches); read off the old mount record 2026-10-15, every face present on this model at the same plane and size",
+      "band": {
+        "widthMm": 20.0,
+        "heightMm": 10.0,
+        "depthMm": 5.05,
+        "centreMm": [
+          0.0,
+          5.0
+        ],
+        "faceZMm": -22.0,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off pro-micro_mount_NV6.glb 2026-10-15: the outer outline of the section just inside the end face, constant to this depth"
+      }
+    },
+    "id": "pro_micro",
+    "label": "Pro Micro (ATmega32U4)",
+    "desc": "Standard 5V/16MHz 24-pin DIP footprint with ATmega32U4 AVR processor",
+    "model": "promicro.glb",
+    "thumb": "promicro.thumb.png",
+    "mcu": {
+      "architecture": "ATmega32U4 (8-bit AVR)",
+      "connectivity": "wired",
+      "pinCount": 24,
+      "headerStandoffMm": 1.0,
+      "footprintNames": [
+        "ProMicro",
+        "ProMicro_r"
+      ],
+      "boardMm": [
+        17.78,
+        33.02
+      ],
+      "boardHeightMm": 5.5
+    }
+  }
+}

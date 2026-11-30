@@ -1,0 +1,70 @@
+{
+  "name": "Aviation Connector GX16 Threaded Chassis Socket",
+  "category": "connectors/aviation_gx",
+  "sub_category": "gx16",
+  "connector_type": "circular_aviation_bulkhead_socket",
+  "cutout_shape": "circle",
+  "cutout_diameter_mm": 16.0,
+  "thread_specification": "M16 x 1.0 mm",
+  "flange_diameter_mm": 19.0,
+  "flange_thickness_mm": 2.5,
+  "mounting_depth_below_plate_mm": 25.0,
+  "body_length_mm": 15.6,
+  "barrel_length_below_flange_mm": 13.1,
+  "barrel_thread_length_mm": 11.1,
+  "hex_nut_across_flats_mm": 19.0,
+  "hex_nut_thickness_mm": 3.0,
+  "washer_thickness_mm": 0.6,
+  "panel_thickness_range_mm": [
+    1.0,
+    6.0
+  ],
+  "fastening_type": "screw_on",
+  "fastening": "Rear M16 Hex Locking Nut and Washer",
+  "plate_cutout": "Circular hole 16.0 mm diameter (+0.20 / -0.00 mm)",
+  "pin_counts_supported": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "pin_diameters_by_core_mm": {
+    "2_core": 2.45,
+    "3_core": 2.45,
+    "4_core": 2.45,
+    "5_core": 2.45,
+    "6_core": 2.45,
+    "7_core": 2.45,
+    "8_core": 2.45
+  },
+  "electrical_specifications": {
+    "rated_current_by_core_amps": {
+      "2_to_3_core": 7.0,
+      "4_to_5_core": 5.0,
+      "6_to_10_core": 4.0
+    },
+    "rated_voltage_vac_rms": 250.0,
+    "dielectric_withstanding_voltage_vac_1min": 1500.0,
+    "insulation_resistance_mohm_min": 1500.0,
+    "contact_resistance_mohm_max": 5.0,
+    "operating_temperature_celsius": [
+      -20,
+      85
+    ],
+    "ingress_protection": "IP55",
+    "mating_cycles": 500
+  },
+  "materials": {
+    "shell": "Zinc Alloy with Nickel Plating",
+    "insert": "Bakelite (Phenolic resin)",
+    "contacts": "Copper Alloy with Silver or Gold Plating"
+  },
+  "cad_model": "gx16_chassis_socket.step",
+  "mesh_model": "gx16_chassis_socket.stl",
+  "datasheet_reference": "gx16_datasheet.pdf"
+}

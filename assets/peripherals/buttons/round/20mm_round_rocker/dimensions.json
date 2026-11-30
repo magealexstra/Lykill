@@ -1,0 +1,83 @@
+{
+  "name": "Round switch, 20 mm",
+  "category": "buttons",
+  "sub_category": "round",
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "powerSwitch",
+    "kindName": "Power switch",
+    "categories": ["switchesAndButtons"],
+    "id": "round",
+    "label": "Round switch, 20 mm",
+    "desc": "A 20 mm round power switch in its socket, set through a wall of the case with its front flush with the wall's outside",
+    "model": "",
+    "modelFrame": "mount",
+    "thumb": "20mm_round_power-switch_V1.thumb.png",
+    "modelNote": "no switch model is drawn: the KCD1 model (Patrice Pennel's GrabCAD upload, no license) is held in skemma under buttons/round/20mm/kcd1_round_rocker, with its GLB and picture, and the socket stands alone. The figures below were read off that model and still give the switch's room. As it was drawn: the switch in the socket's axes (the GLB the STEP raised 0.1 mm, no turn): its bezel's underside on the socket's front face (z 0), the body, the snap clips and the two blades behind it (z to -23.4), the bezel and the rocker button in front (z to 4.9). The 22.5 mm of the card is the fascia lip (the bezel); the body sits in the socket's 20 mm opening as drawn (Mage 2026-10-14). boxMm is the part behind the front face: what the keys keep clear of.",
+    "attach": "wall",
+    "landing": "back",
+    "mounting": { "rule": "topFaceDown", "note": "Mage 2026-10-17: a normal socket, its front face flush with the plate's top, covered down by the plate's thickness, never past its 5 mm band" },
+    "mount": {
+      "file": "20mm_round_power-switch_V1.glb",
+      "boxMm": {
+        "min": [
+          -14.0,
+          -14.0,
+          -5.0
+        ],
+        "max": [
+          14.0,
+          14.0,
+          0.0
+        ]
+      },
+      "boardSeatYMm": 0.0,
+      "faceEnd": "highZ",
+      "bodyBoxMm": {
+        "min": [
+          -11.64,
+          -11.27,
+          -23.4
+        ],
+        "max": [
+          11.64,
+          11.27,
+          0.0
+        ]
+      },
+      "bodyBoxNote": "the switch behind the socket's front face, from its model: what the keys keep clear of",
+      "frameNote": "The file's own axes: x across, y along the band, z through the socket; the front face (the wall's outside) at z 0, the back face at z -5.",
+      "band": {
+        "widthMm": 28.0,
+        "heightMm": 28.0,
+        "depthMm": 5.0,
+        "centreMm": [
+          0.0,
+          0.0
+        ],
+        "faceZMm": 0.0,
+        "cornerMm": 0,
+        "frame": "the socket file axes: width along x, height along y (the band), the front face at z 0, the body to z -5",
+        "source": "the socket's own box: a socket is its band, set in whole (the rocker 20.5 x 27, the round 28 x 28, both 5 deep), 2026-10-15"
+      },
+      "arms": []
+    }
+  }
+}

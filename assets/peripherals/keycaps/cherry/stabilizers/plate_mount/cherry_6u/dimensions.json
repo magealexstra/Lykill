@@ -1,0 +1,23 @@
+{
+  "name": "Cherry MX Plate-Mount Stabilizer 6u",
+  "category": "keycaps/cherry/stabilizers",
+  "sub_category": "plate_mount",
+  "key_unit_size": "6u",
+  "cutout_width_x_mm": 6.75,
+  "cutout_length_y_mm": 12.3,
+  "front_clip_notch_width_mm": 3.05,
+  "front_clip_notch_depth_mm": 0.8,
+  "center_to_center_spacing_mm": 95.25,
+  "housing_total_span_mm": 102.0,
+  "wire_diameter_mm": 1.6,
+  "mounting_depth_below_plate_mm": 12.5,
+  "recommended_plate_thickness_mm": 1.5,
+  "plate_thickness_range_mm": [
+    1.4,
+    1.6
+  ],
+  "fastening_type": "plate_clip",
+  "cad_model": "cherry_plate_stab_6u.step",
+  "mesh_model": "cherry_plate_stab_6u.stl",
+  "datasheet_reference": "cherry_stabilizer_datasheet.md"
+}

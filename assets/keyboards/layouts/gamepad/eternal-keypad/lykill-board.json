@@ -1,0 +1,794 @@
+{
+  "id": "eternal-keypad",
+  "name": "Eternal Keypad",
+  "sourceFormat": "via",
+  "posedBy": "ergonomics",
+  "generatedAt": "2026-09-20T18:32:03.895836+00:00",
+  "poseDefaults": {
+    "handSet": "medium",
+    "tentDeg": 12
+  },
+  "topology": {
+    "isSplit": false,
+    "bodies": [
+      "center"
+    ],
+    "isReversible": false
+  },
+  "keySpecs": [
+    {
+      "unitWidth": 1
+    },
+    {
+      "unitWidth": 1.25
+    },
+    {
+      "unitWidth": 2
+    }
+  ],
+  "switches": [
+    {
+      "id": "L_pi_+2",
+      "side": "center",
+      "x": -50.866,
+      "y": 37.571,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 1,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "spec": 1
+    },
+    {
+      "id": "L_ri_+2",
+      "side": "center",
+      "x": -29.434,
+      "y": 37.571,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 2,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_mi_+2",
+      "side": "center",
+      "x": -10.384,
+      "y": 37.571,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 3,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_po_+2",
+      "side": "center",
+      "x": 8.666,
+      "y": 37.571,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 4,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpo_+2",
+      "side": "center",
+      "x": 27.715,
+      "y": 37.571,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 5,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpo1_+2",
+      "side": "center",
+      "x": 46.766,
+      "y": 37.571,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 6,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpo2_+2",
+      "side": "center",
+      "x": 65.815,
+      "y": 37.571,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 7,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_pi_+1",
+      "side": "center",
+      "x": -50.866,
+      "y": 18.521,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 1,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "spec": 1
+    },
+    {
+      "id": "L_ri_+1",
+      "side": "center",
+      "x": -29.434,
+      "y": 18.521,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 2,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_mi_+1",
+      "side": "center",
+      "x": -10.384,
+      "y": 18.521,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 3,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_po_+1",
+      "side": "center",
+      "x": 8.666,
+      "y": 18.521,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 4,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpo_+1",
+      "side": "center",
+      "x": 27.715,
+      "y": 18.521,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 5,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpo1_+1",
+      "side": "center",
+      "x": 46.766,
+      "y": 18.521,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 6,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpo2_+1",
+      "side": "center",
+      "x": 65.815,
+      "y": 18.521,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 7,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpi_0",
+      "side": "center",
+      "x": -73.972,
+      "y": -0.529,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 0,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_pi_0",
+      "side": "center",
+      "x": -50.866,
+      "y": -0.529,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 1,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "spec": 1
+    },
+    {
+      "id": "L_ri_0",
+      "side": "center",
+      "x": -29.434,
+      "y": -0.529,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 2,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_mi_0",
+      "side": "center",
+      "x": -10.384,
+      "y": -0.529,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 3,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_po_0",
+      "side": "center",
+      "x": 8.666,
+      "y": -0.529,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 4,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpo_0",
+      "side": "center",
+      "x": 27.715,
+      "y": -0.529,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 5,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpo1_0",
+      "side": "center",
+      "x": 46.766,
+      "y": -0.529,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 6,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpo2_0",
+      "side": "center",
+      "x": 65.815,
+      "y": -0.529,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 7,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpi_-1",
+      "side": "center",
+      "x": -73.972,
+      "y": -19.579,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 0,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_pi_-1",
+      "side": "center",
+      "x": -50.866,
+      "y": -19.579,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 1,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "spec": 1
+    },
+    {
+      "id": "L_ri_-1",
+      "side": "center",
+      "x": -29.434,
+      "y": -19.579,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 2,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_mi_-1",
+      "side": "center",
+      "x": -10.384,
+      "y": -19.579,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 3,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_po_-1",
+      "side": "center",
+      "x": 8.666,
+      "y": -19.579,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 4,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpo_-1",
+      "side": "center",
+      "x": 27.715,
+      "y": -19.579,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 5,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpo1_-1",
+      "side": "center",
+      "x": 46.766,
+      "y": -19.579,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 6,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpo2_-1",
+      "side": "center",
+      "x": 65.815,
+      "y": -19.579,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 7,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_xpi_-2",
+      "side": "center",
+      "x": -73.972,
+      "y": -38.629,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 0,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_pi_-2",
+      "side": "center",
+      "x": -50.866,
+      "y": -38.629,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 1,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "spec": 1
+    },
+    {
+      "id": "L_ri_-2",
+      "side": "center",
+      "x": -27.053,
+      "y": -38.629,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 2,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "spec": 1
+    },
+    {
+      "id": "L_mi_-2",
+      "side": "center",
+      "x": -5.622,
+      "y": -38.629,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 3,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_pri_0",
+      "side": "center",
+      "x": 30.097,
+      "y": -38.629,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 5,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "spec": 2
+    },
+    {
+      "id": "L_pri_+1",
+      "side": "center",
+      "x": 65.815,
+      "y": -38.629,
+      "z": 0,
+      "rotationDeg": 0,
+      "col": 7,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    }
+  ],
+  "peripherals": [],
+  "geometry": {},
+  "hardware": {},
+  "assets": {},
+  "catalog": {
+    "author": "duckyb",
+    "repoUrl": "https://github.com/the-via/keyboards",
+    "license": "GPL-3.0 (key positions: the-via/keyboards, v3/eternal_keypad/eternal_keypad.json); GPL-2.0-or-later (keymap: QMK Firmware 08c662f2, keyboards/eternal_keypad; Copyright 2021 duckyb)",
+    "commitSha": "867205b6e43ada533a9a435de9a67fe11a536cd5"
+  },
+  "keymap": {
+    "sourceFormat": "qmk",
+    "layers": [
+      {
+        "name": "_BASE",
+        "bindings": {
+          "L_pi_+2": "KC_ESC",
+          "L_ri_+2": "KC_1",
+          "L_mi_+2": "KC_2",
+          "L_po_+2": "KC_3",
+          "L_xpo_+2": "KC_4",
+          "L_xpo1_+2": "KC_5",
+          "L_xpo2_+2": "KC_6",
+          "L_pi_+1": "KC_TAB",
+          "L_ri_+1": "KC_Q",
+          "L_mi_+1": "KC_W",
+          "L_po_+1": "KC_E",
+          "L_xpo_+1": "KC_R",
+          "L_xpo1_+1": "KC_T",
+          "L_xpo2_+1": "KC_7",
+          "L_xpi_0": "KC_F13",
+          "L_pi_0": "KC_ENT",
+          "L_ri_0": "KC_A",
+          "L_mi_0": "KC_S",
+          "L_po_0": "KC_D",
+          "L_xpo_0": "KC_F",
+          "L_xpo1_0": "KC_G",
+          "L_xpo2_0": "KC_8",
+          "L_xpi_-1": "KC_F14",
+          "L_pi_-1": "KC_LSFT",
+          "L_ri_-1": "KC_Z",
+          "L_mi_-1": "KC_X",
+          "L_po_-1": "KC_C",
+          "L_xpo_-1": "KC_V",
+          "L_xpo1_-1": "KC_B",
+          "L_xpo2_-1": "KC_9",
+          "L_xpi_-2": "KC_F15",
+          "L_pi_-2": "KC_LCTL",
+          "L_ri_-2": "OSL(_FN)",
+          "L_mi_-2": "KC_LALT",
+          "L_pri_0": "KC_SPC",
+          "L_pri_+1": "LT(_ARROW, KC_0)"
+        }
+      }
+    ]
+  },
+  "flatOnly": true,
+  "handSets": {
+    "medium": {
+      "stamp": {
+        "handSizePreset": "medium",
+        "size": "medium",
+        "facts": {
+          "handLengthMm": 190,
+          "palmWidthMm": 90,
+          "palmAtKnuckleCrestMm": 89,
+          "pointerWristToTipMm": 175,
+          "pointerMcpToTipMm": 107,
+          "middleWristToTipMm": 190,
+          "middleMcpToTipMm": 119,
+          "ringWristToTipMm": 182,
+          "ringMcpToTipMm": 116,
+          "pinkyWristToTipMm": 149,
+          "pinkyMcpToTipMm": 91,
+          "thumbWristToTipMm": 127,
+          "thumbCmcToTipMm": 116,
+          "thumbMcpToTipMm": 77,
+          "thumbIpToTipMm": 38,
+          "pointerRestSpreadMm": 18.5,
+          "pointerRestSetbackMm": -3.5,
+          "pointerRestHeightMm": 11.25,
+          "ringRestSpreadMm": -16.1,
+          "ringRestSetbackMm": -9.1,
+          "ringRestHeightMm": 4,
+          "pinkyRestSpreadMm": -28,
+          "pinkyRestSetbackMm": -17.7,
+          "pinkyRestHeightMm": 20,
+          "thumbRestSpreadMm": 66.9,
+          "thumbRestSetbackMm": -74,
+          "thumbRestHeightMm": -8
+        },
+        "biometrics": {
+          "handLength": 190,
+          "palmWidth": 90,
+          "middleFingerLength": 119,
+          "indexFingerLength": 107,
+          "ringFingerLength": 116,
+          "pinkyFingerLength": 91,
+          "thumbLength": 77
+        },
+        "rowGapMm": 0,
+        "columnGapMm": 0,
+        "heightDisparityScale": 0.5,
+        "staggerDisparityScale": 1,
+        "fingerArcOffsetDeg": {
+          "pointer": {
+            "near": 4,
+            "far": 5
+          },
+          "middle": {
+            "near": 5,
+            "far": 4
+          },
+          "ring": {
+            "near": 7,
+            "far": 5
+          },
+          "pinky": {
+            "near": 6,
+            "far": 4
+          }
+        },
+        "fingerSplayDeg": {
+          "pointer": 0,
+          "middle": 0,
+          "ring": 0,
+          "pinky": 2
+        },
+        "extendedSplayDeg": {
+          "xpi": 1.5
+        },
+        "tipOffsets": {
+          "digits": {
+            "pointer": {
+              "spreadMm": 0,
+              "setbackMm": 0,
+              "heightMm": 0
+            },
+            "middle": {
+              "spreadMm": 0,
+              "setbackMm": 0,
+              "heightMm": 0
+            },
+            "ring": {
+              "spreadMm": 0,
+              "setbackMm": 0,
+              "heightMm": 0
+            },
+            "pinky": {
+              "spreadMm": 0,
+              "setbackMm": 0,
+              "heightMm": 0
+            },
+            "thumb": {
+              "spreadMm": 0,
+              "setbackMm": 0,
+              "heightMm": 0
+            }
+          },
+          "extended": {}
+        }
+      },
+      "handPoseMoves": {
+        "L_pi_+2": {
+          "offsetX": -2.102,
+          "stamp": {
+            "position": [
+              -53.9971,
+              23.371,
+              0
+            ],
+            "rotationDeg": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "L_pi_+1": {
+          "offsetX": -2.102,
+          "stamp": {
+            "position": [
+              -53.9971,
+              4.321,
+              0
+            ],
+            "rotationDeg": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "L_pi_0": {
+          "offsetX": -2.102,
+          "stamp": {
+            "position": [
+              -53.9971,
+              -14.729,
+              0
+            ],
+            "rotationDeg": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "L_pi_-1": {
+          "offsetX": -2.102,
+          "stamp": {
+            "position": [
+              -53.9971,
+              -33.779,
+              0
+            ],
+            "rotationDeg": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "L_pi_-2": {
+          "offsetX": -2.102,
+          "stamp": {
+            "position": [
+              -53.9971,
+              -52.829,
+              0
+            ],
+            "rotationDeg": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "case": {
+    "underPcbClearanceMm": 7.1
+  },
+  "assignment": {
+    "hands": {
+      "left": {
+        "columns": {
+          "xpo": [
+            "L_xpo_+2",
+            "L_xpo_+1",
+            "L_xpo_0",
+            "L_xpo_-1"
+          ],
+          "xpi": [
+            "L_xpi_-2",
+            "L_xpi_-1",
+            "L_xpi_0"
+          ],
+          "pi": [
+            "L_pi_-2",
+            "L_pi_-1",
+            "L_pi_0",
+            "L_pi_+1",
+            "L_pi_+2"
+          ],
+          "ri": [
+            "L_ri_-2",
+            "L_ri_-1",
+            "L_ri_0",
+            "L_ri_+1",
+            "L_ri_+2"
+          ],
+          "mi": [
+            "L_mi_-1",
+            "L_mi_0",
+            "L_mi_+1",
+            "L_mi_+2",
+            "L_mi_-2"
+          ],
+          "po": [
+            "L_po_+2",
+            "L_po_+1",
+            "L_po_0",
+            "L_po_-1"
+          ],
+          "xpo1": [
+            "L_xpo1_+2",
+            "L_xpo1_+1",
+            "L_xpo1_0",
+            "L_xpo1_-1"
+          ],
+          "xpo2": [
+            "L_xpo2_+2",
+            "L_xpo2_+1",
+            "L_xpo2_0",
+            "L_xpo2_-1"
+          ]
+        },
+        "homeKeys": {
+          "po": "L_po_0",
+          "xpo": "L_xpo_0",
+          "pi": "L_pi_0",
+          "ri": "L_ri_0",
+          "mi": "L_mi_0",
+          "xpo1": "L_xpo1_0",
+          "xpo2": "L_xpo2_0",
+          "xpi": "L_xpi_0"
+        },
+        "thumbRows": [
+          [
+            "L_pri_0",
+            "L_pri_+1"
+          ]
+        ],
+        "thumbs": [
+          "L_pri_0",
+          "L_pri_+1"
+        ],
+        "neither": [],
+        "primaryThumb": "L_pri_0"
+      }
+    }
+  }
+}

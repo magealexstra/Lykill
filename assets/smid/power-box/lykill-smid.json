@@ -1,0 +1,34 @@
+{
+  "id": "power-box",
+  "name": "Power box",
+  "kind": "box",
+  "size": { "lengthMm": 100, "widthMm": 100, "heightMm": 100 },
+  "panels": {
+    "top": {
+      "outline": { "shape": "rectangle", "cornerRadiusMm": 0 },
+      "parts": []
+    },
+    "front": {
+      "outline": { "shape": "rectangle", "cornerRadiusMm": 0 },
+      "parts": [
+        { "id": "rocker", "kind": "powerSwitch", "type": "rocker", "x": -22, "y": 0, "yawDeg": 0 },
+        { "id": "round", "kind": "powerSwitch", "type": "round", "x": 22, "y": 0, "yawDeg": 0 }
+      ]
+    },
+    "back": {
+      "outline": { "shape": "rectangle", "cornerRadiusMm": 0 },
+      "parts": []
+    },
+    "left": {
+      "outline": { "shape": "rectangle", "cornerRadiusMm": 0 },
+      "parts": []
+    },
+    "right": {
+      "outline": { "shape": "rectangle", "cornerRadiusMm": 0 },
+      "parts": []
+    }
+  },
+  "screwSize": "M3",
+  "screwHeadStyle": "counterbored",
+  "feet": { "diameterMm": 8, "depthMm": 1.5 }
+}

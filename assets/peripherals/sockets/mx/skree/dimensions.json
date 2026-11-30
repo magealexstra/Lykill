@@ -1,0 +1,64 @@
+{
+  "name": "Skree MX Socket",
+  "category": "sockets",
+  "sub_category": "mx",
+  "part": {
+    "kind": "keySocket",
+    "kindName": "Key socket",
+    "id": "skree",
+    "label": "Skree Socket",
+    "desc": "The low profile Skree MX socket, 18 x 18 mm, in a north-LED and a south-LED model",
+    "model": "",
+    "modelFrame": "socket",
+    "socket": {
+      "sublabel": "Low profile MX socket",
+      "takes": [
+        "MX"
+      ],
+      "pcbOnly": false,
+      "handWiredOnly": false,
+      "clearanceMm": 6.3,
+      "modelHeightMm": 6.3,
+      "seatAboveMm": 0,
+      "ledSides": {
+        "north": "socket-mx-skree-north-led.glb",
+        "south": "socket-mx-skree-south-led.glb"
+      },
+      "band": [
+        {
+          "path": "assets/peripherals/sockets/mx/skree/socket-mx-skree-north-led.glb",
+          "widthXMm": 18,
+          "lengthYMm": 18,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -4.7,
+          "bandTopZMm": 0,
+          "heightMm": 4.7,
+          "datumShiftMm": 0,
+          "aboveMm": 0,
+          "belowMm": 1.6,
+          "solids": 1,
+          "sha256": "3883bba5c8c521f7692498a99f78e63f7919c480f3937e0b9c3b69e598195bb6",
+          "measured": "2026-10-07"
+        },
+        {
+          "path": "assets/peripherals/sockets/mx/skree/socket-mx-skree-south-led.glb",
+          "widthXMm": 18,
+          "lengthYMm": 18,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -4.7,
+          "bandTopZMm": 0,
+          "heightMm": 4.7,
+          "datumShiftMm": 0,
+          "aboveMm": 0,
+          "belowMm": 1.6,
+          "solids": 1,
+          "sha256": "9f58648e9c70cdb6394eb1a70a6ca0bf7cd11bf24d222f4859ed9f2415d1356f",
+          "measured": "2026-10-07"
+        }
+      ],
+      "bandNote": "written by `npm run sockets:measure -- --bands`; never by hand"
+    }
+  }
+}

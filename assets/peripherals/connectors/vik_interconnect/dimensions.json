@@ -1,0 +1,210 @@
+{
+  "name": "VIK Data Interconnect Standard 12-Pin FPC/FFC Connector",
+  "category": "connectors",
+  "sub_category": "vik_interconnect",
+  "connector_type": "surface_mount_horizontal_clamshell",
+  "manufacturer_part_number": "HDGC0513-xxCL-GF",
+  "lcsc_part_number": "C2919479",
+  "manufacturer": "Shenzhen Huade Co-Create Technology",
+  "pin_count": 12,
+  "pitch_mm": 0.5,
+  "cable_specification": {
+    "type": "FFC / FPC Flat Flexible Cable",
+    "conductor_pitch_mm": 0.5,
+    "pin_count": 12,
+    "contact_type": "Bottom Contact",
+    "cable_thickness_with_stiffener_mm": 0.3,
+    "insertion_depth_mm": 2.0
+  },
+  "physical_dimensions_mm": {
+    "width_x_mm": 7.7,
+    "body_width_mm": 6.6,
+    "depth_y_mm": 3.35,
+    "depth_open_y_mm": 4.35,
+    "height_z_mm": 1.35
+  },
+  "keepout_envelope_mm": {
+    "width_x_mm": 8.5,
+    "depth_y_mm": 7.85,
+    "height_z_mm": 2.5
+  },
+  "module_standard_sizes_mm": {
+    "small_module": {
+      "width_mm": 22.0,
+      "length_mm": 22.0,
+      "mounting_hole_diameter_mm": 2.2,
+      "mounting_screw": "M2",
+      "mounting_hole_spacing_mm": 18.0,
+      "hole_corner_inset_mm": 2.0
+    },
+    "large_module": {
+      "width_mm": 32.0,
+      "length_mm": 32.0,
+      "mounting_hole_diameter_mm": 2.2,
+      "mounting_screw": "M2",
+      "mounting_hole_spacing_mm": 28.0,
+      "hole_corner_inset_mm": 2.0
+    }
+  },
+  "electrical_specifications": {
+    "logic_voltage_vdc": 3.3,
+    "rated_voltage_vac_vdc": 50.0,
+    "rated_current_per_pin_amps": 0.5,
+    "contact_resistance_mohm_max": 30.0,
+    "insulation_resistance_mohm_min": 500.0,
+    "dielectric_withstanding_voltage_vac": 200.0,
+    "operating_temperature_celsius": [
+      -25,
+      85
+    ]
+  },
+  "pinout": [
+    {
+      "pin": 1,
+      "name": "GND",
+      "description": "Ground Reference"
+    },
+    {
+      "pin": 2,
+      "name": "VCC",
+      "description": "3.3V Power Supply Rail"
+    },
+    {
+      "pin": 3,
+      "name": "SDA",
+      "description": "I2C Serial Data"
+    },
+    {
+      "pin": 4,
+      "name": "SCL",
+      "description": "I2C Serial Clock"
+    },
+    {
+      "pin": 5,
+      "name": "RGB",
+      "description": "Addressable WS2812/SK6812 LED Signal"
+    },
+    {
+      "pin": 6,
+      "name": "INT",
+      "description": "Interrupt Request / Display Reset"
+    },
+    {
+      "pin": 7,
+      "name": "SCK",
+      "description": "SPI Serial Clock"
+    },
+    {
+      "pin": 8,
+      "name": "MOSI",
+      "description": "SPI Master Out Slave In"
+    },
+    {
+      "pin": 9,
+      "name": "MISO",
+      "description": "SPI Master In Slave Out"
+    },
+    {
+      "pin": 10,
+      "name": "CS",
+      "description": "SPI Primary Peripheral Chip Select"
+    },
+    {
+      "pin": 11,
+      "name": "GPIO1",
+      "description": "General Purpose IO / Secondary CS / Optical Sensor Motion"
+    },
+    {
+      "pin": 12,
+      "name": "GPIO2",
+      "description": "General Purpose IO / Optical Sensor Shutdown / Reset"
+    }
+  ],
+  "cad_model": "VIK_board_NV1.stl",
+  "mesh_model": "VIK_board_NV1.stl",
+  "datasheet_reference": "vik_interconnect_datasheet.pdf",
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "the mount with the VIK board on its floor, its box the mount's own (bodyBoxMm); clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall), nothing over its tallest component, the real body"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top (it has no sleeve), its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "vikBreakout",
+    "kindName": "VIK breakout",
+    "categories": ["breakout"],
+    "label": "VIK breakout",
+    "modelFrame": "mount",
+    "boardHeightMm": 3.65,
+    "attach": "wall",
+    "landing": "back",
+    "modelNote": "VIK_breakout_mount_NV2.stl and VIK_board_NV1.stl are drawn in one frame, y up, the mount's floor top at y 2 with the board's underside on it at the STL's y 0 lifted 2 mm, the rear bar at +z and the front arms at -z. Rear: both GLBs keep the STL's axes (`--keep-axes`), the mount lifted 1 mm so its bottom pads' faces are y 0 and its floor top y 3; the board as drawn, its underside at y 0, seated 3 mm up. Bottom: both GLBs are the STLs turned a quarter about x by the converter's own turn, (x, y, z) to (x, -z, y), so the bottom pads' faces are the low-z end (z 0, `--top-at -1`) and the rear bar the low y, both lifted 12 mm in y (`--shift-y-mm 12`) so the mount is y 0 to 24; the board's underside at z 0 (`--top-at 0`), raised 3 mm along z onto the floor top by its seat faces",
+    "variantsAre": "mountings",
+    "variants": {
+      "vik_breakout_rear": {
+        "id": "vik_breakout_rear",
+        "variantLabel": "Rear",
+        "desc": "The VIK breakout board on its mount, set inside the case on a wall by its rear face: the rear goes 3 mm into the wall and is merged with it, never through to the outside; no opening is cut. The ribbon cable leaves between the front arms",
+        "model": "VIK_board_NV1_rear.glb",
+        "thumb": "VIK_board_NV1_rear.thumb.png",
+        "mount": {
+          "file": "VIK_breakout_mount_NV2_rear.glb",
+          "boxMm": { "min": [-12.0, 0.0, -12.0], "max": [12.0, 8.0, 12.0] },
+          "boardSeatYMm": 3.0,
+          "faceEnd": "highZ",
+          "faceName": "rear",
+          "embedMm": 1.5,
+          "bodyBoxMm": { "min": [-12.0, 0.0, -12.0], "max": [12.0, 8.0, 12.0] },
+          "bodyBoxNote": "the mount holds the board inside its walls and under its rear lip: the keep-out is the mount box itself",
+          "band": { "widthMm": 22.0, "heightMm": 7.0, "depthMm": 1.5, "centreMm": [0.0, 3.5], "faceZMm": 12.0 },
+          "bandNote": "the rear bar's face, x -11 to 11 and y 0 to 7, the depth the rear goes into the wall: 1.5 mm (z 12 to 10.5), short of the board's slot under the rear lip, which runs to 1.5 mm from the face (the bar's section holds the same to 3 mm in)",
+          "arms": [
+            { "name": "pad-nx-front", "normal": [-1, 0, 0], "centreMm": [-12.0, 3.0, -6.5], "rectMm": [3.0, 3.0], "rectAxes": ["y", "z"] },
+            { "name": "pad-nx-rear", "normal": [-1, 0, 0], "centreMm": [-12.0, 3.0, 6.5], "rectMm": [3.0, 3.0], "rectAxes": ["y", "z"] },
+            { "name": "pad-px-front", "normal": [1, 0, 0], "centreMm": [12.0, 3.0, -6.5], "rectMm": [3.0, 3.0], "rectAxes": ["y", "z"] },
+            { "name": "pad-px-rear", "normal": [1, 0, 0], "centreMm": [12.0, 3.0, 6.5], "rectMm": [3.0, 3.0], "rectAxes": ["y", "z"] }
+          ],
+          "armsNote": "the four side pads, 3 x 3 mm faces 1 mm proud of the mount's sides at x -12 and 12, y 1.5 to 4.5, z -8 to -5 and 5 to 8"
+        }
+      },
+      "vik_breakout_bottom": {
+        "id": "vik_breakout_bottom",
+        "variantLabel": "Bottom",
+        "desc": "The VIK breakout board on its mount, set inside the case on a wall by its bottom face: its three bottom pads stand on the wall and are merged into it, leaving the wire channels under the board open; no opening is cut",
+        "model": "VIK_board_NV1_bottom.glb",
+        "thumb": "VIK_board_NV1_bottom.thumb.png",
+        "seatFaces": { "partZMm": 0.0, "socketZMm": 3.0 },
+        "mount": {
+          "file": "VIK_breakout_mount_NV2_bottom.glb",
+          "boxMm": { "min": [-12.0, 0.0, 0.0], "max": [12.0, 24.0, 8.0] },
+          "boardSeatYMm": 0.0,
+          "faceEnd": "lowZ",
+          "faceName": "bottom",
+          "embedMm": 0.0,
+          "bodyBoxMm": { "min": [-12.0, 0.0, 0.0], "max": [12.0, 24.0, 8.0] },
+          "bodyBoxNote": "the mount holds the board inside its walls and under its rear lip: the keep-out is the mount box itself",
+          "band": { "widthMm": 22.0, "heightMm": 24.0, "depthMm": 1.0, "centreMm": [0.0, 12.0], "faceZMm": 0.0 },
+          "bandNote": "the outline of the three bottom pads, x -11 to 11 and y 0 to 24, 1 mm deep (z 0 to 1, the channels' height)",
+          "arms": [
+            { "name": "pad-bottom-rear", "normal": [0, 0, -1], "centreMm": [0.0, 2.5, 0.0], "rectMm": [22.0, 5.0], "rectAxes": ["x", "y"] },
+            { "name": "pad-bottom-front-nx", "normal": [0, 0, -1], "centreMm": [-7.0, 19.5, 0.0], "rectMm": [8.0, 9.0], "rectAxes": ["x", "y"] },
+            { "name": "pad-bottom-front-px", "normal": [0, 0, -1], "centreMm": [7.0, 19.5, 0.0], "rectMm": [8.0, 9.0], "rectAxes": ["x", "y"] }
+          ],
+          "armsNote": "the three bottom pads, each the largest rectangle whole on its face at z 0: the rear pad x -11 to 11, y 0 to 5 (its face runs on to y 7 beside the board pocket, left out); the front pads x 3 to 11 and -11 to -3, y 15 to 24 (their faces run on to y 13 beside the pocket, left out); between them the forward channel (x -3 to 3) and the two side channels (y 7 to 13), 1 mm deep"
+        }
+      }
+    }
+  }
+}

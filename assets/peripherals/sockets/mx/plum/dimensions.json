@@ -1,0 +1,64 @@
+{
+  "name": "Plum / Twist MX PCB Socket",
+  "category": "sockets",
+  "sub_category": "mx",
+  "part": {
+    "kind": "keySocket",
+    "kindName": "Key socket",
+    "id": "plum_twist",
+    "label": "Plum / Twist",
+    "desc": "The reinforced MX PCB socket, 18.7 x 18.7 mm, in a north-LED and a south-LED model",
+    "model": "",
+    "modelFrame": "socket",
+    "socket": {
+      "sublabel": "Reinforced PCB socket",
+      "takes": [
+        "MX"
+      ],
+      "pcbOnly": false,
+      "handWiredOnly": false,
+      "clearanceMm": 9.52,
+      "modelHeightMm": 9.12,
+      "seatAboveMm": 0,
+      "ledSides": {
+        "north": "socket-mx-pcb-plum-north-led.glb",
+        "south": "socket-mx-pcb-plum-south-led.glb"
+      },
+      "band": [
+        {
+          "path": "assets/peripherals/sockets/mx/plum/socket-mx-pcb-plum-north-led.glb",
+          "widthXMm": 18.7,
+          "lengthYMm": 18.7,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -4.2,
+          "bandTopZMm": 0,
+          "heightMm": 4.2,
+          "datumShiftMm": 0,
+          "aboveMm": 0,
+          "belowMm": 4.92,
+          "solids": 1,
+          "sha256": "979634953cfd42511358ac99d1974bf0f8391b9f4127e94659b9e1277a2bdec3",
+          "measured": "2026-10-07"
+        },
+        {
+          "path": "assets/peripherals/sockets/mx/plum/socket-mx-pcb-plum-south-led.glb",
+          "widthXMm": 18.7,
+          "lengthYMm": 18.7,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -4.2,
+          "bandTopZMm": 0,
+          "heightMm": 4.2,
+          "datumShiftMm": 0,
+          "aboveMm": 0,
+          "belowMm": 4.92,
+          "solids": 1,
+          "sha256": "cc0fccd94368f666cb64548a8f8658bc5b716dfd88e5da5797cadfb334e1a5e5",
+          "measured": "2026-10-07"
+        }
+      ],
+      "bandNote": "written by `npm run sockets:measure -- --bands`; never by hand"
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "name": "USB-C 6-pin breakout",
+  "category": "connectors",
+  "sub_category": "usb_c",
+  "cad_model": "usb_type-c_6pin_breakout.stl",
+  "mesh_model": "usb_type-c_6pin_breakout.stl",
+  "pcb_thickness_mm": 1.6,
+  "componentHeightMm": 3.4,
+  "portProfiles": {
+    "usb-c": {
+      "shape": "rect",
+      "sizeMm": [
+        12.35,
+        6.5
+      ],
+      "cornerMm": 1.5,
+      "clearanceMm": 0.4,
+      "source": "the USB Type-C plug's overmold at the USB-IF maximum (12.35 wide, 6.5 tall), the hole one shape the whole way through; the r 1.5 corners and the 0.4 mm clearance a side are Mage's: the hole as cut 13.15 x 7.3, corners r 1.9; the same profile, figure for figure, as microcontrollers/pro_micro_standard (Mage 2026-10-24: the USB-C breakouts take the same hole as the Pro Micro and almost every MCU)"
+    }
+  },
+  "ports": [
+    {
+      "name": "USB-C",
+      "profile": "usb-c",
+      "faceCentreMm": [
+        0.0,
+        3.35,
+        0.0
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "widthAxis": [
+        1,
+        0,
+        0
+      ],
+      "holeStartBehindFaceMm": 1.91,
+      "shellMm": [
+        9.0,
+        3.3
+      ],
+      "source": {
+        "frame": "the part's model frame, the board GLB usb_type-c_6pin_breakout.glb as the part draws it (modelFrame mount: x across, y up from the board's underside, z along with the port at the low end; the mount seats it boardSeatYMm up)",
+        "faceCentreMm": "the receptacle's mouth face: the z 0 face of the board GLB, its tip (58 faces facing -z on the plane z 0, area 27.35 mm2, x -4.498 to 4.498, y 1.7 to 5.0, area centroid (0, 3.35, 0)); the receptacle is modelled solid; read with trimesh 2026-10-24",
+        "axis": "out of the mouth face, its outward normal, -z (the face's triangles face -z; the port is at the model's low z end)",
+        "widthAxis": "x, the receptacle's long side",
+        "shellMm": "the receptacle's outer section, 8.996 x 3.3 (trimesh section of usb_type-c_6pin_breakout.glb at z 0.3, 3 and 7: x -4.498 to 4.498, y 1.7 to 5.0, constant from the tip to z 7.2; the part's own size, not cut to)",
+        "holeStartBehindFaceMm": "the mount's neck plate (usb_type-c_6pin_breakout_mount_NV2.glb) runs from z 0.0 to z 1.51 (section of its fill inside the profile's 13.15 x 7.3 hole window, 0.66 to 0.19 between z 1.49 and 1.53), 1.51 behind the face; 0.4 mm more, the nozzle's width, so nothing of it is left behind the hole's start"
+      }
+    }
+  ],
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "planMm": {
+      "min": [
+        -10.85,
+        0.0
+      ],
+      "max": [
+        10.85,
+        14.45
+      ]
+    },
+    "source": "the breakout on usb_type-c_6pin_breakout.glb in the mount frame (x across, z along, the port at low z), trimesh 2026-10-18; clearanceMm: the MCU box rule, per face of its outline: 0 below it (Below starts at the part's main body's bottom, Mage 2026-10-24), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "usbC",
+    "kindName": "USB-C",
+    "categories": ["usbC", "breakout"],
+    "id": "usb_c_6pin_breakout",
+    "label": "USB-C 6-pin breakout",
+    "desc": "A USB-C receptacle on a 6-pin breakout board, in its mount set through a wall of the case with its face flush with the wall's outside",
+    "model": "usb_type-c_6pin_breakout.glb",
+    "thumb": "usb_type-c_6pin_breakout.thumb.png",
+    "modelFrame": "mount",
+    "boardHeightMm": 5.0,
+    "modelNote": "the mount STL is drawn with the port along +y (its face at y 3.5) and the board STL with the port along -z (its PCB under the receptacle); both GLBs are in the mount frame: the mount turned a quarter about x (the port along +z at the low end, the post bores along y) and lifted 8 mm so its floor is y 0 and its end face z -3.5; the board STL moved (0, -1.8, +8.1) from the mount's frame turn (its PCB top against the posts' end faces, the receptacle's tip in the neck at z 0) and lifted 1.6 mm so its PCB underside is y 0, its seat on the mount at y 4.6, 2026-10-18",
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "landing": "back",
+    "mount": {
+      "file": "usb_type-c_6pin_breakout_mount_NV2.glb",
+      "boxMm": {
+        "min": [
+          -13.0,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          13.0,
+          16.0,
+          7.396
+        ]
+      },
+      "boardSeatYMm": 4.6,
+      "faceEnd": "lowZ",
+      "openings": [
+        {
+          "name": "USB-C",
+          "shape": "rect",
+          "sizeMm": [
+            9.0,
+            3.3
+          ],
+          "centreMm": [
+            0.0,
+            7.95
+          ],
+          "frame": "the end face: x across, y up from the mount floor"
+        }
+      ],
+      "openingsNote": "a rounded slot (corner radius half its height); the schema's rect is its bounding rectangle; the receptacle's section 0.05 mm behind its tip on usb_type-c_6pin_breakout.stl, in the mount frame, trimesh 2026-10-18",
+      "seatNote": "board in the mount: the PCB top against the posts' end faces (STL z -1.8), the connector tip at the neck, mount and board crossing by 0 mm3, trimesh and Manifold 2026-10-18",
+      "bodyBoxMm": {
+        "min": [
+          -13.0,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          13.0,
+          16.0,
+          7.396
+        ]
+      },
+      "bodyBoxNote": "the mount encloses the breakout on its seat: the keep-out is the mount box itself",
+      "arms": [],
+      "band": {
+        "widthMm": 26.0,
+        "heightMm": 16.0,
+        "depthMm": 5.0,
+        "centreMm": [
+          0.0,
+          8.0
+        ],
+        "faceZMm": -3.5,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off usb_type-c_6pin_breakout_mount_NV2.glb (the exact conversion of usb_type-c_6pin_breakout_mount_NV2.stl) 2026-10-18: the outer outline of the section just inside the end face, constant to this depth"
+      }
+    }
+  }
+}

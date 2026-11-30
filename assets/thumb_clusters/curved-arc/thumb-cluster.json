@@ -1,0 +1,23 @@
+{
+  "id": "curved-arc",
+  "builtIn": true,
+  "name": "Curved Arc",
+  "hands": {
+    "left": {
+      "primaryKeyId": "L_th_0",
+      "keys": [
+        {"keyId": "L_th_0", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Space"},
+        {"keyId": "L_th_1", "position": [19.060562, 6.920342, -3.445089], "rotationDeg": -14.744662, "tiltXDeg": -7.321005, "tiltYDeg": 10.741345, "unitWidth": 1, "unitHeight": 1, "legend": "Bksp"},
+        {"keyId": "L_th_2", "position": [-20.863291, -4.596021, -1.143299], "rotationDeg": 10.402453, "tiltXDeg": 2.047215, "tiltYDeg": -13.496365, "unitWidth": 1, "unitHeight": 1, "legend": "Tab"}
+      ]
+    },
+    "right": {
+      "primaryKeyId": "R_th_0",
+      "keys": [
+        {"keyId": "R_th_0", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Space"},
+        {"keyId": "R_th_1", "position": [-19.060562, 6.920342, -3.445089], "rotationDeg": 14.744662, "tiltXDeg": -7.321005, "tiltYDeg": -10.741345, "unitWidth": 1, "unitHeight": 1, "legend": "Bksp"},
+        {"keyId": "R_th_2", "position": [20.863291, -4.596021, -1.143299], "rotationDeg": -10.402453, "tiltXDeg": 2.047215, "tiltYDeg": 13.496365, "unitWidth": 1, "unitHeight": 1, "legend": "Tab"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "josukey-hand-wired",
+  "name": "Josukey (Hand-Wired)",
+  "hands": {
+    "left": {
+      "primaryKeyId": "L_SW17",
+      "keys": [
+        {
+          "keyId": "L_SW16",
+          "position": [
+            -20.009985,
+            -3.136959,
+            0
+          ],
+          "rotationDeg": 18,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": ""
+        },
+        {
+          "keyId": "L_SW17",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotationDeg": 0,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": ""
+        },
+        {
+          "keyId": "L_SW18",
+          "position": [
+            19.961974,
+            -3.187414,
+            0
+          ],
+          "rotationDeg": -18,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": ""
+        }
+      ]
+    },
+    "right": {
+      "primaryKeyId": "R_SW17",
+      "keys": [
+        {
+          "keyId": "R_SW18",
+          "position": [
+            -19.961974,
+            -3.187414,
+            0
+          ],
+          "rotationDeg": 18,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": ""
+        },
+        {
+          "keyId": "R_SW17",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotationDeg": 0,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": ""
+        },
+        {
+          "keyId": "R_SW16",
+          "position": [
+            20.009985,
+            -3.136959,
+            0
+          ],
+          "rotationDeg": -18,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": ""
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "name": "AKNES AK207 TMR Joystick",
+  "category": "joysticks",
+  "sub_category": "aknes-ak207-tmr-joystick",
+  "cad_model": "aknes_ak207_tmr_joystick_NV2.stl",
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body; read from the HW-504 joystick folder's dimensions.json, the catalog's figure for a part with a mount"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card; read from the HW-504 joystick folder's dimensions.json"
+  },
+  "measuredMm": {
+    "source": "read off the two STLs (and again off the two GLBs made from them, the same figures) with the ingestion venv, trimesh and manifold3d, in the converter's frame (x across, y along, z up the stick's axis): plan slices of each model, and the joystick moved against the mount and read by intersection volume; the mount's own face and the joystick's own face are the seat",
+    "joystick": {
+      "boundsMm": {
+        "min": [-11.297, -10.586, -5.36],
+        "max": [13.377, 13.41, 8.09]
+      },
+      "frameNote": "the GLB frame: the stick's axis on x = y = 0 (the shaft's 3.0 mm ring and the mount's 19.5 mm opening both centre there), the flange's top face (the shoulder that meets the mount) at z 0, the module's underside at z -5.36",
+      "layersMm": [
+        { "name": "ears", "zMm": [-5.36, -3.51], "planMm": [24.67, 15.35], "note": "x -11.30 to 13.38, y -6.74 to 8.61; two 1.5 mm screw holes at (-8.92, 6.86) and (11.59, -3.70); the top face (z -3.51) is the second shoulder" },
+        { "name": "body", "zMm": [-3.51, -0.71], "planMm": [19.0, 15.35], "note": "x -10.12 to 8.88, y -6.74 to 8.61, chamfered corners" },
+        { "name": "flange", "zMm": [-0.71, 0.0], "planMm": [21.17, 24.0], "note": "a 21.17 mm disc, x -10.57 to 10.60, y -10.59 to 13.41 with its key tab at (0, 11.4) carrying a 2.0 mm hole; its top face (z 0) is the first shoulder" },
+        { "name": "dome", "zMm": [0.0, 4.25], "planMm": [19.0, 19.0], "note": "a 19.0 mm round to z 1.3, then tapering to the 3.0 mm shaft at z 4.25" },
+        { "name": "shaft", "zMm": [4.25, 4.6], "planMm": [3.0, 3.0], "note": "the 3.0 mm round stick" },
+        { "name": "thumb cap", "zMm": [4.6, 8.09], "planMm": [17.5, 17.5], "note": "flaring from the shaft to 17.5 mm across at z 6.5 to 7.5, the stick's top at z 8.09" }
+      ]
+    },
+    "mount": {
+      "boundsMm": {
+        "min": [-15.0, -15.0, -7.01],
+        "max": [15.0, 15.0, 0.0]
+      },
+      "frameNote": "the GLB frame: the plate 30.0 x 30.0 mm square (four square corners) centred on the stick's axis, its outer face at z 0 and its underside at z -7.01",
+      "stickOpening": { "roundMm": 19.5, "zMm": [-1.5, 0.0], "leadInMm": "0.45 mm, 19.72 mm across at z -0.2 and about 20.4 mm at the face itself" },
+      "flangePocket": { "zMm": [-5.01, -1.5], "planMm": [22.43, 24.24], "note": "x -10.74 to 11.69, y -10.74 to 13.50, the 21.17 mm flange with its key tab and the ears' lobes; its ceiling, z -1.5, is the first shoulder; two 2.0 mm blind pilot holes up from the body pocket's ceiling (z -5.01) to z -1.5 (3.5 mm deep) at (-8.80, 6.79) and (11.60, -3.51), 0.12 and 0.19 mm off the module's ear holes (-8.92, 6.86) and (11.59, -3.70)" },
+      "bodyPocket": { "zMm": [-7.01, -5.01], "planMm": [25.55, 24.24], "note": "x -11.67 to 13.88, y -10.74 to 13.50, the module's ears and body; its ceiling, z -5.01, is the second shoulder" },
+      "fixingHoles": { "diameterMm": 3.0, "centresMm": [[-9.7, 12.0], [-8.7, -10.7]], "zMm": [-7.01, -3.01], "note": "blind from the underside, 4.0 mm deep, 3.28 mm across at their mouths" }
+    },
+    "seat": {
+      "partFaceZMm": 0.0,
+      "socketFaceZMm": -1.5,
+      "liftMm": -1.5,
+      "secondShoulder": "the ears' top (z -3.51 in the GLB) lands on the body pocket's ceiling (z -5.01) at the same lift: the two shoulders are 3.51 and 3.51 mm apart (read 3.511 and 3.508 off the STLs)",
+      "overlapAtSeatMm3": 0.005,
+      "overlapNote": "the joystick moved up the mount's axis from below: no intersection until its flange meets the ceiling, where it stops at the lift of -1.5 (0.005 mm3 at the seat, float rounding), 8.5 mm3 at 0.04 mm higher; the module's underside (z -6.86 seated) is 0.15 mm inside the mount's underside (z -7.01)",
+      "playMm": {
+        "plusX": 0.115,
+        "minusX": 0.107,
+        "plusY": 0.062,
+        "minusY": 0.156,
+        "domeInOpening": 0.26,
+        "note": "how far the joystick can slide in plan from its seat before the models intersect (the least 0.06 mm, +y), and the dome's radial gap in the stick opening (19.0 mm in 19.5 mm); the models carry no print tolerance, so the plate or the print's fit takes the 0.4 mm"
+      }
+    }
+  },
+  "part": {
+    "kind": "joystick",
+    "kindName": "Joystick",
+    "categories": ["joysticks"],
+    "id": "aknes-ak207-tmr",
+    "label": "AKNES AK207 TMR joystick",
+    "desc": "The AKNES AK207 TMR (tunnel magnetoresistance) two-axis thumb joystick, set into its printed mount from below with the stick coming out of the mount's round opening; the mount is set in the faceplate (or a wall)",
+    "model": "aknes_ak207_tmr_joystick_NV2.glb",
+    "modelFrame": "mount",
+    "thumb": "aknes_ak207_tmr_joystick_NV2.thumb.png",
+    "modelNote": "aknes_ak207_tmr_joystick_NV2.stl turned a quarter about x into the mount's axes, (x, y, z) to (x, -z, y), by the repo converter: the stick's axis on x = y = 0, the flange's top face at z 0 (--top-at 5.36 --shift-x-mm 1.205 --shift-y-mm 0.9346), the stick up +z; the module's underside at z -5.36, the stick's top at z 8.09",
+    "attach": "wall",
+    "landing": "innerSide",
+    "seatFaces": {
+      "partZMm": 0.0,
+      "socketZMm": -1.5,
+      "note": "the module's flange top (its model's z 0, 5.36 above its underside) against the mount's flange pocket ceiling (z -1.5, 1.5 below its outer face), from below; the module's ears' top and the mount's body pocket ceiling meet at the same lift; read off both models, and the joystick moved against the mount by intersection, none below a lift of -1.5"
+    },
+    "mount": {
+      "file": "aknes_ak207_tmr_joystick_mount_NV5.glb",
+      "boxMm": {
+        "min": [-15.0, -15.0, -7.01],
+        "max": [15.0, 15.0, 0.0]
+      },
+      "boardSeatYMm": 0.0,
+      "faceEnd": "highZ",
+      "openings": [
+        {
+          "name": "stick opening",
+          "shape": "round",
+          "sizeMm": [19.5, 19.5],
+          "centreMm": [0.0, 0.0],
+          "frame": "the end face: x across, y up from the mount's seat (y 0), on the stick's axis; the round through the mount's top 1.5 mm, the dome (19.0 mm) through it, with a 0.45 mm lead-in at the face"
+        }
+      ],
+      "bodyBoxMm": {
+        "min": [-15.0, -15.0, -7.01],
+        "max": [15.0, 15.0, 0.0]
+      },
+      "bodyBoxNote": "the mount encloses the module on its seat (the module's underside 0.15 mm inside the mount's underside): the keep-out is the mount box itself; the stick above the face is the part's model, kept clear by the wall's keepOutOver",
+      "arms": [],
+      "band": {
+        "widthMm": 30.0,
+        "heightMm": 30.0,
+        "depthMm": 7.01,
+        "centreMm": [0.0, 0.0],
+        "faceZMm": 0.0,
+        "cornerMm": 0,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off aknes_ak207_tmr_joystick_mount_NV5.glb (the converter's exact conversion of the STL): the outside of the plate, 30.0 x 30.0 with four square corners, constant over its whole 7.01 mm depth"
+      }
+    },
+    "mounting": {
+      "rule": "topFaceDown",
+      "note": "the mount's outer face flush with the faceplate's top; the plate covers it from that face down by its own thickness, never past the mount's 7.01 mm (no limit declared: the band's depth), the rest hanging below; not plateThickness, which reads a mount with its y up (the keystone's) and would not cap the cover at the mount's depth"
+    }
+  }
+}

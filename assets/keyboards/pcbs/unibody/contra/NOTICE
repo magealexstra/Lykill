@@ -1,0 +1,20 @@
+Contra PCB, by ai03
+
+Original repository: https://github.com/ai03-2725/Contra
+The author's README:  https://github.com/ai03-2725/Contra/blob/master/README.md
+
+This is a notice written by the Lykill project. It is not a license text
+from the author. The original design files and documentation are at the
+repository above.
+
+The upstream repository holds no license file and no copyright line. The
+author's README states:
+
+    "I provide these PCBs without liability and without any guarantees
+    regarding functionality, as expressed in the MIT license under which
+    all of these PCBs are licensed."
+
+The author names the MIT license there, but its text is not in the
+repository. Lykill ships a model of this board on that statement.
+
+Read from the upstream repository at commit 7679352 (2019-05-27).

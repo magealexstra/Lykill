@@ -1,0 +1,3 @@
+# Directory for compiled Python backend sidecar binaries.
+# Target naming convention: lykill-backend-<target-triple>[.exe]
+# Example: lykill-backend-x86_64-unknown-linux-gnu

@@ -1,0 +1,47 @@
+{
+  "name": "MX PCB socket",
+  "category": "sockets",
+  "sub_category": "mx",
+  "cad_model": "MX_pcb_socket.stl",
+  "mesh_model": "MX_pcb_socket.stl",
+  "part": {
+    "kind": "keySocket",
+    "kindName": "Key socket",
+    "id": "mx_pcb",
+    "label": "MX PCB",
+    "desc": "An 18 x 18 x 4 mm MX socket for a PCB board: a 14 x 14 cutout with a 1.2 mm ledge, the switch seated on its top face",
+    "model": "MX_pcb_socket.glb",
+    "modelFrame": "socket",
+    "modelNote": "the STL is drawn with its top face at y 0 and its body below; the GLB is the STL turned a quarter about x into the socket frame (top face at z 0, body to z -4), 2026-10-15",
+    "socket": {
+      "sublabel": "PCB socket, 4 mm deep",
+      "takes": [
+        "MX"
+      ],
+      "pcbOnly": true,
+      "handWiredOnly": false,
+      "clearanceMm": 4,
+      "modelHeightMm": 4,
+      "seatAboveMm": 0,
+      "band": [
+        {
+          "path": "assets/peripherals/sockets/mx/mx_pcb/MX_pcb_socket.glb",
+          "widthXMm": 18,
+          "lengthYMm": 18,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -4,
+          "bandTopZMm": 0,
+          "heightMm": 4,
+          "datumShiftMm": 0,
+          "aboveMm": 0,
+          "belowMm": 0,
+          "solids": 1,
+          "sha256": "32df5ecc0c645155a98fdf3d7d16a15ba1ba8a5ef505a9da63c7fbf554772d90",
+          "measured": "2026-10-16"
+        }
+      ],
+      "bandNote": "written by `npm run sockets:measure -- --bands`; never by hand"
+    }
+  }
+}

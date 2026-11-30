@@ -1,0 +1,70 @@
+{
+  "name": "Bourns / ALPS EC11 Rotary Encoder with Push Switch",
+  "category": "encoders",
+  "sub_category": "ec11_rotary",
+  "cutout_shape": "circular_bushing_hole",
+  "bushing_hole_diameter_mm": 7.2,
+  "threaded_bushing_spec": "M7 x 0.75 mm",
+  "shaft_diameter_mm": 6.0,
+  "shaft_type": "d_shaft_or_18_tooth_knurled",
+  "shaft_height_options_mm": [
+    15.0,
+    20.0
+  ],
+  "pcb_housing_width_x_mm": 12.0,
+  "pcb_housing_length_y_mm": 13.5,
+  "mounting_depth_below_plate_mm": 7.0,
+  "detents_per_revolution": 20,
+  "pulses_per_revolution": 20,
+  "integrated_push_switch": true,
+  "switch_actuation_force_gf": 300,
+  "datasheet_reference": "ec11_rotary_datasheet.md",
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "keyRotary",
+    "kindName": "Rotary part",
+    "categories": ["rotary"],
+    "id": "ec11_rotary",
+    "label": "EC11",
+    "desc": "The EC11 rotary encoder with push switch, a 20 mm bare shaft: the default encoder, in the hand-wired or the PCB socket.",
+    "model": "switch-ec11.glb",
+    "modelFrame": "key",
+    "thumb": "thumb.png",
+    "landing": "outerSide",
+    "rotary": {
+      "fits": [
+        { "socket": "ec11_handwired", "seatAbovePlateTopMm": -1.755, "note": "the body's top on the recess ceiling, the nub in the socket's slot on -Y (Mage's socket of 2026-10-26)",
+          "faces": { "partZMm": -4.545, "socketZMm": -6.3 },
+          "mounting": { "rule": "topFaceDown", "note": "Mage 2026-10-17: the hand-wired socket's top face flush with the plate's top, covered down by the plate's thickness, never past its band" } },
+        { "socket": "ec11_pcb", "seatAbovePlateTopMm": 6.0, "note": "the body's underside on the PCB face, or where it would be on a board with no PCB",
+          "faces": { "partZMm": -11.0, "socketZMm": -5.0 },
+          "centreMm": [0, 0.12],
+          "mounting": { "rule": "bottomUp",
+            "note": "Mage 2026-10-17: the socket's bottom face on the plate's bottom (1 mm over the PCB, BUG-363), the plate covering its 4 mm band upward. Mage 2026-10-26: the PCB socket is universal, on a weld, a flat or a PCB board; with no PCB it sits as on one, its underside where the PCB face would be" } }
+      ],
+      "bodyUndersideBelowOriginMm": 11.0,
+      "modelBoundsMm": { "min": [-6.55, -7.93, -14.43], "max": [6.55, 7.33, 15.65] },
+      "notes": {
+        "fits": "the seat tables of info.md; each fit's faces (the part's face in its model's frame, the socket's in its own) read off the two GLBs 2026-10-17 (the hand-wired one again 2026-10-26 for Mage's new socket: the recess ceiling at -6.30, the body, nub and bushing checked clear by intersection at the -1.755 lift); the PCB fit's (Mage 2026-10-26): the encoder's lowest face (-11.0, its underside) on the PCB face, 1 mm under the socket's -4.0 bottom (-5.0), the 6.0 mm lift PCB boards already use; checked by intersection 2026-10-27: the body's top (z 1.45) under the collar's ceiling (1.5), the socket model 0.12 mm off the encoder's centre in +y, so the nub (1.9 x 0.7, to z 2.4) stood 0.05 mm past its pocket's -y wall (2.0 x 0.9); centreMm [0, 0.12] centres it (the models are drawn apart, the fit carries the offset)",
+        "modelBoundsMm": "read off switch-ec11.glb (the shaft axis at the origin, z up)"
+      }
+    }
+  }
+}

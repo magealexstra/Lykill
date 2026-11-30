@@ -1,0 +1,44 @@
+{
+  "name": "EC11 PCB socket",
+  "category": "sockets",
+  "sub_category": "ec11",
+  "cad_model": "ec11_pcb_socket.stl",
+  "mesh_model": "ec11_pcb_socket.stl",
+  "part": {
+    "kind": "encoderSocket",
+    "kindName": "Encoder socket",
+    "id": "ec11_pcb",
+    "label": "PCB",
+    "desc": "A 22 x 22 mm EC11 encoder socket, universal: the PCB board's own, and it sits on a weld or a flat board as on a PCB. A 4 mm band under the plate top, the encoder's body held 4.6 mm over it, two locating pins to 7.6",
+    "model": "ec11_pcb_socket.glb",
+    "modelFrame": "socket",
+    "modelNote": "the STL is drawn y up with its plate-top face at y 5 (the 22 x 22 band y 1 to 5 under it); the GLB is the STL turned a quarter about x and lowered 5 mm into the socket frame (top face at z 0, the band z -4 to 0, the body to z 4.6, the pins to 7.6), 2026-10-15",
+    "socket": {
+      "takes": [
+        "EC11"
+      ],
+      "pcbOnly": true,
+      "depthBelowPlateTopMm": 4,
+      "cutCornerMm": 0,
+      "band": [
+        {
+          "path": "assets/peripherals/encoders/ec11_rotary/ec11_pcb/ec11_pcb_socket.glb",
+          "widthXMm": 22,
+          "lengthYMm": 22,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -4,
+          "bandTopZMm": 0,
+          "heightMm": 4,
+          "datumShiftMm": 0,
+          "aboveMm": 7.6,
+          "belowMm": 0,
+          "solids": 1,
+          "sha256": "7660f325262fbfa03a36c7b7b7fb47df15bc8ee4f0b7f7d32b9b4a34d50bd80a",
+          "measured": "2026-10-17"
+        }
+      ],
+      "bandNote": "written by `npm run sockets:measure -- --bands`; never by hand"
+    }
+  }
+}

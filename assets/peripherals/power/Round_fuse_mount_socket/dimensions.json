@@ -1,0 +1,115 @@
+{
+  "name": "Round fuse mount socket",
+  "category": "power",
+  "cad_model": "round_fuse_mount_socket_NV1.stl",
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "fuseSocket",
+    "kindName": "Fuse socket",
+    "categories": [
+      "power"
+    ],
+    "id": "round_fuse_mount_socket",
+    "label": "Round fuse mount socket",
+    "desc": "A round fuse mount socket, printed, set into a wall of the case or the faceplate with its recessed front flush with the outside; the fuse holder fits its round through hole, whose two flats stand vertical",
+    "model": "",
+    "thumb": "round_fuse_mount_socket_NV1.thumb.png",
+    "modelFrame": "mount",
+    "modelNote": "the STL is drawn with its front on y 0 and its body toward -y, its flats along z; the GLB is the STL turned a quarter about x into the mount frame, (x, y, z) to (x, -z, y), by the repo converter: x across, y up, z along, the front face at z 0 (high z), the body behind it to z -8, the through hole's two flats at x -5.5 and 5.5 running up the wall (y); the socket is the mount, the part's own model is empty so it is drawn once",
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "landing": "back",
+    "mount": {
+      "file": "round_fuse_mount_socket_NV1.glb",
+      "boxMm": {
+        "min": [
+          -9.0,
+          -9.0,
+          -8.0
+        ],
+        "max": [
+          9.0,
+          9.0,
+          0.0
+        ]
+      },
+      "boardSeatYMm": 0.0,
+      "faceEnd": "highZ",
+      "openings": [
+        {
+          "name": "recess",
+          "shape": "round",
+          "sizeMm": [
+            15.4,
+            15.4
+          ],
+          "centreMm": [
+            0.0,
+            0.0
+          ],
+          "frame": "the end face: x across, y up from the mount frame's origin; the round recess in the front face, 2.0 mm deep"
+        },
+        {
+          "name": "through hole",
+          "shape": "round",
+          "sizeMm": [
+            11.0,
+            12.78
+          ],
+          "centreMm": [
+            0.0,
+            0.0
+          ],
+          "frame": "the end face: x across, y up from the mount frame's origin; a 12.78 mm circle with two flats 11.0 mm apart (x -5.5 and 5.5, each 6.55 mm long along y), from 2.0 to 8.0 mm deep, the socket's own hole, never the case's cut"
+        }
+      ],
+      "bodyBoxMm": {
+        "min": [
+          -9.0,
+          -9.0,
+          -8.0
+        ],
+        "max": [
+          9.0,
+          9.0,
+          0.0
+        ]
+      },
+      "bodyBoxNote": "the socket is the mount: the keep-out is the socket's own box",
+      "arms": [],
+      "band": {
+        "widthMm": 18.0,
+        "heightMm": 18.0,
+        "depthMm": 8.0,
+        "centreMm": [
+          0.0,
+          0.0
+        ],
+        "faceZMm": 0.0,
+        "cornerMm": 0,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off round_fuse_mount_socket_NV1.glb (the converter's exact conversion of round_fuse_mount_socket_NV1.stl) 2026-10-25: the outside of the section just inside the front face, 18.0 x 18.0 with four square corners, constant in slices through the socket's whole 8.0 mm; the recess inside it 15.4 across to 2.0 mm deep, then the 12.78 mm hole with its two flats 11.0 apart"
+      }
+    }
+  }
+}

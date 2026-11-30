@@ -1,0 +1,945 @@
+{
+  "id": "chocofi",
+  "name": "Chocofi",
+  "sourceFormat": "kicad",
+  "posedBy": "ergonomics",
+  "poseDefaults": {
+    "tentDeg": 12,
+    "rowGapMm": 0,
+    "columnGapMm": 0,
+    "handSet": "medium"
+  },
+  "generatedAt": "2026-10-22T09:48:06.069446+00:00",
+  "topology": {
+    "isSplit": true,
+    "bodies": [
+      "left",
+      "right"
+    ],
+    "isReversible": true,
+    "pcbNativeHalf": "left"
+  },
+  "keySpecs": [
+    {
+      "unitWidth": 1
+    }
+  ],
+  "switches": [
+    {
+      "id": "R_SW1",
+      "side": "right",
+      "x": 5.389,
+      "y": 31.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW4",
+      "pinsLed": "north",
+      "col": 3,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW2",
+      "side": "right",
+      "x": 23.389,
+      "y": 25.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW3",
+      "pinsLed": "north",
+      "col": 2,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW3",
+      "side": "right",
+      "x": -12.611,
+      "y": 24.715,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW5",
+      "pinsLed": "north",
+      "col": 4,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW4",
+      "side": "right",
+      "x": -30.611,
+      "y": 22.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW6",
+      "pinsLed": "north",
+      "col": 5,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW5",
+      "side": "right",
+      "x": 5.389,
+      "y": 14.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW10",
+      "pinsLed": "north",
+      "col": 3,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW6",
+      "side": "right",
+      "x": 41.389,
+      "y": 13.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW2",
+      "pinsLed": "north",
+      "col": 1,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW7",
+      "side": "right",
+      "x": 23.389,
+      "y": 8.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW9",
+      "pinsLed": "north",
+      "col": 2,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW8",
+      "side": "right",
+      "x": -12.611,
+      "y": 7.715,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW11",
+      "pinsLed": "north",
+      "col": 4,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW9",
+      "side": "right",
+      "x": -30.611,
+      "y": 5.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW12",
+      "pinsLed": "north",
+      "col": 5,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW10",
+      "side": "right",
+      "x": 5.389,
+      "y": -2.665,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW16",
+      "pinsLed": "north",
+      "col": 3,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW11",
+      "side": "right",
+      "x": 41.389,
+      "y": -3.665,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW8",
+      "pinsLed": "north",
+      "col": 1,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW12",
+      "side": "right",
+      "x": 23.389,
+      "y": -8.665,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW15",
+      "pinsLed": "north",
+      "col": 2,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW13",
+      "side": "right",
+      "x": -12.611,
+      "y": -9.29,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW17",
+      "pinsLed": "north",
+      "col": 4,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW14",
+      "side": "right",
+      "x": -30.611,
+      "y": -11.665,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW18",
+      "pinsLed": "north",
+      "col": 5,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW15",
+      "side": "right",
+      "x": 41.389,
+      "y": -20.665,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW14",
+      "pinsLed": "north",
+      "col": 1,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW16",
+      "side": "right",
+      "x": -6.711,
+      "y": -29.255,
+      "z": 0,
+      "rotationDeg": 180,
+      "njosn": "SW19",
+      "pinsLed": "north",
+      "col": 3,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW17",
+      "side": "right",
+      "x": -26.761,
+      "y": -31.845,
+      "z": 0,
+      "rotationDeg": -165,
+      "njosn": "SW20",
+      "pinsLed": "north",
+      "col": 4,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW18",
+      "side": "right",
+      "x": -47.361,
+      "y": -35.055,
+      "z": 0,
+      "rotationDeg": 120,
+      "njosn": "SW21",
+      "pinsLed": "north",
+      "col": 5,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW1",
+      "side": "left",
+      "x": -5.389,
+      "y": 31.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW4",
+      "pinsLed": "north",
+      "col": 3,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW2",
+      "side": "left",
+      "x": -23.389,
+      "y": 25.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW3",
+      "pinsLed": "north",
+      "col": 2,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW3",
+      "side": "left",
+      "x": 12.611,
+      "y": 24.715,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW5",
+      "pinsLed": "north",
+      "col": 4,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW4",
+      "side": "left",
+      "x": 30.611,
+      "y": 22.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW6",
+      "pinsLed": "north",
+      "col": 5,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW5",
+      "side": "left",
+      "x": -5.389,
+      "y": 14.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW10",
+      "pinsLed": "north",
+      "col": 3,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW6",
+      "side": "left",
+      "x": -41.389,
+      "y": 13.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW2",
+      "pinsLed": "north",
+      "col": 1,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW7",
+      "side": "left",
+      "x": -23.389,
+      "y": 8.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW9",
+      "pinsLed": "north",
+      "col": 2,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW8",
+      "side": "left",
+      "x": 12.611,
+      "y": 7.715,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW11",
+      "pinsLed": "north",
+      "col": 4,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW9",
+      "side": "left",
+      "x": 30.611,
+      "y": 5.335,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW12",
+      "pinsLed": "north",
+      "col": 5,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW10",
+      "side": "left",
+      "x": -5.389,
+      "y": -2.665,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW16",
+      "pinsLed": "north",
+      "col": 3,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW11",
+      "side": "left",
+      "x": -41.389,
+      "y": -3.665,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW8",
+      "pinsLed": "north",
+      "col": 1,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW12",
+      "side": "left",
+      "x": -23.389,
+      "y": -8.665,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW15",
+      "pinsLed": "north",
+      "col": 2,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW13",
+      "side": "left",
+      "x": 12.611,
+      "y": -9.29,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW17",
+      "pinsLed": "north",
+      "col": 4,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW14",
+      "side": "left",
+      "x": 30.611,
+      "y": -11.665,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW18",
+      "pinsLed": "north",
+      "col": 5,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW15",
+      "side": "left",
+      "x": -41.389,
+      "y": -20.665,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "SW14",
+      "pinsLed": "north",
+      "col": 1,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW16",
+      "side": "left",
+      "x": 6.711,
+      "y": -29.255,
+      "z": 0,
+      "rotationDeg": 180,
+      "njosn": "SW19",
+      "pinsLed": "north",
+      "col": 3,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW17",
+      "side": "left",
+      "x": 26.761,
+      "y": -31.845,
+      "z": 0,
+      "rotationDeg": 165,
+      "njosn": "SW20",
+      "pinsLed": "north",
+      "col": 4,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW18",
+      "side": "left",
+      "x": 47.361,
+      "y": -35.055,
+      "z": 0,
+      "rotationDeg": -120,
+      "njosn": "SW21",
+      "pinsLed": "north",
+      "col": 5,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    }
+  ],
+  "peripherals": [
+    {
+      "id": "R_OLED1",
+      "type": "oled",
+      "side": "right",
+      "x": -46.631,
+      "y": -6.874,
+      "z": 0,
+      "rotationDeg": 0,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": "",
+      "njosn": "J2",
+      "decidedBy": "kicad",
+      "confirmed": false
+    },
+    {
+      "id": "R_TRRS2",
+      "type": "connector",
+      "side": "right",
+      "x": -60.661,
+      "y": -16.976,
+      "z": 0,
+      "rotationDeg": 90,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": "",
+      "connectorKind": "trrs",
+      "njosn": "J1",
+      "decidedBy": "kicad",
+      "confirmed": false
+    },
+    {
+      "id": "L_OLED1",
+      "type": "oled",
+      "side": "left",
+      "x": 46.631,
+      "y": -6.874,
+      "z": 0,
+      "rotationDeg": 0,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": "",
+      "njosn": "J2",
+      "decidedBy": "kicad",
+      "confirmed": false
+    },
+    {
+      "id": "L_TRRS2",
+      "type": "connector",
+      "side": "left",
+      "x": 60.661,
+      "y": -16.976,
+      "z": 0,
+      "rotationDeg": -90,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": "",
+      "connectorKind": "trrs",
+      "njosn": "J1",
+      "decidedBy": "kicad",
+      "confirmed": false
+    }
+  ],
+  "geometry": {
+    "dimensions": {
+      "left": {
+        "widthMm": 111.203,
+        "heightMm": 90.04,
+        "thicknessMm": 1.6
+      },
+      "right": {
+        "widthMm": 111.203,
+        "heightMm": 90.04,
+        "thicknessMm": 1.6
+      }
+    },
+    "mcus": [
+      {
+        "side": "right",
+        "x": -49.941,
+        "y": 10.895,
+        "rotationDeg": 0,
+        "bay": {
+          "rows": [
+            {
+              "pins": 12,
+              "pitchMm": 2.54
+            },
+            {
+              "pins": 12,
+              "pitchMm": 2.54
+            }
+          ],
+          "rowSpacingMm": 15.24
+        },
+        "face": "front",
+        "hint": "ProMicro",
+        "njosn": "U1",
+        "decidedBy": "kicad",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": 49.941,
+        "y": 10.895,
+        "rotationDeg": 0,
+        "bay": {
+          "rows": [
+            {
+              "pins": 12,
+              "pitchMm": 2.54
+            },
+            {
+              "pins": 12,
+              "pitchMm": 2.54
+            }
+          ],
+          "rowSpacingMm": 15.24
+        },
+        "face": "front",
+        "hint": "ProMicro",
+        "njosn": "U1",
+        "decidedBy": "kicad",
+        "confirmed": false
+      }
+    ],
+    "mountingHoles": [
+      {
+        "side": "right",
+        "x": 32.299,
+        "y": 16.933,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "h6.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "right",
+        "x": -21.672,
+        "y": 13.885,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "h7.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "right",
+        "x": 32.299,
+        "y": -0.085,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "h5.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "right",
+        "x": -44.024,
+        "y": -13.166,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "h2.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "right",
+        "x": 3.347,
+        "y": -20.405,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "h4.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "right",
+        "x": -58.121,
+        "y": -22.691,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "H1.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "right",
+        "x": -39.706,
+        "y": -26.628,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "h3.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": -32.299,
+        "y": 16.933,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "h6.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": 21.672,
+        "y": 13.885,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "h7.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": -32.299,
+        "y": -0.085,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "h5.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": 44.024,
+        "y": -13.166,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "h2.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": -3.347,
+        "y": -20.405,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "h4.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": 58.121,
+        "y": -22.691,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "H1.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": 39.706,
+        "y": -26.628,
+        "diameterMm": 2.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "h3.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      }
+    ]
+  },
+  "hardware": {
+    "switchCompatibility": [
+      "ChocV1"
+    ]
+  },
+  "assets": {
+    "left": {
+      "glbPath": "/assets/keyboards/pcbs/split/chocofi/chocofi-left.glb"
+    },
+    "right": {
+      "glbPath": "/assets/keyboards/pcbs/split/chocofi/chocofi-right.glb"
+    },
+    "njosnPath": "/assets/keyboards/pcbs/split/chocofi/lykill-njosn.json"
+  },
+  "catalog": {
+    "author": "pashutk",
+    "repoUrl": "https://github.com/pashutk/chocofi",
+    "license": "CERN-OHL-P-2.0",
+    "commitSha": "4456335ce10c0ae95e41ed73a29344465f504576",
+    "switchCompatibility": "CHOC",
+    "pcbRevision": "2.1"
+  },
+  "keymap": {
+    "sourceFormat": "qmk",
+    "layers": [
+      {
+        "name": "0",
+        "bindings": {
+          "L_SW2": "KC_Q",
+          "L_SW1": "KC_W",
+          "L_SW3": "KC_R",
+          "L_SW4": "KC_T",
+          "R_SW4": "KC_Y",
+          "R_SW3": "KC_U",
+          "R_SW1": "KC_O",
+          "R_SW2": "KC_P",
+          "L_SW6": "KC_LCTL",
+          "L_SW7": "KC_A",
+          "L_SW5": "KC_S",
+          "L_SW8": "KC_F",
+          "L_SW9": "KC_G",
+          "R_SW9": "KC_H",
+          "R_SW8": "KC_J",
+          "R_SW5": "KC_L",
+          "R_SW7": "KC_SCLN",
+          "R_SW6": "KC_QUOT",
+          "L_SW11": "KC_LSFT",
+          "L_SW15": "KC_Z",
+          "L_SW12": "KC_X",
+          "L_SW10": "KC_C",
+          "L_SW13": "KC_V",
+          "L_SW14": "KC_B",
+          "R_SW14": "KC_N",
+          "R_SW13": "KC_M",
+          "R_SW10": "KC_COMM",
+          "R_SW12": "KC_DOT",
+          "R_SW15": "KC_SLSH",
+          "R_SW11": "KC_ESC",
+          "L_SW16": "KC_LGUI",
+          "L_SW17": "MO(1)",
+          "L_SW18": "KC_SPC",
+          "R_SW18": "KC_ENT",
+          "R_SW17": "MO(2)",
+          "R_SW16": "KC_RALT"
+        }
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "mcu_1",
+      "kind": "mcu",
+      "type": "pro_micro",
+      "halves": "both",
+      "mount": "top",
+      "components": "up",
+      "cut": true,
+      "fit": {
+        "flat": {
+          "both": {
+            "box": {
+              "sides": 1
+            }
+          }
+        }
+      },
+      "footprint": "U1"
+    },
+    {
+      "id": "pcbAddon_1",
+      "kind": "pcbAddon",
+      "type": "trrs_jack_xkb_pj320a",
+      "halves": "both",
+      "mount": "top",
+      "components": "up",
+      "cut": true,
+      "fit": {
+        "flat": {
+          "both": {
+            "box": {
+              "sides": 0,
+              "back": 1
+            }
+          }
+        }
+      },
+      "footprint": "J1",
+      "seat": {
+        "flat": {
+          "left": {
+            "x": 55.31297422159634,
+            "y": -16.575658165958615,
+            "z": 0,
+            "yawDeg": 180
+          },
+          "right": {
+            "x": -55.40640299745911,
+            "y": -14.935339070387135,
+            "z": 0,
+            "yawDeg": 180
+          }
+        }
+      }
+    }
+  ],
+  "case": {
+    "underPcbClearanceMm": 10.5
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "name": "Waveshare ESP32-S3-Zero board and mount",
+  "manufacturer": "Waveshare Electronics",
+  "board_width_x_mm": 18.0,
+  "board_length_y_mm": 23.5,
+  "usb_connector": "USB Type-C",
+  "usb_overhang_y_mm": 1.45,
+  "board_cad_model": "ESP32-S3-ZERO.step",
+  "board_glb_model": "waveshare_esp32_s3_zero.glb",
+  "model_extents_mm": [
+    18.0,
+    24.95,
+    4.88
+  ],
+  "model_frame": "Model frame (same as rp2040_zero.glb): x width, y length with the USB port at +y, board centred on the origin, z up from the board's underside, mm.",
+  "source": "waveshare_esp32_s3_zero.glb is ESP32-S3-ZERO.step tessellated at 0.01 mm (build123d) and turned a quarter about x (the STEP stands y up, the port at -z) into the model frame, full quality, no simplify, 2026-10-16",
+  "category": "microcontrollers",
+  "cad_model": "waveshare_esp32_s3_zero_mount.stl",
+  "pinHolesMm": [
+    [
+      -7.62,
+      -10.16
+    ],
+    [
+      7.62,
+      -10.16
+    ],
+    [
+      -7.62,
+      -7.62
+    ],
+    [
+      7.62,
+      -7.62
+    ],
+    [
+      -7.62,
+      -5.08
+    ],
+    [
+      7.62,
+      -5.08
+    ],
+    [
+      -7.62,
+      -2.54
+    ],
+    [
+      7.62,
+      -2.54
+    ],
+    [
+      -7.62,
+      0.0
+    ],
+    [
+      7.62,
+      0.0
+    ],
+    [
+      -7.62,
+      2.54
+    ],
+    [
+      7.62,
+      2.54
+    ],
+    [
+      -7.62,
+      5.08
+    ],
+    [
+      7.62,
+      5.08
+    ],
+    [
+      -7.62,
+      7.62
+    ],
+    [
+      7.62,
+      7.62
+    ],
+    [
+      -7.62,
+      10.16
+    ],
+    [
+      7.62,
+      10.16
+    ]
+  ],
+  "pin_pitch_mm": 2.54,
+  "row_spacing_mm": 15.24,
+  "pins_per_row": 9,
+  "pcb_thickness_mm": 1.57,
+  "componentHeightMm": 3.31,
+  "boardSource": "pinHolesMm: the two header rows' plated holes (r 0.4) fitted on waveshare_esp32_s3_zero.glb, x -7.62 and 7.62, y -10.16 to 10.16 at 2.54; the castellations at the board's edges stand on the same rows; pcb_thickness_mm and componentHeightMm: the board's faces at z 0 and 1.57 (408.6 mm2 each), the tallest component's top (the USB-C receptacle) at z 4.88, 3.31 over the board's top face; read with trimesh 2026-10-16",
+  "portProfiles": {
+    "usb-c": {
+      "shape": "rect",
+      "sizeMm": [
+        12.35,
+        6.5
+      ],
+      "cornerMm": 1.5,
+      "clearanceMm": 0.4,
+      "source": "as the RP2040-Zero's: the USB Type-C plug's overmold at the USB-IF maximum (12.35 wide, 6.5 tall), the hole one shape the whole way through; the r 1.5 corners and the 0.4 mm clearance a side are Mage's: the hole as cut 13.15 x 7.3, corners r 1.9"
+    }
+  },
+  "ports": [
+    {
+      "name": "USB-C",
+      "profile": "usb-c",
+      "faceCentreMm": [
+        -0.14,
+        13.2,
+        3.3
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "widthAxis": [
+        1,
+        0,
+        0
+      ],
+      "holeStartBehindFaceMm": 0.4,
+      "shellMm": [
+        8.94,
+        3.16
+      ],
+      "source": {
+        "frame": "the MCU's board frame (its model's: x across, y along with the port at +y, z up from the board's underside)",
+        "faceCentreMm": "the USB-C receptacle on waveshare_esp32_s3_zero.glb (x -4.61 to 4.33, its underside at z 1.72, its top at 4.88; its front face at y 13.2, trimesh 2026-10-16)",
+        "shellMm": "the receptacle's shell, 8.94 x 3.16 (the part's own size, not cut to)",
+        "holeStartBehindFaceMm": "on a PCB nothing stands at the face: the nozzle's width, 0.4 mm, as the MCUs take past their mount's end"
+      }
+    }
+  ],
+  "box": {
+    "planMm": {
+      "min": [
+        -9.0,
+        -11.75
+      ],
+      "max": [
+        9.0,
+        13.2
+      ]
+    },
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "planMm: the plan of waveshare_esp32_s3_zero.glb (x across, y along with the port at +y) in its model frame, read with trimesh 2026-10-16; clearanceMm: the MCU box by rule, per face of its outline: 0 mm below its board (flush with its underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its port side, nothing over its tallest component, the real body (Mage 2026-10-17; componentHeightMm over the board's top face, pcb_thickness_mm over its underside)"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "mcu",
+    "kindName": "MCU",
+    "categories": ["microcontrollers"],
+    "id": "waveshare_esp32_s3_zero",
+    "label": "Waveshare ESP32-S3-Zero",
+    "desc": "ESP32-S3 dual-core controller with Wi-Fi and Bluetooth LE, on the RP2040-Zero's 18 x 23.5 mm stamp footprint, USB-C",
+    "model": "waveshare_esp32_s3_zero.glb",
+    "modelFrame": "board",
+    "thumb": "waveshare_esp32_s3_zero.thumb.png",
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "faced": "double",
+    "landing": "back",
+    "mount": {
+      "file": "waveshare_esp32_s3_zero_mount.glb",
+      "boxMm": {
+        "min": [
+          -11.2,
+          0.0,
+          -13.95
+        ],
+        "max": [
+          11.2,
+          10.0,
+          16.75
+        ]
+      },
+      "boardSeatYMm": 2.0,
+      "faceEnd": "highZ",
+      "openings": [
+        {
+          "name": "USB-C",
+          "shape": "rect",
+          "sizeMm": [
+            14.0,
+            7.0
+          ],
+          "centreMm": [
+            0.0,
+            5.268
+          ],
+          "frame": "the end face: x across, y up from the mount floor"
+        }
+      ],
+      "bodyBoxMm": {
+        "min": [
+          -11.2,
+          0.0,
+          -13.95
+        ],
+        "max": [
+          11.2,
+          10.0,
+          16.75
+        ]
+      },
+      "bodyBoxNote": "the mount encloses the part on its seat: the keep-out is the mount box itself",
+      "armsNote": "none: the mount's two sides are plain faces the whole length, no pad to build an arm from (waveshare_esp32_s3_zero_mount.glb, 2026-10-16)",
+      "arms": [],
+      "band": {
+        "widthMm": 22.4,
+        "heightMm": 10.0,
+        "depthMm": 5.0,
+        "centreMm": [
+          0.0,
+          5.0
+        ],
+        "faceZMm": 16.75,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off waveshare_esp32_s3_zero_mount.glb 2026-10-16: the outer outline of the section just inside the end face, constant 5.0 mm deep"
+      },
+      "source": "waveshare_esp32_s3_zero_mount.glb is Mage's STL converted at full quality and lifted 2 mm (the STL's floor at y -2) so its floor is y 0; the board seat the pocket floor at y 2.0 (the pocket 1.6 deep); the opening the bore's constant section 1 to 3 mm in from the face (x -7 to 7, y 1.768 to 8.768), chamfered to 16 x 9 at the face and stepping down to 10 x 4 at 5 mm in; read with trimesh and Manifold 2026-10-16"
+    },
+    "mcu": {
+      "architecture": "ESP32-S3 (Dual Xtensa LX7)",
+      "connectivity": "wireless",
+      "pinCount": 18,
+      "headerStandoffMm": 1.0,
+      "footprintNames": [
+        "ESP32-S3-Zero",
+        "ESP32_S3_Zero"
+      ]
+    }
+  }
+}

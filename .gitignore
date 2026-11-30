@@ -1,0 +1,64 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment files: a build's private inputs (the site's Support link) never go up
+.env*
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Reference & Temporary Assets
+_temp_trash/
+node_modules/
+dist/
+*.tsbuildinfo
+
+
+# Claude Code: per-session worktrees are local, briefs travel with the repo
+.claude/worktrees/
+.claude/settings.local.json
+
+# Scratch work and working trees: thrown away when done, never committed
+_temp_run/
+ui/tsconfig.tsbuildinfo
+
+# KDE Dolphin folder settings (icon, view)
+.directory

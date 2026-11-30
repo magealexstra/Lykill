@@ -1,0 +1,43 @@
+{
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "keyRotary",
+    "kindName": "Rotary part",
+    "categories": ["rotary"],
+    "id": "wh148_potentiometer",
+    "label": "WH148 pot",
+    "desc": "The WH148-B single-turn rotary potentiometer with a threaded bushing, a 6 mm shaft and three solder terminals, in its own hand-wired socket.",
+    "model": "",
+    "modelFrame": "key",
+    "landing": "outerSide",
+    "rotary": {
+      "fits": [
+        { "socket": "wh148_handwired", "seatAbovePlateTopMm": 0, "note": "the boss's top on the pocket ceiling (the GLB is drawn at this seat)",
+          "faces": { "partZMm": -3.5, "socketZMm": -3.5 },
+          "mounting": { "rule": "topFaceDown", "note": "Mage 2026-10-17: the socket's top face flush with the plate's top, covered down by the plate's thickness, never past its band" } }
+      ],
+      "modelBoundsMm": {"min": [-8.254, -17.464, -13.315], "max": [8.254, 8.254, 11.322]},
+      "notes": {
+        "fits": "the seat table of info.md; the fit's faces (the part's face in its model's frame, the socket's in its own) read off the two GLBs 2026-10-17",
+        "modelBoundsMm": "read off switch-wh148.glb (the shaft axis at the origin, z up), 2026-10-17"
+      }
+    }
+  }
+}

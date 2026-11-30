@@ -1,0 +1,896 @@
+{
+  "id": "klor-handwired",
+  "name": "Klor (Hand-Wired)",
+  "sourceFormat": "manual",
+  "posedBy": "ergonomics",
+  "poseDefaults": {
+    "handSet": "medium",
+    "tentDeg": 12,
+    "rowGapMm": 0,
+    "columnGapMm": 0
+  },
+  "generatedAt": "2026-10-11T19:56:13.938Z",
+  "topology": {
+    "isSplit": true,
+    "bodies": [
+      "left",
+      "right"
+    ],
+    "isReversible": true
+  },
+  "switches": [
+    {
+      "id": "L_mi_+1",
+      "side": "left",
+      "x": -2.694,
+      "y": 41.508,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 3,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_po_+1",
+      "side": "left",
+      "x": 16.356,
+      "y": 32.508,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 5,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_ri_+1",
+      "side": "left",
+      "x": -24.466,
+      "y": 31.083,
+      "z": 0,
+      "rotationDeg": -176,
+      "pinsLed": "south",
+      "col": 2,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_xpo_+1",
+      "side": "left",
+      "x": 35.349,
+      "y": 29.508,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 5,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_mi_0",
+      "side": "left",
+      "x": -2.694,
+      "y": 22.435,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 3,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_pi_+1",
+      "side": "left",
+      "x": -46.287,
+      "y": 16.586,
+      "z": 0,
+      "rotationDeg": -170,
+      "pinsLed": "south",
+      "col": 0,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_po_0",
+      "side": "left",
+      "x": 16.356,
+      "y": 13.435,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 4,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_ri_0",
+      "side": "left",
+      "x": -23.135,
+      "y": 12.057,
+      "z": 0,
+      "rotationDeg": -176,
+      "pinsLed": "south",
+      "col": 2,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_xpo_0",
+      "side": "left",
+      "x": 35.349,
+      "y": 10.435,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 5,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_mi_-1",
+      "side": "left",
+      "x": -2.694,
+      "y": 3.363,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 3,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_xpi_+1",
+      "side": "left",
+      "x": -62.577,
+      "y": -0.576,
+      "z": 0,
+      "rotationDeg": -170,
+      "pinsLed": "south",
+      "col": 0,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_pi_0",
+      "side": "left",
+      "x": -42.975,
+      "y": -2.197,
+      "z": 0,
+      "rotationDeg": -170,
+      "pinsLed": "south",
+      "col": 1,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_po_-1",
+      "side": "left",
+      "x": 16.356,
+      "y": -5.637,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 4,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_ri_-1",
+      "side": "left",
+      "x": -21.805,
+      "y": -6.969,
+      "z": 0,
+      "rotationDeg": -176,
+      "pinsLed": "south",
+      "col": 2,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_xpo_-1",
+      "side": "left",
+      "x": 35.349,
+      "y": -8.637,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 5,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_xpi_0",
+      "side": "left",
+      "x": -59.265,
+      "y": -19.359,
+      "z": 0,
+      "rotationDeg": -170,
+      "pinsLed": "south",
+      "col": 0,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_pi_-1",
+      "side": "left",
+      "x": -39.663,
+      "y": -20.98,
+      "z": 0,
+      "rotationDeg": -170,
+      "pinsLed": "south",
+      "col": 1,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_pri_0",
+      "side": "left",
+      "x": 13.406,
+      "y": -27.587,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 4,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_pri_-1",
+      "side": "left",
+      "x": 34.52,
+      "y": -30.469,
+      "z": 0,
+      "rotationDeg": 165,
+      "pinsLed": "south",
+      "col": 5,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_pri_-2",
+      "side": "left",
+      "x": 54.17,
+      "y": -38.721,
+      "z": 0,
+      "rotationDeg": 150,
+      "pinsLed": "south",
+      "col": 3,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "L_pri_-3",
+      "side": "left",
+      "x": 71.045,
+      "y": -51.783,
+      "z": 0,
+      "rotationDeg": 135,
+      "pinsLed": "south",
+      "col": 4,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_mi_+1",
+      "side": "right",
+      "x": 2.694,
+      "y": 41.508,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 3,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_po_+1",
+      "side": "right",
+      "x": -16.356,
+      "y": 32.508,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 5,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_ri_+1",
+      "side": "right",
+      "x": 24.466,
+      "y": 31.083,
+      "z": 0,
+      "rotationDeg": 176,
+      "pinsLed": "south",
+      "col": 2,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_xpo_+1",
+      "side": "right",
+      "x": -35.349,
+      "y": 29.508,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 5,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_mi_0",
+      "side": "right",
+      "x": 2.694,
+      "y": 22.435,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 3,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_pi_+1",
+      "side": "right",
+      "x": 46.287,
+      "y": 16.586,
+      "z": 0,
+      "rotationDeg": 170,
+      "pinsLed": "south",
+      "col": 0,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_po_0",
+      "side": "right",
+      "x": -16.356,
+      "y": 13.435,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 4,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_ri_0",
+      "side": "right",
+      "x": 23.135,
+      "y": 12.057,
+      "z": 0,
+      "rotationDeg": 176,
+      "pinsLed": "south",
+      "col": 2,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_xpo_0",
+      "side": "right",
+      "x": -35.349,
+      "y": 10.435,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 5,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_mi_-1",
+      "side": "right",
+      "x": 2.694,
+      "y": 3.363,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 3,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_xpi_+1",
+      "side": "right",
+      "x": 62.577,
+      "y": -0.576,
+      "z": 0,
+      "rotationDeg": 170,
+      "pinsLed": "south",
+      "col": 0,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_pi_0",
+      "side": "right",
+      "x": 42.975,
+      "y": -2.197,
+      "z": 0,
+      "rotationDeg": 170,
+      "pinsLed": "south",
+      "col": 1,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_po_-1",
+      "side": "right",
+      "x": -16.356,
+      "y": -5.637,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 4,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_ri_-1",
+      "side": "right",
+      "x": 21.805,
+      "y": -6.969,
+      "z": 0,
+      "rotationDeg": 176,
+      "pinsLed": "south",
+      "col": 2,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_xpo_-1",
+      "side": "right",
+      "x": -35.349,
+      "y": -8.637,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 5,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_xpi_0",
+      "side": "right",
+      "x": 59.265,
+      "y": -19.359,
+      "z": 0,
+      "rotationDeg": 170,
+      "pinsLed": "south",
+      "col": 0,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_pi_-1",
+      "side": "right",
+      "x": 39.663,
+      "y": -20.98,
+      "z": 0,
+      "rotationDeg": 170,
+      "pinsLed": "south",
+      "col": 1,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_pri_0",
+      "side": "right",
+      "x": -13.406,
+      "y": -27.587,
+      "z": 0,
+      "rotationDeg": 0,
+      "pinsLed": "south",
+      "col": 4,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_pri_-1",
+      "side": "right",
+      "x": -34.52,
+      "y": -30.469,
+      "z": 0,
+      "rotationDeg": -165,
+      "pinsLed": "south",
+      "col": 5,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_pri_-2",
+      "side": "right",
+      "x": -54.17,
+      "y": -38.721,
+      "z": 0,
+      "rotationDeg": -150,
+      "pinsLed": "south",
+      "col": 3,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    },
+    {
+      "id": "R_pri_-3",
+      "side": "right",
+      "x": -71.045,
+      "y": -51.783,
+      "z": 0,
+      "rotationDeg": -135,
+      "pinsLed": "south",
+      "col": 4,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false,
+      "unitWidth": 1
+    }
+  ],
+  "peripherals": [
+    {
+      "id": "L_OLED1",
+      "type": "oled",
+      "side": "left",
+      "x": 59.788,
+      "y": 13.255,
+      "z": 0,
+      "rotationDeg": 180,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": ""
+    },
+    {
+      "id": "L_ENCODER2",
+      "type": "encoder",
+      "side": "left",
+      "x": 60.827,
+      "y": -12.84,
+      "z": 0,
+      "rotationDeg": 0,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": ""
+    },
+    {
+      "id": "L_BUZZER3",
+      "type": "buzzer",
+      "side": "left",
+      "x": -3.693,
+      "y": -15.18,
+      "z": 0,
+      "rotationDeg": 0,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": ""
+    },
+    {
+      "id": "L_TRRS4",
+      "type": "connector",
+      "side": "left",
+      "x": 75.517,
+      "y": -26.265,
+      "z": 0,
+      "rotationDeg": -90,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": "",
+      "connectorKind": "trrs"
+    },
+    {
+      "id": "R_OLED1",
+      "type": "oled",
+      "side": "right",
+      "x": -59.788,
+      "y": 13.255,
+      "z": 0,
+      "rotationDeg": 180,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": ""
+    },
+    {
+      "id": "R_ENCODER2",
+      "type": "encoder",
+      "side": "right",
+      "x": -60.827,
+      "y": -12.84,
+      "z": 0,
+      "rotationDeg": 0,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": ""
+    },
+    {
+      "id": "R_BUZZER3",
+      "type": "buzzer",
+      "side": "right",
+      "x": 3.693,
+      "y": -15.18,
+      "z": 0,
+      "rotationDeg": 0,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": ""
+    },
+    {
+      "id": "R_TRRS4",
+      "type": "connector",
+      "side": "right",
+      "x": -75.517,
+      "y": -26.265,
+      "z": 0,
+      "rotationDeg": 90,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": "",
+      "connectorKind": "trrs"
+    }
+  ],
+  "hardware": {
+    "switchCompatibility": [
+      "MX"
+    ]
+  },
+  "catalog": {
+    "author": "GEIGEIGEIST",
+    "repoUrl": "https://github.com/GEIGEIGEIST/KLOR",
+    "license": "GPL-3.0",
+    "commitSha": "not recorded when the PCB was staged (2026-09-05)",
+    "switchCompatibility": "MX"
+  },
+  "geometry": {},
+  "assets": {},
+  "assignment": {
+    "hands": {
+      "left": {
+        "columns": {
+          "xpi": [
+            "L_xpi_0",
+            "L_xpi_+1"
+          ],
+          "pi": [
+            "L_pi_-1",
+            "L_pi_0",
+            "L_pi_+1"
+          ],
+          "ri": [
+            "L_ri_-1",
+            "L_ri_0",
+            "L_ri_+1"
+          ],
+          "mi": [
+            "L_mi_-1",
+            "L_mi_0",
+            "L_mi_+1"
+          ],
+          "po": [
+            "L_po_-1",
+            "L_po_0",
+            "L_po_+1"
+          ],
+          "xpo": [
+            "L_xpo_-1",
+            "L_xpo_0",
+            "L_xpo_+1"
+          ]
+        },
+        "homeKeys": {
+          "po": "L_po_0",
+          "xpi": "L_xpi_0",
+          "pi": "L_pi_0",
+          "ri": "L_ri_0",
+          "mi": "L_mi_0",
+          "xpo": "L_xpo_0"
+        },
+        "thumbRows": [
+          [
+            "L_pri_-3",
+            "L_pri_-2",
+            "L_pri_-1",
+            "L_pri_0"
+          ]
+        ],
+        "thumbs": [
+          "L_pri_-3",
+          "L_pri_-2",
+          "L_pri_-1",
+          "L_pri_0"
+        ],
+        "neither": [],
+        "primaryThumb": "L_pri_0"
+      },
+      "right": {
+        "columns": {
+          "xpi": [
+            "R_xpi_0",
+            "R_xpi_+1"
+          ],
+          "pi": [
+            "R_pi_-1",
+            "R_pi_0",
+            "R_pi_+1"
+          ],
+          "ri": [
+            "R_ri_-1",
+            "R_ri_0",
+            "R_ri_+1"
+          ],
+          "mi": [
+            "R_mi_-1",
+            "R_mi_0",
+            "R_mi_+1"
+          ],
+          "po": [
+            "R_po_-1",
+            "R_po_0",
+            "R_po_+1"
+          ],
+          "xpo": [
+            "R_xpo_-1",
+            "R_xpo_0",
+            "R_xpo_+1"
+          ]
+        },
+        "homeKeys": {
+          "po": "R_po_0",
+          "xpi": "R_xpi_0",
+          "pi": "R_pi_0",
+          "ri": "R_ri_0",
+          "mi": "R_mi_0",
+          "xpo": "R_xpo_0"
+        },
+        "thumbRows": [
+          [
+            "R_pri_-3",
+            "R_pri_-2",
+            "R_pri_-1",
+            "R_pri_0"
+          ]
+        ],
+        "thumbs": [
+          "R_pri_-3",
+          "R_pri_-2",
+          "R_pri_-1",
+          "R_pri_0"
+        ],
+        "neither": [],
+        "primaryThumb": "R_pri_0"
+      }
+    }
+  },
+  "flatOnly": true,
+  "keymap": {
+    "sourceFormat": "qmk",
+    "layers": [
+      {
+        "name": "0",
+        "bindings": {
+          "L_pi_+1": "KC_Q",
+          "L_ri_+1": "KC_W",
+          "L_mi_+1": "KC_E",
+          "L_po_+1": "KC_R",
+          "L_xpo_+1": "KC_T",
+          "R_xpo_+1": "KC_Y",
+          "R_po_+1": "KC_U",
+          "R_mi_+1": "KC_I",
+          "R_ri_+1": "KC_O",
+          "R_pi_+1": "KC_P",
+          "L_xpi_+1": "KC_TAB",
+          "L_pi_0": "KC_A",
+          "L_ri_0": "KC_S",
+          "L_mi_0": "KC_D",
+          "L_po_0": "KC_F",
+          "L_xpo_0": "KC_G",
+          "R_xpo_0": "KC_H",
+          "R_po_0": "KC_J",
+          "R_mi_0": "KC_K",
+          "R_ri_0": "KC_L",
+          "R_pi_0": "KC_SCLN",
+          "R_xpi_+1": "KC_QUOT",
+          "L_xpi_0": "KC_DEL",
+          "L_pi_-1": "KC_Z",
+          "L_ri_-1": "KC_X",
+          "L_mi_-1": "KC_C",
+          "L_po_-1": "KC_V",
+          "L_xpo_-1": "KC_B",
+          "L_pri_-2": "KC_MUTE",
+          "R_pri_-2": "KC_MPLY",
+          "R_xpo_-1": "KC_N",
+          "R_po_-1": "KC_M",
+          "R_mi_-1": "KC_COMM",
+          "R_ri_-1": "KC_DOT",
+          "R_pi_-1": "KC_SLSH",
+          "R_xpi_0": "KC_RSFT",
+          "L_pri_0": "KC_TRNS",
+          "L_pri_-1": "KC_SPC",
+          "L_pri_-3": "KC_LALT",
+          "R_pri_-3": "KC_LGUI",
+          "R_pri_-1": "KC_ENT",
+          "R_pri_0": "KC_TRNS"
+        }
+      }
+    ]
+  }
+}

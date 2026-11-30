@@ -1,0 +1,42 @@
+{
+  "name": "EC11 Encoder Socket, Hand-Wired",
+  "category": "sockets",
+  "sub_category": "ec11",
+  "part": {
+    "kind": "encoderSocket",
+    "kindName": "Encoder socket",
+    "id": "ec11_handwired",
+    "label": "Hand-wired",
+    "desc": "The hand-wired encoder socket, 20 x 20 mm, from 8.30 mm under the plate top to 1.26 mm over it (Mage, 2026-10-26)",
+    "model": "socket-ec11-handwired.glb",
+    "modelFrame": "socket",
+    "socket": {
+      "takes": [
+        "EC11",
+        "KY040"
+      ],
+      "pcbOnly": false,
+      "depthBelowPlateTopMm": 8.3,
+      "cutCornerMm": 0,
+      "band": [
+        {
+          "path": "assets/peripherals/encoders/ec11_rotary/ec11_handwired/socket-ec11-handwired.glb",
+          "widthXMm": 20,
+          "lengthYMm": 20,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -8.3,
+          "bandTopZMm": 0,
+          "heightMm": 8.3,
+          "datumShiftMm": 0,
+          "aboveMm": 1.26,
+          "belowMm": 0,
+          "solids": 1,
+          "sha256": "9b2ee65c98201a91a4d204f6f6eceb597c6fb58fef04286fa74e0a371a1d261a",
+          "measured": "2026-10-26"
+        }
+      ],
+      "bandNote": "written by `npm run sockets:measure -- --bands`; never by hand"
+    }
+  }
+}

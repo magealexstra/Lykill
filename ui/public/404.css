@@ -1,0 +1,89 @@
+/* The 404 page's own sheet. The page is static and stands outside the app's bundle, so it cannot read the app's
+   tokens: the colours here are the default theme's (`src/styles/tokens.css`: void, pastel, frost, border), and the
+   fonts are the app's, from the same files. A separate file, not a style block, so the site's policy needs no
+   allowance for it. */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/inter/Inter-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/assets/fonts/inter/Inter-SemiBold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/assets/fonts/jetbrains-mono/JetBrainsMono-Medium.woff2') format('woff2');
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: #0A1118;
+  color: #E6EDF0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: clamp(1rem, 0.6rem + 1vw, 1.5rem);
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  min-height: 100%;
+  box-sizing: border-box;
+  padding: clamp(1.5rem, 6vw, 6rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: clamp(0.75rem, 2vh, 1.5rem);
+}
+
+img {
+  width: clamp(3rem, 8vw, 7rem);
+  height: auto;
+}
+
+.code {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  color: #88C0D0;
+}
+
+h1 {
+  font-size: clamp(1.5rem, 1rem + 3vw, 4rem);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+a {
+  margin-top: clamp(0.5rem, 2vh, 1.5rem);
+  padding: 0.7em 1.4em;
+  border: 1px solid rgba(94, 129, 172, 0.6);
+  border-radius: 0.5em;
+  color: #E6EDF0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  border-color: #88C0D0;
+  color: #88C0D0;
+}

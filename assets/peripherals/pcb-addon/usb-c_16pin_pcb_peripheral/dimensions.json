@@ -1,0 +1,70 @@
+{
+  "name": "USB-C 16-pin PCB connector",
+  "category": "connectors",
+  "glb_model": "usb-c_16pin_pcb_peripheral.glb",
+  "modelFrame": "board",
+  "model_frame": "Mage's model turned into the board frame: x across the receptacle, y along it with its mouth at -y and its back at y 0, z up from the PCB with the face at z -1.6, mm.",
+  "pcbFaceMm": -1.6,
+  "componentHeightMm": 3.4,
+  "pinsMm": [
+    [-3.25, 0.18], [-3.0, 0.18], [-2.5, 0.18], [-2.25, 0.18], [-1.75, 0.18], [-1.25, 0.18], [-0.75, 0.18], [-0.25, 0.18],
+    [0.25, 0.18], [0.75, 0.18], [1.25, 0.18], [1.75, 0.18], [2.25, 0.18], [2.5, 0.18], [3.0, 0.18], [3.25, 0.18]
+  ],
+  "pinSource": "the 16 SMD tails of usb-c_16pins_vertical.step (solids 18 to 33, ordered by x; each 0.2 wide across, y -0.29 to 0.65, feet at z -1.59): x -3.25, -3.0, -2.5, -2.25, -1.75, -1.25, -0.75, -0.25, 0.25, 0.75, 1.25, 1.75, 2.25, 2.5, 3.0, 3.25, y centre 0.18 (read with build123d 2026-10-17). The STEP names no pin: there is no pin 1 here (asked, not guessed: which tail is A1 is Mage's to say)",
+  "legsMm": {
+    "source": "the shell's four through-hole tabs, two a side, read off Mage's model as converted: x -3.75 to -3.5 and 3.5 to 3.75, y -4.9 to -3.9 and -1.9 to -0.9 each side, down to z -2.6 (1.0 below the face at z -1.6)",
+    "tabsXMm": [[-3.75, -3.5], [3.5, 3.75]],
+    "tabsYMm": [[-4.9, -3.9], [-1.9, -0.9]],
+    "bottomZMm": -2.6
+  },
+  "part": {
+    "kind": "pcbAddon",
+    "kindName": "PCB add-on",
+    "categories": ["usbC"],
+    "id": "usb_c_16pin_smd",
+    "label": "USB-C receptacle, 16-pin SMD",
+    "desc": "A 16-pin USB-C receptacle soldered on the face of a PCB, SMD tails with four through-hole shell tabs; the case is cut aligned to its mouth",
+    "model": "usb-c_16pin_pcb_peripheral.glb",
+    "thumb": "usb-c_16pin_pcb_peripheral.thumb.png",
+    "modelFrame": "board",
+    "attach": "none",
+    "faced": "single"
+  },
+  "portProfiles": {
+    "usb-c": {
+      "shape": "rect",
+      "sizeMm": [12.35, 6.5],
+      "cornerMm": 1.5,
+      "clearanceMm": 0.4,
+      "source": "the USB Type-C plug's overmold at the USB-IF maximum (12.35 wide, 6.5 tall), the hole one shape the whole way through; the r 1.5 corners and the 0.4 mm clearance a side are Mage's: the hole as cut 13.15 x 7.3, corners r 1.9"
+    }
+  },
+  "ports": [
+    {
+      "name": "USB-C",
+      "profile": "usb-c",
+      "faceCentreMm": [0.0, -7.4, 0.0],
+      "axis": [0, -1, 0],
+      "widthAxis": [1, 0, 0],
+      "holeStartBehindFaceMm": 0.4,
+      "shellMm": [9.0, 3.2],
+      "source": {
+        "frame": "the model frame (x across, y along with the mouth at -y, z up)",
+        "faceCentreMm": "the receptacle's shell on usb-c_16pin_pcb_peripheral.glb (x -4.50 to 4.50, z -1.60 to 1.60, its mouth's face at y -7.40, trimesh 2026-10-14)",
+        "shellMm": "the shell, 9.0 x 3.2 (the part's own size, not cut to)",
+        "holeStartBehindFaceMm": "on a PCB nothing stands at the face: the nozzle's width, 0.4 mm, as the MCUs take past their mount's end"
+      }
+    }
+  ],
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "planMm": { "min": [-4.5, -7.4], "max": [4.5, 0.65] },
+    "source": "usb-c_16pin_pcb_peripheral.glb read with trimesh 2026-10-14, in its model frame: plan x -4.50 to 4.50, y -7.40 to 0.65 (the shell and its SMD pins); the PCB's face at z -1.60 (the shell's underside and the SMD pins' feet at z -1.59 to -1.60, the through-hole legs below it to -2.60), the shell's top at z 1.60, 3.2 over the face; clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  }
+}

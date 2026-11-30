@@ -1,0 +1,164 @@
+{
+  "name": "Raspberry Pi 4 Model B",
+  "category": "control-boards",
+  "manufacturer": "Raspberry Pi Ltd",
+  "processor": "Broadcom BCM2711, quad-core Cortex-A72",
+  "pcb_long_edge_mm": 85.0,
+  "pcb_short_edge_mm": 56.0,
+  "pcb_thickness_mm": 1.6,
+  "overall_height_mm": 17.8,
+  "solder_side_depth_mm": 2.1,
+  "mounting_holes": {
+    "diameterMm": 2.7,
+    "spacingMm": [58.0, 49.0],
+    "source": "the PCB of Raspberry Pi 4 Model B_V2.stl, a section at the board's mid plane: four holes 2.7 mm across, 58.0 by 49.0 mm apart, 3.5 mm in from the edges"
+  },
+  "mesh_model": "Raspberry Pi 4 Model B_V2.stl",
+  "mount_mesh_model": "raspberry_pi_4_model_b_mount_NV3.stl",
+  "ports": {
+    "side": [
+      { "name": "USB-C power", "boardCentreAlongLongEdgeMm": 11.2, "stlReadingMm": 11.2 },
+      { "name": "micro HDMI 0", "boardCentreAlongLongEdgeMm": 26.0, "stlReadingMm": 26.0 },
+      { "name": "micro HDMI 1", "boardCentreAlongLongEdgeMm": 39.5, "stlReadingMm": 39.5 },
+      { "name": "audio jack", "boardCentreAlongLongEdgeMm": 53.5, "stlReadingMm": 54.0 }
+    ],
+    "back": [
+      { "name": "Ethernet", "boardCentreAlongShortEdgeMm": 10.25, "stlReadingMm": 10.25 },
+      { "name": "USB 3.0 stack", "boardCentreAlongShortEdgeMm": 29.0, "stlReadingMm": 29.0 },
+      { "name": "USB 2.0 stack", "boardCentreAlongShortEdgeMm": 47.0, "stlReadingMm": 47.0 }
+    ],
+    "source": "boardCentre...: the official drawing's figures. The side figures run along the long edge from the short edge farthest from the Ethernet jack, the back figures along the short edge from the GPIO edge. stlReadingMm: the connector's centre on Raspberry Pi 4 Model B_V2.stl, read the same way. The STL wins; the audio jack stands 0.5 mm further along than the drawing"
+  },
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "sbc",
+    "kindName": "SBC",
+    "categories": [
+      "sbc"
+    ],
+    "id": "raspberry_pi_4_model_b",
+    "label": "Raspberry Pi 4 Model B",
+    "desc": "The Raspberry Pi 4 Model B in its mount, its side face (USB-C power, two micro HDMI, audio) set through a wall of the case; its back face (Ethernet, four USB) is on the mount's end",
+    "model": "raspberry_pi_4_model_b.glb",
+    "thumb": "raspberry_pi_4_model_b.thumb.png",
+    "modelFrame": "board",
+    "boardHeightMm": 17.8,
+    "modelNote": "the board GLB is the STL turned half a turn about y (the board's top, drawn toward -z in the STL, now up; the side face's edge at +y), its underside at z 0; the mount GLB is its STL turned a quarter about y so that the side face's wall is the low-z end",
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "landing": "back",
+    "mount": {
+      "file": "raspberry_pi_4_model_b_mount_NV3.glb",
+      "boxMm": {
+        "min": [-48.75, -5.0, -35.375],
+        "max": [45.75, 21.0, 31.375]
+      },
+      "boardSeatYMm": 0.4,
+      "faceEnd": "lowZ",
+      "faceName": "side",
+      "openings": [
+        {
+          "name": "USB-C power",
+          "shape": "rect",
+          "sizeMm": [13.98, 7.0],
+          "centreMm": [31.65, 3.4],
+          "frame": "the end face: x across, y up from the mount floor"
+        },
+        {
+          "name": "micro HDMI 0",
+          "shape": "rect",
+          "sizeMm": [10.98, 7.0],
+          "centreMm": [16.65, 3.4],
+          "frame": "the end face: x across, y up from the mount floor"
+        },
+        {
+          "name": "micro HDMI 1",
+          "shape": "rect",
+          "sizeMm": [10.98, 7.0],
+          "centreMm": [3.15, 3.4],
+          "frame": "the end face: x across, y up from the mount floor"
+        },
+        {
+          "name": "audio jack",
+          "shape": "round",
+          "sizeMm": [10.0, 10.0],
+          "centreMm": [-11.45, 4.75],
+          "frame": "the end face: x across, y up from the mount floor"
+        }
+      ],
+      "openingsNote": "the side face's four bores, read off raspberry_pi_4_model_b_mount_NV3.glb at their straight section (each opens wider by a chamfer at the outer face and narrows by one at the inner); the back face's windows are the second face's",
+      "bodyBoxMm": {
+        "min": [-48.75, -5.0, -35.375],
+        "max": [45.75, 21.0, 31.375]
+      },
+      "bodyBoxNote": "the mount encloses the board on its seat: the keep-out is the mount box itself",
+      "frameNote": "the board sits with its underside at y 0.4, its long edge along x (the Ethernet and USB end at -x), its side edge at the low-z wall; the STLs are not in one frame (the board's top is at -z, the mount's up is +y): the board GLB is made to land in the mount through mcuInMount, the mount GLB turned a quarter about y",
+      "secondFace": {
+        "name": "back",
+        "faceEnd": "lowX",
+        "band": {
+          "widthMm": 66.75,
+          "heightMm": 26.0,
+          "depthMm": 6.0,
+          "centreMm": [-2.0, 8.0],
+          "faceXMm": -48.75
+        },
+        "openings": [
+          {
+            "name": "Ethernet",
+            "shape": "rect",
+            "sizeMm": [16.4, 14.0],
+            "centreMm": [17.8, 8.8],
+            "frame": "the back face: z across, y up"
+          },
+          {
+            "name": "USB 3.0",
+            "shape": "rect",
+            "sizeMm": [15.5, 16.5],
+            "centreMm": [-1.05, 10.05],
+            "frame": "the back face: z across, y up"
+          },
+          {
+            "name": "USB 2.0",
+            "shape": "rect",
+            "sizeMm": [15.5, 16.5],
+            "centreMm": [-19.15, 10.05],
+            "frame": "the back face: z across, y up"
+          }
+        ],
+        "note": "read off raspberry_pi_4_model_b_mount_NV3.glb: the back wall at x -48.75 facing -x, 6.0 thick, its band the box's full depth and height; each window tapers 0.75 mm a side over the outer 0.75 mm of the wall, then runs straight (the sizes are the straight section)"
+      },
+      "arms": [],
+      "band": {
+        "widthMm": 94.5,
+        "heightMm": 26.0,
+        "depthMm": 5.075,
+        "centreMm": [-1.5, 8.0],
+        "faceZMm": -35.375,
+        "cornerMm": 0,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off raspberry_pi_4_model_b_mount_NV3.glb: the side wall is a solid rectangle the box's full width and height from the face to 5.075 mm in; behind it the outline is a frame"
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "category": "sockets",
+  "sub_category": "one_for_all",
+  "part": {
+    "kind": "keySocket",
+    "kindName": "Key socket",
+    "id": "one_for_all",
+    "label": "One for All",
+    "desc": "The One-for-All universal hand-wired socket, 18 x 18 x 3 mm, built for MX pitch (19.05 mm) and taking every switch",
+    "model": "socket-one_for_all.glb",
+    "modelFrame": "socket",
+    "socket": {
+      "sublabel": "Universal hand-wired socket, MX pitch",
+      "takes": [
+        "MX",
+        "ChocV1",
+        "ChocV2",
+        "KS33"
+      ],
+      "pcbOnly": false,
+      "handWiredOnly": true,
+      "clearanceMm": 3,
+      "modelHeightMm": 3,
+      "seatAboveMm": 0,
+      "minBoardPitchMm": 19.05,
+      "band": [
+        {
+          "path": "assets/peripherals/sockets/one_for_all/one_for_all/socket-one_for_all.glb",
+          "widthXMm": 18,
+          "lengthYMm": 18,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -3,
+          "bandTopZMm": 0,
+          "heightMm": 3,
+          "datumShiftMm": 0,
+          "aboveMm": 0,
+          "belowMm": 0,
+          "solids": 1,
+          "sha256": "74abd99df613f520bd399184f152f14ae736d623be44692c76b0c6820d043e68",
+          "measured": "2026-10-08"
+        }
+      ],
+      "bandNote": "written by `npm run sockets:measure -- --bands`; never by hand"
+    }
+  }
+}

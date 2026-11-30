@@ -1,0 +1,57 @@
+{
+  "name": "Kailh Choc v1 Solder Socket Band",
+  "category": "sockets/choc_v1",
+  "sub_category": "choc_v1_solder",
+  "socket_type": "solder_band_choc_v1",
+  "footprint_x_mm": 17.5,
+  "footprint_y_mm": 16.5,
+  "depth_below_origin_mm": 2.2,
+  "glb_model": "socket-choc-v1.glb",
+  "cad_model": "key-choc-v1.step",
+  "figure_sources": {
+    "MODEL": [
+      "footprint_x_mm",
+      "footprint_y_mm",
+      "depth_below_origin_mm"
+    ]
+  },
+  "part": {
+    "kind": "keySocket",
+    "kindName": "Key socket",
+    "id": "direct_solder",
+    "label": "Direct Solder",
+    "desc": "The Choc V1 solder socket: a 17.5 x 16.5 mm band 2.20 mm deep with through-hole solder pins",
+    "model": "socket-choc-v1.glb",
+    "modelFrame": "socket",
+    "socket": {
+      "sublabel": "Through-hole solder pins",
+      "takes": [
+        "ChocV1"
+      ],
+      "pcbOnly": false,
+      "handWiredOnly": false,
+      "clearanceMm": 2.2,
+      "modelHeightMm": 2.2,
+      "seatAboveMm": 0,
+      "band": [
+        {
+          "path": "assets/peripherals/sockets/choc_v1/choc_v1_solder/socket-choc-v1.glb",
+          "widthXMm": 17.5,
+          "lengthYMm": 16.5,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -2.2,
+          "bandTopZMm": 0,
+          "heightMm": 2.2,
+          "datumShiftMm": 0,
+          "aboveMm": 0,
+          "belowMm": 0,
+          "solids": 1,
+          "sha256": "b36d3011ebcb0513cc04f2522fe069ece96fb5dc3ec4962b35b3d46d248414fa",
+          "measured": "2026-10-07"
+        }
+      ],
+      "bandNote": "written by `npm run sockets:measure -- --bands`; never by hand"
+    }
+  }
+}

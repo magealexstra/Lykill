@@ -1,0 +1,41 @@
+{
+  "name": "KY-040 SunFounder Breakout Encoder Socket, Hand-Wired",
+  "category": "sockets",
+  "sub_category": "ky040_sunfounder",
+  "part": {
+    "kind": "encoderSocket",
+    "kindName": "Encoder socket",
+    "id": "ky040_sunfounder_handwired",
+    "label": "Breakout",
+    "desc": "The hand-wired socket of the KY-040 breakout: a 20 x 20 mm body from 5.00 mm under the plate top to 3.00 mm over it, and under it the board bracket down to 10.75 mm",
+    "model": "socket-ky040-sunfounder-handwired.glb",
+    "modelFrame": "socket",
+    "socket": {
+      "takes": [
+        "KY040"
+      ],
+      "pcbOnly": false,
+      "depthBelowPlateTopMm": 5,
+      "cutCornerMm": 0,
+      "band": [
+        {
+          "path": "assets/peripherals/encoders/ky040_sunfounder/ky040_sunfounder_handwired/socket-ky040-sunfounder-handwired.glb",
+          "widthXMm": 20,
+          "lengthYMm": 20,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -5,
+          "bandTopZMm": 0,
+          "heightMm": 5,
+          "datumShiftMm": 0,
+          "aboveMm": 3,
+          "belowMm": 5.75,
+          "solids": 1,
+          "sha256": "51bb81bbd61b8cd678bafe9b5e1596364e99398fcb69be04c282ba99f44d6eef",
+          "measured": "2026-10-17"
+        }
+      ],
+      "bandNote": "written by `npm run sockets:measure -- --bands`; never by hand"
+    }
+  }
+}

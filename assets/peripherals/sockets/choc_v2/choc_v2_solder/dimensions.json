@@ -1,0 +1,44 @@
+{
+  "name": "Kailh Choc v2 Solder Socket Band",
+  "category": "sockets",
+  "sub_category": "choc_v2",
+  "part": {
+    "kind": "keySocket",
+    "kindName": "Key socket",
+    "id": "direct_solder",
+    "label": "Direct Solder",
+    "desc": "The Choc V2 solder socket: an 18 x 18 mm band 2.20 mm deep with through-hole solder pins",
+    "model": "socket-choc-v2.glb",
+    "modelFrame": "socket",
+    "socket": {
+      "sublabel": "Through-hole solder pins",
+      "takes": [
+        "ChocV2"
+      ],
+      "pcbOnly": false,
+      "handWiredOnly": false,
+      "clearanceMm": 2.5,
+      "modelHeightMm": 2.2,
+      "seatAboveMm": 0,
+      "band": [
+        {
+          "path": "assets/peripherals/sockets/choc_v2/choc_v2_solder/socket-choc-v2.glb",
+          "widthXMm": 18,
+          "lengthYMm": 18,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -2.2,
+          "bandTopZMm": 0,
+          "heightMm": 2.2,
+          "datumShiftMm": 0,
+          "aboveMm": 0,
+          "belowMm": 0,
+          "solids": 1,
+          "sha256": "618fdbc170c44c7728347d6c49b8a16391f59693613da712551ce4f2de9fb483",
+          "measured": "2026-10-07"
+        }
+      ],
+      "bandNote": "written by `npm run sockets:measure -- --bands`; never by hand"
+    }
+  }
+}

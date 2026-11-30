@@ -1,0 +1,128 @@
+{
+  "id": "lily58-pro-hand-wired",
+  "name": "Lily58 Pro (Hand-Wired)",
+  "hands": {
+    "left": {
+      "primaryKeyId": "L_SW29",
+      "keys": [
+        {
+          "keyId": "L_SW26",
+          "position": [
+            -41.442512,
+            -7.853278,
+            0.006
+          ],
+          "rotationDeg": 11.751505,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": "Super"
+        },
+        {
+          "keyId": "L_SW27",
+          "position": [
+            -61.195203,
+            -11.568247,
+            0.006
+          ],
+          "rotationDeg": 11.751505,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": "Alt"
+        },
+        {
+          "keyId": "L_SW28",
+          "position": [
+            -21.788098,
+            -4.156793,
+            0.006
+          ],
+          "rotationDeg": 11.751505,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": "1"
+        },
+        {
+          "keyId": "L_SW29",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotationDeg": 0,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": "Space"
+        }
+      ]
+    },
+    "right": {
+      "primaryKeyId": "R_SW29",
+      "keys": [
+        {
+          "keyId": "R_SW26",
+          "position": [
+            41.442512,
+            -7.853278,
+            0.006
+          ],
+          "rotationDeg": -11.751505,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": "Bksp"
+        },
+        {
+          "keyId": "R_SW27",
+          "position": [
+            61.195203,
+            -11.568247,
+            0.006
+          ],
+          "rotationDeg": -11.751505,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": "Super"
+        },
+        {
+          "keyId": "R_SW28",
+          "position": [
+            21.788098,
+            -4.156793,
+            0.006
+          ],
+          "rotationDeg": -11.751505,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": "2"
+        },
+        {
+          "keyId": "R_SW29",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotationDeg": 0,
+          "tiltXDeg": 0,
+          "tiltYDeg": 0,
+          "unitWidth": 1,
+          "unitHeight": 1,
+          "legend": "Enter"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "name": "CAT6 keystone socket",
+  "category": "connectors",
+  "cad_model": "CAT6_keystone_socket_V4.stl",
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "rj45",
+    "kindName": "RJ45",
+    "categories": [
+      "rj45"
+    ],
+    "id": "rj45_keystone_cat6",
+    "label": "CAT6 keystone socket",
+    "desc": "A CAT6 keystone socket, printed, set into a wall of the case with its front flush with the wall's outside; the keystone jack snaps into its port from behind, and it links the two halves of a split board",
+    "model": "",
+    "thumb": "CAT6_keystone_socket_V4.thumb.png",
+    "modelFrame": "mount",
+    "modelNote": "the STL is drawn with its front on +y and its top toward -z; the GLB is the STL turned a quarter about x into the mount frame, (x, y, z) to (x, -z, y), by the repo converter: x across, y up, z along, the front face at z 0 (high z), the body behind it to z -12; the socket is the mount, the part's own model is empty so it is drawn once",
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "landing": "innerSide",
+    "mount": {
+      "file": "CAT6_keystone_socket_V4.glb",
+      "boxMm": {
+        "min": [
+          -12.0,
+          -15.0,
+          -12.0
+        ],
+        "max": [
+          12.0,
+          16.0,
+          0.0
+        ]
+      },
+      "boardSeatYMm": 0.0,
+      "faceEnd": "highZ",
+      "openings": [
+        {
+          "name": "port",
+          "shape": "rect",
+          "sizeMm": [
+            14.8,
+            16.5
+          ],
+          "centreMm": [
+            0.0,
+            -0.25
+          ],
+          "frame": "the end face: x across, y up from the mount frame's origin; the port's rectangle through the front face, held 3.0 mm deep, square corners"
+        }
+      ],
+      "bodyBoxMm": {
+        "min": [
+          -12.0,
+          -15.0,
+          -12.0
+        ],
+        "max": [
+          12.0,
+          16.0,
+          0.0
+        ]
+      },
+      "bodyBoxNote": "the socket is the mount: the keep-out is the socket's own box",
+      "arms": [],
+      "band": {
+        "widthMm": 24.0,
+        "heightMm": 31.0,
+        "depthMm": 5.0,
+        "centreMm": [
+          0.0,
+          0.5
+        ],
+        "faceZMm": 0.0,
+        "cornerMm": 0,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off CAT6_keystone_socket_V4.glb (the converter's exact conversion of CAT6_keystone_socket_V4.stl) 2026-10-25: the outside of the front face, 24.0 x 31.0 with four square corners, constant in slices through the first 5 mm; the port inside it 14.8 x 16.5 (x -7.4..7.4, y -8.5..8.0)"
+      }
+    }
+  }
+}

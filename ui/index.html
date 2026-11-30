@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="winter-nordic">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- viewport-fit=cover lets env(safe-area-inset-bottom) report a real value on devices that have one, as one of
+         the mobile D-pad's fallback layers (shell.MobileDpadNavigator.tsx); on desktop and on devices without a safe
+         area env() resolves to 0 either way. maximum-scale=1, user-scalable=no: no browser zoom on mobile; pinch in
+         the viewport is the app's own camera zoom. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Lykill - Parametric Keyboard Generator</title>
+    <meta name="description" content="Lykill is a parametric keyboard generator that runs in your browser. Shape a split ergonomic keyboard to your hands, hand-wired or around a PCB, and export its case for 3D printing. Nothing is uploaded: a design leaves as files you keep." />
+    <link rel="canonical" href="https://lykill.thefactionllc.com/" />
+    <meta name="theme-color" content="#0A1118" />
+    <!-- The link preview. The picture is 1200 by 630, served from the site root. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lykill" />
+    <meta property="og:title" content="Lykill - Parametric Keyboard Generator" />
+    <meta property="og:description" content="Shape a split ergonomic keyboard to your hands, hand-wired or around a PCB, and export its case for 3D printing. It runs in your browser and uploads nothing." />
+    <meta property="og:url" content="https://lykill.thefactionllc.com/" />
+    <meta property="og:image" content="https://lykill.thefactionllc.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A split ergonomic keyboard in Lykill's viewport." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lykill - Parametric Keyboard Generator" />
+    <meta name="twitter:description" content="Shape a split ergonomic keyboard to your hands, hand-wired or around a PCB, and export its case for 3D printing. It runs in your browser and uploads nothing." />
+    <meta name="twitter:image" content="https://lykill.thefactionllc.com/og-image.png" />
+    <meta name="twitter:image:alt" content="A split ergonomic keyboard in Lykill's viewport." />
+  </head>
+  <body class="bg-void text-pastel antialiased overflow-hidden h-screen w-screen">
+    <div id="root" class="h-full w-full"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

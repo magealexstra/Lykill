@@ -1,0 +1,55 @@
+{
+  "name": "Aviation Connector GX12 Threaded Chassis Socket",
+  "category": "connectors/aviation_gx",
+  "sub_category": "gx12",
+  "connector_type": "circular_aviation_bulkhead_socket",
+  "cutout_shape": "circle",
+  "cutout_diameter_mm": 12.0,
+  "thread_specification": "M12 x 1.0 mm",
+  "flange_diameter_mm": 15.0,
+  "flange_thickness_mm": 2.0,
+  "mounting_depth_below_plate_mm": 22.0,
+  "body_length_mm": 15.6,
+  "barrel_length_below_flange_mm": 13.6,
+  "barrel_thread_length_mm": 10.5,
+  "hex_nut_across_flats_mm": 15.0,
+  "hex_nut_thickness_mm": 2.5,
+  "washer_thickness_mm": 0.5,
+  "panel_thickness_range_mm": [
+    1.0,
+    5.0
+  ],
+  "fastening_type": "screw_on",
+  "fastening": "Rear M12 Hex Locking Nut and Washer",
+  "plate_cutout": "Circular hole 12.0 mm diameter (+0.20 / -0.00 mm)",
+  "pin_counts_supported": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "pin_diameter_mm": 1.2,
+  "electrical_specifications": {
+    "rated_current_amps": 5.0,
+    "rated_voltage_vac_rms": 250.0,
+    "dielectric_withstanding_voltage_vac_1min": 1500.0,
+    "insulation_resistance_mohm_min": 1500.0,
+    "contact_resistance_mohm_max": 5.0,
+    "operating_temperature_celsius": [
+      -20,
+      85
+    ],
+    "ingress_protection": "IP55",
+    "mating_cycles": 500
+  },
+  "materials": {
+    "shell": "Zinc Alloy with Nickel Plating",
+    "insert": "Bakelite (Phenolic resin)",
+    "contacts": "Copper Alloy with Silver or Gold Plating"
+  },
+  "cad_model": "gx12_chassis_socket.step",
+  "mesh_model": "gx12_chassis_socket.stl",
+  "datasheet_reference": "gx12_datasheet.pdf"
+}

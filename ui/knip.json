@@ -1,0 +1,26 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "vite.config.ts",
+    "vite.scripts.config.ts",
+    "scripts/morph/morph.*.ts",
+    "scripts/graph/graph.*.mjs",
+    "scripts/plateCheck/plateCheck.*.{ts,mjs}",
+    "scripts/dead/dead.*.mjs",
+    "scripts/commentCheck/commentCheck.*.mjs",
+    "scripts/boardValidate/boardValidate.*.{ts,mjs}",
+    "scripts/looks/looks.*.mjs"
+  ],
+  "project": [
+    "src/**/*.{ts,tsx}",
+    "scripts/morph/**/*.ts",
+    "scripts/graph/**/*.mjs",
+    "scripts/plateCheck/**/*.{ts,mjs}",
+    "scripts/dead/**/*.mjs",
+    "scripts/commentCheck/**/*.mjs",
+    "scripts/boardValidate/**/*.{ts,mjs}",
+    "vite.*.ts",
+    "vite.*/**/*.ts",
+    "scripts/looks/**/*.mjs"
+  ]
+}

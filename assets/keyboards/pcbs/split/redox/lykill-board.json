@@ -1,0 +1,1470 @@
+{
+  "id": "redox",
+  "name": "Redox",
+  "sourceFormat": "kicad",
+  "posedBy": "ergonomics",
+  "poseDefaults": {
+    "tentDeg": 12,
+    "rowGapMm": 0,
+    "columnGapMm": 0,
+    "handSet": "medium"
+  },
+  "generatedAt": "2026-10-22T09:49:06.613783+00:00",
+  "topology": {
+    "isSplit": true,
+    "bodies": [
+      "left",
+      "right"
+    ],
+    "isReversible": true,
+    "pcbNativeHalf": "left"
+  },
+  "keySpecs": [
+    {
+      "unitWidth": 1
+    }
+  ],
+  "switches": [
+    {
+      "id": "R_SW1",
+      "side": "right",
+      "x": 1.125,
+      "y": 44.795,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K3",
+      "pinsLed": "south",
+      "col": 3,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW2",
+      "side": "right",
+      "x": 20.175,
+      "y": 42.255,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K2",
+      "pinsLed": "south",
+      "col": 2,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW3",
+      "side": "right",
+      "x": -17.925,
+      "y": 42.255,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K4",
+      "pinsLed": "south",
+      "col": 4,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW4",
+      "side": "right",
+      "x": -36.975,
+      "y": 40.35,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K5",
+      "pinsLed": "south",
+      "col": 5,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW5",
+      "side": "right",
+      "x": 60.815,
+      "y": 37.81,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K0",
+      "pinsLed": "south",
+      "col": 0,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW6",
+      "side": "right",
+      "x": 39.225,
+      "y": 37.81,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K1",
+      "pinsLed": "south",
+      "col": 1,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW7",
+      "side": "right",
+      "x": -56.025,
+      "y": 30.825,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K6",
+      "pinsLed": "south",
+      "col": 6,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW8",
+      "side": "right",
+      "x": 1.125,
+      "y": 25.745,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K13",
+      "pinsLed": "south",
+      "col": 3,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW9",
+      "side": "right",
+      "x": 20.175,
+      "y": 23.205,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K12",
+      "pinsLed": "south",
+      "col": 2,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW10",
+      "side": "right",
+      "x": -17.925,
+      "y": 23.205,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K14",
+      "pinsLed": "south",
+      "col": 4,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW11",
+      "side": "right",
+      "x": -36.975,
+      "y": 21.3,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K15",
+      "pinsLed": "south",
+      "col": 5,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW12",
+      "side": "right",
+      "x": 60.815,
+      "y": 18.76,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K10",
+      "pinsLed": "south",
+      "col": 0,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW13",
+      "side": "right",
+      "x": 39.225,
+      "y": 18.76,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K11",
+      "pinsLed": "south",
+      "col": 1,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW14",
+      "side": "right",
+      "x": 1.125,
+      "y": 6.695,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K23",
+      "pinsLed": "south",
+      "col": 3,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW15",
+      "side": "right",
+      "x": -56.025,
+      "y": 6.695,
+      "z": 0,
+      "rotationDeg": 90,
+      "njosn": "K16",
+      "pinsLed": "south",
+      "col": 6,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW16",
+      "side": "right",
+      "x": 20.175,
+      "y": 4.155,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K22",
+      "pinsLed": "south",
+      "col": 2,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW17",
+      "side": "right",
+      "x": -17.925,
+      "y": 4.155,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K24",
+      "pinsLed": "south",
+      "col": 4,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW18",
+      "side": "right",
+      "x": -36.975,
+      "y": 2.25,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K25",
+      "pinsLed": "south",
+      "col": 5,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW19",
+      "side": "right",
+      "x": 60.815,
+      "y": -0.29,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K20",
+      "pinsLed": "south",
+      "col": 0,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW20",
+      "side": "right",
+      "x": 39.225,
+      "y": -0.29,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K21",
+      "pinsLed": "south",
+      "col": 1,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW21",
+      "side": "right",
+      "x": 1.125,
+      "y": -12.355,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K33",
+      "pinsLed": "south",
+      "col": 3,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW22",
+      "side": "right",
+      "x": 20.175,
+      "y": -14.895,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K32",
+      "pinsLed": "south",
+      "col": 2,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW23",
+      "side": "right",
+      "x": -17.925,
+      "y": -14.895,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K34",
+      "pinsLed": "south",
+      "col": 4,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW24",
+      "side": "right",
+      "x": -36.975,
+      "y": -16.8,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K35",
+      "pinsLed": "south",
+      "col": 5,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW25",
+      "side": "right",
+      "x": 60.815,
+      "y": -19.34,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K30",
+      "pinsLed": "south",
+      "col": 0,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW26",
+      "side": "right",
+      "x": 39.225,
+      "y": -19.34,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K31",
+      "pinsLed": "south",
+      "col": 1,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW27",
+      "side": "right",
+      "x": -59.835,
+      "y": -23.15,
+      "z": 0,
+      "rotationDeg": 30,
+      "njosn": "K26",
+      "pinsLed": "south",
+      "col": 6,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW28",
+      "side": "right",
+      "x": 1.125,
+      "y": -31.405,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K43",
+      "pinsLed": "south",
+      "col": 3,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW29",
+      "side": "right",
+      "x": -76.345,
+      "y": -32.675,
+      "z": 0,
+      "rotationDeg": 30,
+      "njosn": "K36",
+      "pinsLed": "south",
+      "col": 6,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW30",
+      "side": "right",
+      "x": 20.175,
+      "y": -33.945,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K42",
+      "pinsLed": "south",
+      "col": 2,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW31",
+      "side": "right",
+      "x": -24.275,
+      "y": -37.12,
+      "z": 0,
+      "rotationDeg": 15,
+      "njosn": "K44",
+      "pinsLed": "south",
+      "col": 4,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW32",
+      "side": "right",
+      "x": 58.275,
+      "y": -38.39,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K40",
+      "pinsLed": "south",
+      "col": 0,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW33",
+      "side": "right",
+      "x": 39.225,
+      "y": -38.39,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K41",
+      "pinsLed": "south",
+      "col": 1,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW34",
+      "side": "right",
+      "x": -47.77,
+      "y": -44.105,
+      "z": 0,
+      "rotationDeg": 120,
+      "njosn": "K45",
+      "pinsLed": "south",
+      "col": 5,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "R_SW35",
+      "side": "right",
+      "x": -64.28,
+      "y": -53.63,
+      "z": 0,
+      "rotationDeg": 120,
+      "njosn": "K46",
+      "pinsLed": "south",
+      "col": 6,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW1",
+      "side": "left",
+      "x": -1.125,
+      "y": 44.795,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K3",
+      "pinsLed": "south",
+      "col": 3,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW2",
+      "side": "left",
+      "x": -20.175,
+      "y": 42.255,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K2",
+      "pinsLed": "south",
+      "col": 2,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW3",
+      "side": "left",
+      "x": 17.925,
+      "y": 42.255,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K4",
+      "pinsLed": "south",
+      "col": 4,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW4",
+      "side": "left",
+      "x": 36.975,
+      "y": 40.35,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K5",
+      "pinsLed": "south",
+      "col": 5,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW5",
+      "side": "left",
+      "x": -60.815,
+      "y": 37.81,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K0",
+      "pinsLed": "south",
+      "col": 0,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW6",
+      "side": "left",
+      "x": -39.225,
+      "y": 37.81,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K1",
+      "pinsLed": "south",
+      "col": 1,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW7",
+      "side": "left",
+      "x": 56.025,
+      "y": 30.825,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K6",
+      "pinsLed": "south",
+      "col": 6,
+      "row": 0,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW8",
+      "side": "left",
+      "x": -1.125,
+      "y": 25.745,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K13",
+      "pinsLed": "south",
+      "col": 3,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW9",
+      "side": "left",
+      "x": -20.175,
+      "y": 23.205,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K12",
+      "pinsLed": "south",
+      "col": 2,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW10",
+      "side": "left",
+      "x": 17.925,
+      "y": 23.205,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K14",
+      "pinsLed": "south",
+      "col": 4,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW11",
+      "side": "left",
+      "x": 36.975,
+      "y": 21.3,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K15",
+      "pinsLed": "south",
+      "col": 5,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW12",
+      "side": "left",
+      "x": -60.815,
+      "y": 18.76,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K10",
+      "pinsLed": "south",
+      "col": 0,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW13",
+      "side": "left",
+      "x": -39.225,
+      "y": 18.76,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K11",
+      "pinsLed": "south",
+      "col": 1,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW14",
+      "side": "left",
+      "x": -1.125,
+      "y": 6.695,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K23",
+      "pinsLed": "south",
+      "col": 3,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW15",
+      "side": "left",
+      "x": 56.025,
+      "y": 6.695,
+      "z": 0,
+      "rotationDeg": -90,
+      "njosn": "K16",
+      "pinsLed": "south",
+      "col": 6,
+      "row": 1,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW16",
+      "side": "left",
+      "x": -20.175,
+      "y": 4.155,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K22",
+      "pinsLed": "south",
+      "col": 2,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW17",
+      "side": "left",
+      "x": 17.925,
+      "y": 4.155,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K24",
+      "pinsLed": "south",
+      "col": 4,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW18",
+      "side": "left",
+      "x": 36.975,
+      "y": 2.25,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K25",
+      "pinsLed": "south",
+      "col": 5,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW19",
+      "side": "left",
+      "x": -60.815,
+      "y": -0.29,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K20",
+      "pinsLed": "south",
+      "col": 0,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW20",
+      "side": "left",
+      "x": -39.225,
+      "y": -0.29,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K21",
+      "pinsLed": "south",
+      "col": 1,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW21",
+      "side": "left",
+      "x": -1.125,
+      "y": -12.355,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K33",
+      "pinsLed": "south",
+      "col": 3,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW22",
+      "side": "left",
+      "x": -20.175,
+      "y": -14.895,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K32",
+      "pinsLed": "south",
+      "col": 2,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW23",
+      "side": "left",
+      "x": 17.925,
+      "y": -14.895,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K34",
+      "pinsLed": "south",
+      "col": 4,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW24",
+      "side": "left",
+      "x": 36.975,
+      "y": -16.8,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K35",
+      "pinsLed": "south",
+      "col": 5,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW25",
+      "side": "left",
+      "x": -60.815,
+      "y": -19.34,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K30",
+      "pinsLed": "south",
+      "col": 0,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW26",
+      "side": "left",
+      "x": -39.225,
+      "y": -19.34,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K31",
+      "pinsLed": "south",
+      "col": 1,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW27",
+      "side": "left",
+      "x": 59.835,
+      "y": -23.15,
+      "z": 0,
+      "rotationDeg": -30,
+      "njosn": "K26",
+      "pinsLed": "south",
+      "col": 6,
+      "row": 2,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW28",
+      "side": "left",
+      "x": -1.125,
+      "y": -31.405,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K43",
+      "pinsLed": "south",
+      "col": 3,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW29",
+      "side": "left",
+      "x": 76.345,
+      "y": -32.675,
+      "z": 0,
+      "rotationDeg": -30,
+      "njosn": "K36",
+      "pinsLed": "south",
+      "col": 6,
+      "row": 3,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW30",
+      "side": "left",
+      "x": -20.175,
+      "y": -33.945,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K42",
+      "pinsLed": "south",
+      "col": 2,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW31",
+      "side": "left",
+      "x": 24.275,
+      "y": -37.12,
+      "z": 0,
+      "rotationDeg": -15,
+      "njosn": "K44",
+      "pinsLed": "south",
+      "col": 4,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW32",
+      "side": "left",
+      "x": -58.275,
+      "y": -38.39,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K40",
+      "pinsLed": "south",
+      "col": 0,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW33",
+      "side": "left",
+      "x": -39.225,
+      "y": -38.39,
+      "z": 0,
+      "rotationDeg": 0,
+      "njosn": "K41",
+      "pinsLed": "south",
+      "col": 1,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW34",
+      "side": "left",
+      "x": 47.77,
+      "y": -44.105,
+      "z": 0,
+      "rotationDeg": -120,
+      "njosn": "K45",
+      "pinsLed": "south",
+      "col": 5,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    },
+    {
+      "id": "L_SW35",
+      "side": "left",
+      "x": 64.28,
+      "y": -53.63,
+      "z": 0,
+      "rotationDeg": -120,
+      "njosn": "K46",
+      "pinsLed": "south",
+      "col": 6,
+      "row": 4,
+      "thumbGroupId": null,
+      "thumbGroupModular": false
+    }
+  ],
+  "peripherals": [
+    {
+      "id": "R_TRRS1",
+      "type": "connector",
+      "side": "right",
+      "x": -55.517,
+      "y": 53.685,
+      "z": 0,
+      "rotationDeg": 0,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": "",
+      "connectorKind": "trrs",
+      "njosn": "TRRS1",
+      "decidedBy": "kicad",
+      "confirmed": false
+    },
+    {
+      "id": "L_TRRS1",
+      "type": "connector",
+      "side": "left",
+      "x": 55.517,
+      "y": 53.685,
+      "z": 0,
+      "rotationDeg": 0,
+      "tiltXDeg": 0,
+      "tiltYDeg": 0,
+      "socketFile": "",
+      "connectorKind": "trrs",
+      "njosn": "TRRS1",
+      "decidedBy": "kicad",
+      "confirmed": false
+    }
+  ],
+  "geometry": {
+    "dimensions": {
+      "left": {
+        "widthMm": 162.179,
+        "heightMm": 126.492,
+        "thicknessMm": 1.6
+      },
+      "right": {
+        "widthMm": 162.179,
+        "heightMm": 126.492,
+        "thicknessMm": 1.6
+      }
+    },
+    "mcus": [
+      {
+        "side": "right",
+        "x": 1.125,
+        "y": 38.445,
+        "rotationDeg": 0,
+        "bay": {
+          "rows": [
+            {
+              "pins": 12,
+              "pitchMm": 2.54
+            },
+            {
+              "pins": 12,
+              "pitchMm": 2.54
+            }
+          ],
+          "rowSpacingMm": 15.24
+        },
+        "face": "front",
+        "hint": "ProMicro",
+        "njosn": "U1",
+        "decidedBy": "kicad",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": -1.125,
+        "y": 38.445,
+        "rotationDeg": 0,
+        "bay": {
+          "rows": [
+            {
+              "pins": 12,
+              "pitchMm": 2.54
+            },
+            {
+              "pins": 12,
+              "pitchMm": 2.54
+            }
+          ],
+          "rowSpacingMm": 15.24
+        },
+        "face": "front",
+        "hint": "ProMicro",
+        "njosn": "U1",
+        "decidedBy": "kicad",
+        "confirmed": false
+      }
+    ],
+    "mountingHoles": [
+      {
+        "side": "right",
+        "x": -43.96,
+        "y": 52.415,
+        "diameterMm": 3.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "HOLE_M3#4.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "right",
+        "x": 66.53,
+        "y": 50.51,
+        "diameterMm": 3.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "HOLE_M3#2.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "right",
+        "x": 49.385,
+        "y": -24.42,
+        "diameterMm": 3.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "HOLE_M3#3.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "right",
+        "x": -61.105,
+        "y": -39.787,
+        "diameterMm": 3.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "HOLE_M3.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": 43.96,
+        "y": 52.415,
+        "diameterMm": 3.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "HOLE_M3#4.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": -66.53,
+        "y": 50.51,
+        "diameterMm": 3.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "HOLE_M3#2.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": -49.385,
+        "y": -24.42,
+        "diameterMm": 3.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "HOLE_M3#3.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      },
+      {
+        "side": "left",
+        "x": 61.105,
+        "y": -39.787,
+        "diameterMm": 3.2,
+        "plated": true,
+        "use": "board-mount",
+        "njosn": "HOLE_M3.h1",
+        "decidedBy": "import",
+        "confirmed": false
+      }
+    ]
+  },
+  "hardware": {
+    "switchCompatibility": [
+      "MX"
+    ]
+  },
+  "assets": {
+    "left": {
+      "glbPath": "/assets/keyboards/pcbs/split/redox/redox-left.glb"
+    },
+    "right": {
+      "glbPath": "/assets/keyboards/pcbs/split/redox/redox-right.glb"
+    },
+    "njosnPath": "/assets/keyboards/pcbs/split/redox/lykill-njosn.json"
+  },
+  "catalog": {
+    "author": "mattdibi",
+    "repoUrl": "https://github.com/mattdibi/redox-keyboard",
+    "license": "MIT",
+    "commitSha": "not recorded when the PCB was staged (2026-09-05)",
+    "switchCompatibility": "MX",
+    "pcbRevision": "1.0"
+  },
+  "keymap": {
+    "sourceFormat": "qmk",
+    "layers": [
+      {
+        "name": "_QWERTY",
+        "bindings": {
+          "L_SW5": "KC_NAGR",
+          "L_SW6": "KC_1",
+          "L_SW2": "KC_2",
+          "L_SW1": "KC_3",
+          "L_SW3": "KC_4",
+          "L_SW4": "KC_5",
+          "R_SW4": "KC_6",
+          "R_SW3": "KC_7",
+          "R_SW1": "KC_8",
+          "R_SW2": "KC_9",
+          "R_SW6": "KC_0",
+          "R_SW5": "KC_NAMI",
+          "L_SW12": "KC_TAB",
+          "L_SW13": "KC_Q",
+          "L_SW9": "KC_W",
+          "L_SW8": "KC_E",
+          "L_SW10": "KC_R",
+          "L_SW11": "KC_T",
+          "L_SW7": "SYM_L",
+          "R_SW7": "SYM_L",
+          "R_SW11": "KC_Y",
+          "R_SW10": "KC_U",
+          "R_SW8": "KC_I",
+          "R_SW9": "KC_O",
+          "R_SW13": "KC_P",
+          "R_SW12": "KC_EQL",
+          "L_SW19": "KC_ESC",
+          "L_SW20": "KC_A",
+          "L_SW16": "KC_S",
+          "L_SW14": "KC_D",
+          "L_SW17": "KC_F",
+          "L_SW18": "KC_G",
+          "L_SW15": "KC_LBRC",
+          "R_SW15": "KC_RBRC",
+          "R_SW18": "KC_H",
+          "R_SW17": "KC_J",
+          "R_SW14": "KC_K",
+          "R_SW16": "KC_L",
+          "R_SW20": "KC_SCLN",
+          "R_SW19": "KC_QUOT",
+          "L_SW25": "KC_LSFT",
+          "L_SW26": "KC_Z",
+          "L_SW22": "KC_X",
+          "L_SW21": "KC_C",
+          "L_SW23": "KC_V",
+          "L_SW24": "KC_B",
+          "L_SW27": "KC_ADPU",
+          "L_SW29": "KC_PGDN",
+          "R_SW29": "KC_HOME",
+          "R_SW27": "KC_ADEN",
+          "R_SW24": "KC_N",
+          "R_SW23": "KC_M",
+          "R_SW21": "KC_COMM",
+          "R_SW22": "KC_DOT",
+          "R_SW26": "KC_SLSH",
+          "R_SW25": "KC_RSFT",
+          "L_SW32": "KC_LGUI",
+          "L_SW33": "KC_PPLS",
+          "L_SW30": "KC_PMNS",
+          "L_SW28": "KC_ALAS",
+          "L_SW31": "KC_CTPL",
+          "L_SW34": "KC_BSPC",
+          "L_SW35": "KC_DEL",
+          "R_SW35": "KC_ENT",
+          "R_SW34": "KC_SPC",
+          "R_SW31": "KC_RALT",
+          "R_SW28": "KC_LEFT",
+          "R_SW30": "KC_DOWN",
+          "R_SW33": "KC_UP",
+          "R_SW32": "KC_RGHT"
+        }
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "mcu_1",
+      "kind": "mcu",
+      "type": "pro_micro",
+      "halves": "both",
+      "mount": "bottom",
+      "components": "up",
+      "cut": true,
+      "footprint": "U1"
+    }
+  ],
+  "case": {
+    "underPcbClearanceMm": 5.6
+  },
+  "assignment": {
+    "hands": {
+      "left": {
+        "columns": {
+          "xpi": [
+            "L_SW5",
+            "L_SW12",
+            "L_SW19",
+            "L_SW25",
+            "L_SW32"
+          ],
+          "pi": [
+            "L_SW6",
+            "L_SW13",
+            "L_SW20",
+            "L_SW26",
+            "L_SW33"
+          ],
+          "ri": [
+            "L_SW2",
+            "L_SW9",
+            "L_SW16",
+            "L_SW22",
+            "L_SW30"
+          ],
+          "mi": [
+            "L_SW1",
+            "L_SW8",
+            "L_SW14",
+            "L_SW21",
+            "L_SW28"
+          ],
+          "po": [
+            "L_SW3",
+            "L_SW10",
+            "L_SW17",
+            "L_SW23"
+          ],
+          "xpo": [
+            "L_SW4",
+            "L_SW11",
+            "L_SW18",
+            "L_SW24"
+          ],
+          "xpo1": [
+            "L_SW15",
+            "L_SW7"
+          ]
+        },
+        "homeKeys": {
+          "po": "L_SW17",
+          "xpi": "L_SW19",
+          "pi": "L_SW20",
+          "ri": "L_SW16",
+          "mi": "L_SW14",
+          "xpo": "L_SW18",
+          "xpo1": "L_SW15"
+        },
+        "thumbRows": [
+          [
+            "L_SW31",
+            "L_SW34",
+            "L_SW35"
+          ],
+          [
+            "L_SW27",
+            "L_SW29"
+          ]
+        ],
+        "thumbs": [
+          "L_SW31",
+          "L_SW34",
+          "L_SW35",
+          "L_SW27",
+          "L_SW29"
+        ],
+        "neither": []
+      },
+      "right": {
+        "columns": {
+          "xpi": [
+            "R_SW5",
+            "R_SW12",
+            "R_SW19",
+            "R_SW25",
+            "R_SW32"
+          ],
+          "pi": [
+            "R_SW6",
+            "R_SW13",
+            "R_SW20",
+            "R_SW26",
+            "R_SW33"
+          ],
+          "ri": [
+            "R_SW2",
+            "R_SW9",
+            "R_SW16",
+            "R_SW22",
+            "R_SW30"
+          ],
+          "mi": [
+            "R_SW1",
+            "R_SW8",
+            "R_SW14",
+            "R_SW21",
+            "R_SW28"
+          ],
+          "po": [
+            "R_SW3",
+            "R_SW10",
+            "R_SW17",
+            "R_SW23"
+          ],
+          "xpo": [
+            "R_SW4",
+            "R_SW11",
+            "R_SW18",
+            "R_SW24"
+          ],
+          "xpo1": [
+            "R_SW15",
+            "R_SW7"
+          ]
+        },
+        "homeKeys": {
+          "po": "R_SW17",
+          "xpi": "R_SW19",
+          "pi": "R_SW20",
+          "ri": "R_SW16",
+          "mi": "R_SW14",
+          "xpo": "R_SW18",
+          "xpo1": "R_SW15"
+        },
+        "thumbRows": [
+          [
+            "R_SW31",
+            "R_SW34",
+            "R_SW35"
+          ],
+          [
+            "R_SW27",
+            "R_SW29"
+          ]
+        ],
+        "thumbs": [
+          "R_SW31",
+          "R_SW34",
+          "R_SW35",
+          "R_SW27",
+          "R_SW29"
+        ],
+        "neither": []
+      }
+    }
+  }
+}

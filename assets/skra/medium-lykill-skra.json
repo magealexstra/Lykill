@@ -1,0 +1,210 @@
+{
+  "name": "Medium",
+  "description": "Calibrated from a directly measured hand (2026-09-30, calipers, left hand). Index 107mm, middle 119mm, ring 116mm, pinky 91mm (knuckle to tip). Thumb 77mm (MCP to tip). Palm width 90mm across metacarpal heads, 89mm at the knuckle crest. Hand length 190mm (wrist to middle fingertip).",
+  "facts": {
+    "handLengthMm": {
+      "value": 190,
+      "entry": "measured"
+    },
+    "palmWidthMm": {
+      "value": 90,
+      "entry": "measured"
+    },
+    "palmAtKnuckleCrestMm": {
+      "value": 89,
+      "entry": "measured"
+    },
+    "pointerWristToTipMm": {
+      "value": 175,
+      "entry": "measured"
+    },
+    "pointerMcpToTipMm": {
+      "value": 107,
+      "entry": "measured"
+    },
+    "pointerPipToTipMm": null,
+    "pointerDipToTipMm": null,
+    "middleWristToTipMm": {
+      "value": 190,
+      "entry": "measured"
+    },
+    "middleMcpToTipMm": {
+      "value": 119,
+      "entry": "measured"
+    },
+    "middlePipToTipMm": null,
+    "middleDipToTipMm": null,
+    "ringWristToTipMm": {
+      "value": 182,
+      "entry": "measured"
+    },
+    "ringMcpToTipMm": {
+      "value": 116,
+      "entry": "measured"
+    },
+    "ringPipToTipMm": null,
+    "ringDipToTipMm": null,
+    "pinkyWristToTipMm": {
+      "value": 149,
+      "entry": "measured"
+    },
+    "pinkyMcpToTipMm": {
+      "value": 91,
+      "entry": "measured"
+    },
+    "pinkyPipToTipMm": null,
+    "pinkyDipToTipMm": null,
+    "thumbWristToTipMm": {
+      "value": 127,
+      "entry": "measured"
+    },
+    "thumbCmcToTipMm": {
+      "value": 116,
+      "entry": "measured"
+    },
+    "thumbMcpToTipMm": {
+      "value": 77,
+      "entry": "measured"
+    },
+    "thumbIpToTipMm": {
+      "value": 38,
+      "entry": "measured"
+    },
+    "pointerRestSpreadMm": {
+      "value": 18.5,
+      "entry": "measured"
+    },
+    "pointerRestSetbackMm": {
+      "value": -3.5,
+      "entry": "measured"
+    },
+    "pointerRestHeightMm": {
+      "value": 11.25,
+      "entry": "measured"
+    },
+    "ringRestSpreadMm": {
+      "value": -16.1,
+      "entry": "measured"
+    },
+    "ringRestSetbackMm": {
+      "value": -9.1,
+      "entry": "measured"
+    },
+    "ringRestHeightMm": {
+      "value": 4,
+      "entry": "measured"
+    },
+    "pinkyRestSpreadMm": {
+      "value": -28,
+      "entry": "measured"
+    },
+    "pinkyRestSetbackMm": {
+      "value": -17.7,
+      "entry": "measured"
+    },
+    "pinkyRestHeightMm": {
+      "value": 20,
+      "entry": "measured"
+    },
+    "thumbRestSpreadMm": {
+      "value": 66.9,
+      "entry": "measured"
+    },
+    "thumbRestSetbackMm": {
+      "value": -74,
+      "entry": "measured"
+    },
+    "thumbRestHeightMm": {
+      "value": -8,
+      "entry": "measured"
+    }
+  },
+  "preferences": {
+    "rowGapMm": null,
+    "columnGapMm": null,
+    "heightDisparityScale": null,
+    "staggerDisparityScale": null,
+    "fingerArcOffsetDeg": {
+      "pointer": {
+        "near": 4,
+        "far": 5
+      },
+      "middle": {
+        "near": 5,
+        "far": 4
+      },
+      "ring": {
+        "near": 7,
+        "far": 5
+      },
+      "pinky": {
+        "near": 6,
+        "far": 4
+      }
+    },
+    "fingerSplayDeg": {
+      "pointer": 0,
+      "middle": 0,
+      "ring": 0,
+      "pinky": 2
+    },
+    "extendedSplayDeg": {
+      "xpi": 1.5
+    },
+    "tipOffsets": {
+      "digits": {
+        "pointer": {
+          "spreadMm": 0.4,
+          "setbackMm": -0.9,
+          "heightMm": -2.3
+        },
+        "middle": {
+          "spreadMm": 0,
+          "setbackMm": 0,
+          "heightMm": 0
+        },
+        "ring": {
+          "spreadMm": 0,
+          "setbackMm": 0,
+          "heightMm": 0
+        },
+        "pinky": {
+          "spreadMm": -0.8,
+          "setbackMm": -2.6,
+          "heightMm": 1.5
+        },
+        "thumb": {
+          "spreadMm": 0,
+          "setbackMm": 0,
+          "heightMm": 0
+        }
+      },
+      "extended": {
+        "xpi": {
+          "linked": false,
+          "offset": {
+            "spreadMm": 0.2,
+            "setbackMm": -0.8,
+            "heightMm": 0.5
+          }
+        },
+        "xpo1": {
+          "linked": false,
+          "offset": {
+            "spreadMm": -0.9,
+            "setbackMm": 0,
+            "heightMm": 1.5
+          }
+        },
+        "xpo": {
+          "linked": false,
+          "offset": {
+            "spreadMm": 1.2,
+            "setbackMm": 0.4,
+            "heightMm": 1.4
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "name": "18650 battery holder",
+  "category": "power",
+  "cad_model": "18650_battery_mount_NV1.stl",
+  "box": {
+    "clearanceMm": {
+      "sides": 0.0,
+      "face": 0.0,
+      "back": 0.0,
+      "below": 0.0,
+      "over": 2.0
+    },
+    "source": "clearanceMm: the holder's own body round its sides, 2.0 mm over its top (the room the cell and its wires take over the cradle, Mage's figure), nothing below it (it sits on the baseplate); a standing part has no wall end, so face and back are 0 and read as nothing; set per part on the Part Fit card"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part; the holder stands on the baseplate and never on a wall mount"
+  },
+  "part": {
+    "kind": "batteryHolder",
+    "kindName": "Battery holder",
+    "categories": [
+      "power"
+    ],
+    "id": "battery_holder_18650",
+    "label": "18650 battery holder",
+    "desc": "A holder for one 18650 cell, not printed and not joined to the case: it stands on the baseplate's inner face as a model of the room the cell takes, its keep-out its body and 2 mm over it. The baseplate takes an M3 heat insert's hole under its centre hole, blind: the insert's length (3.0 mm, or 4.0 chosen on the part's card) and a 0.4 mm expansion gap deep, the fastener card's pilot with the Export tab's tolerance across, and a screw through the holder holds it there",
+    "model": "",
+    "thumb": "18650_battery_mount_NV1.thumb.png",
+    "modelFrame": "mount",
+    "modelNote": "the STL is drawn with its flat base on y 0 and the holder standing 20 mm up y, 76 mm along x and 21 mm along z, its centre hole at x 0, z 0; the GLB is the STL turned a quarter about x into the mount frame, (x, y, z) to (x, -z, y), by the repo converter with its base kept at 0 (--top-at 0): the base at z 0 (the low z end, its face), the body over it to z 20 on the case side of the surface it stands on, the opposite way from a heat insert whose body goes into its surface; the centre hole, 2.0 mm across through the 1.0 mm floor, at the origin; the holder is the mount, the part's own model is empty so it is drawn once",
+    "insert": {
+      "screw": "M3",
+      "lengthMm": 3.0
+    },
+    "attach": "floor",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "the holder is set in nothing: it stands on the baseplate's inner face and the baseplate takes its insert's bore (a blind bore from that face: the insert's length and the 0.4 mm expansion gap, at the fastener card's M3 pilot with the Export tab's tolerance), never a socket or a cut of its body"
+    },
+    "landing": "back",
+    "mount": {
+      "file": "18650_battery_mount_NV1.glb",
+      "boxMm": {
+        "min": [
+          -38.0,
+          -10.5,
+          0.0
+        ],
+        "max": [
+          38.0,
+          10.5,
+          20.0
+        ]
+      },
+      "boardSeatYMm": 0.0,
+      "faceEnd": "lowZ",
+      "faceName": "base",
+      "bodyBoxMm": {
+        "min": [
+          -38.0,
+          -10.5,
+          0.0
+        ],
+        "max": [
+          38.0,
+          10.5,
+          20.0
+        ]
+      },
+      "bodyBoxNote": "the holder is the mount: the keep-out is its own box, read off the GLB: 76.0 x 21.0 x 20.0 mm",
+      "openings": [
+        {
+          "name": "centre hole",
+          "shape": "round",
+          "sizeMm": [
+            2.0,
+            2.0
+          ],
+          "centreMm": [
+            0.0,
+            0.0
+          ],
+          "frame": "the base face: x along, y across from the mount frame's origin; the holder's own hole through its 1.0 mm floor, never the case's cut"
+        }
+      ],
+      "arms": [],
+      "band": {
+        "widthMm": 4.2,
+        "heightMm": 4.2,
+        "depthMm": 3.0,
+        "centreMm": [
+          0.0,
+          0.0
+        ],
+        "faceZMm": 0.0,
+        "cornerMm": 2.1,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "the fastener card's M3 insert (SCREW_HARDWARE_SPECS in data/hardwareCatalog.ts): the pilot bore 4.2 mm across, the holder's insert 3.0 mm long (part.insert.lengthMm), at the holder's centre hole; the band is the bore and its corner is half its width, a circle. The baseplate cuts the insert's length the part's card names and the 0.4 mm expansion gap with the Export tab's tolerance, so this band is the nominal one"
+      }
+    }
+  }
+}

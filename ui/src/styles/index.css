@@ -1,0 +1,190 @@
+@import './tokens.css';
+
+/* The app's one text font: Inter, with Noto Sans JP (a subset cut to the characters the typing languages place on
+   keys) and Noto Sans Symbols 2 behind it for what Inter lacks (all SIL OFL, `assets/fonts/`). */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('/assets/fonts/inter/Inter-Light.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/inter/Inter-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/assets/fonts/inter/Inter-Medium.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/assets/fonts/inter/Inter-SemiBold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/assets/fonts/inter/Inter-Bold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Noto Sans Symbols 2';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/noto-sans-symbols-2/NotoSansSymbols2-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Noto Sans JP';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/assets/fonts/noto-sans-jp/NotoSansJP-Bold-lykill-subset.ttf') format('truetype');
+}
+/* The figures' font (`font-mono`): JetBrains Mono, from the site itself as the rest are (SIL OFL, `assets/fonts/`). */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/jetbrains-mono/JetBrainsMono-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/assets/fonts/jetbrains-mono/JetBrainsMono-Medium.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/assets/fonts/jetbrains-mono/JetBrainsMono-SemiBold.woff2') format('woff2');
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, ::before, ::after {
+    border-color: var(--nordic-border);
+  }
+
+  body {
+    background-color: var(--nordic-void);
+    color: var(--nordic-pastel);
+    font-family: 'Inter', 'Noto Sans JP', 'Noto Sans Symbols 2', system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    user-select: text;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  input[type="range"] {
+    accent-color: var(--nordic-pine-green);
+  }
+
+  /* Every text is selectable and copyable; only controls and the 3D viewport are not, so a drag on a slider or in the
+     viewport never selects text. A control that is not one of these elements takes `select-none` or `data-no-select`. */
+  button, summary, select, canvas, input[type="range"], input[type="checkbox"], input[type="radio"],
+  [role="button"], [role="switch"], [role="tab"], [role="slider"], [role="menuitem"], [draggable="true"], [data-no-select] {
+    user-select: none;
+  }
+
+  /* Custom scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--nordic-form);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--nordic-pine);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--nordic-pine-green);
+  }
+}
+
+@layer components {
+  /* Vitni Semantic Action Button Classes */
+  .btn-create {
+    background-color: var(--nordic-action-create-bg);
+    border-color: var(--nordic-action-create-border);
+    color: var(--nordic-moss);
+    transition: all 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-create:hover:not(:disabled) {
+    background-color: rgba(76, 120, 100, 0.28);
+    border-color: var(--nordic-moss);
+    box-shadow: 0 0 10px rgba(76, 120, 100, 0.35);
+  }
+  .btn-create:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  .btn-destruct {
+    background-color: var(--nordic-action-destruct-bg);
+    border-color: var(--nordic-action-destruct-border);
+    color: var(--nordic-coral);
+    transition: all 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-destruct:hover:not(:disabled) {
+    background-color: rgba(191, 97, 106, 0.28);
+    border-color: var(--nordic-coral);
+    box-shadow: 0 0 10px rgba(191, 97, 106, 0.30);
+  }
+  .btn-destruct:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  .btn-info {
+    background-color: var(--nordic-action-info-bg);
+    border-color: var(--nordic-action-info-border);
+    color: var(--nordic-aurora);
+    transition: all 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-info:hover:not(:disabled) {
+    background-color: rgba(235, 203, 139, 0.28);
+    border-color: var(--nordic-aurora);
+    box-shadow: 0 0 10px rgba(235, 203, 139, 0.25);
+  }
+  .btn-info:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  .btn-hardware {
+    background-color: var(--nordic-action-hardware-bg);
+    border-color: var(--nordic-action-hardware-border);
+    color: var(--nordic-amethyst);
+    transition: all 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-hardware:hover:not(:disabled) {
+    background-color: rgba(180, 142, 173, 0.28);
+    border-color: var(--nordic-amethyst);
+    box-shadow: 0 0 10px rgba(180, 142, 173, 0.25);
+  }
+  .btn-hardware:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+}
+
+/* Phones zoom to a focused field under 16 px; on touch every field is at least 16 px. */
+@media (pointer: coarse) {
+  input, select, textarea { font-size: 16px !important; }
+}

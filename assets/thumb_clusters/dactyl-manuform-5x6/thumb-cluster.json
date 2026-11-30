@@ -1,0 +1,27 @@
+{
+  "id": "dactyl-manuform-5x6",
+  "builtIn": true,
+  "name": "Dactyl Manuform 5X6",
+  "hands": {
+    "left": {
+      "primaryKeyId": "L_M5C4",
+      "keys": [
+        {"keyId": "L_M4C4", "position": [-33.831474, 3.715744, -2.751043], "rotationDeg": 34.099758, "tiltXDeg": -5.225718, "tiltYDeg": -8.075652, "unitWidth": 1, "unitHeight": 1.5, "legend": "Raise"},
+        {"keyId": "L_M5C5", "position": [2.433834, 25.424214, 5.535739], "rotationDeg": 6.616463, "tiltXDeg": 7.496373, "tiltYDeg": -0.433936, "unitWidth": 1, "unitHeight": 1, "legend": "Home"},
+        {"keyId": "L_M5C3", "position": [23.130042, 17.379693, 4.743368], "rotationDeg": -3.147328, "tiltXDeg": 4.227862, "tiltYDeg": 1.400413, "unitWidth": 1, "unitHeight": 1, "legend": "`"},
+        {"keyId": "L_M5C4", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Tab"},
+        {"keyId": "L_M5C2", "position": [21.204917, -3.155776, -0.957058], "rotationDeg": -5.091231, "tiltXDeg": -6.671784, "tiltYDeg": -0.323051, "unitWidth": 1, "unitHeight": 1, "legend": "Bksp"}
+      ]
+    },
+    "right": {
+      "primaryKeyId": "R_M11C1",
+      "keys": [
+        {"keyId": "R_M11C2", "position": [-23.130042, 17.379693, 4.743368], "rotationDeg": 3.147328, "tiltXDeg": 4.227862, "tiltYDeg": -1.400413, "unitWidth": 1, "unitHeight": 1, "legend": "Super"},
+        {"keyId": "R_M11C0", "position": [-2.433834, 25.424214, 5.535739], "rotationDeg": -6.616463, "tiltXDeg": 7.496373, "tiltYDeg": 0.433936, "unitWidth": 1, "unitHeight": 1, "legend": "End"},
+        {"keyId": "R_M10C1", "position": [33.831474, 3.715744, -2.751043], "rotationDeg": -34.099758, "tiltXDeg": -5.225718, "tiltYDeg": 8.075652, "unitWidth": 1, "unitHeight": 1.5, "legend": "Lower"},
+        {"keyId": "R_M11C3", "position": [-21.204917, -3.155776, -0.957058], "rotationDeg": 5.091231, "tiltXDeg": -6.671784, "tiltYDeg": 0.323051, "unitWidth": 1, "unitHeight": 1, "legend": "Alt"},
+        {"keyId": "R_M11C1", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Del"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "WH148-B Potentiometer Socket, Hand-Wired",
+  "category": "sockets",
+  "sub_category": "wh148_potentiometer",
+  "part": {
+    "kind": "encoderSocket",
+    "kindName": "Encoder socket",
+    "id": "wh148_handwired",
+    "label": "Hand-wired",
+    "desc": "The hand-wired potentiometer socket, 20 x 31 mm off-centre (y -21 to +10), 5.00 mm deep and flush with the plate top",
+    "model": "socket-wh148-handwired.glb",
+    "modelFrame": "socket",
+    "socket": {
+      "takes": [
+        "WH148"
+      ],
+      "pcbOnly": false,
+      "depthBelowPlateTopMm": 5,
+      "cutCornerMm": 0,
+      "band": [
+        {
+          "path": "assets/peripherals/encoders/wh148_potentiometer/wh148_handwired/socket-wh148-handwired.glb",
+          "widthXMm": 20,
+          "lengthYMm": 31,
+          "centreXMm": 0,
+          "centreYMm": -5.5,
+          "bandBottomZMm": -5,
+          "bandTopZMm": 0,
+          "heightMm": 5,
+          "datumShiftMm": 0,
+          "aboveMm": 0,
+          "belowMm": 0,
+          "solids": 1,
+          "sha256": "0f81f82b06ab753b5268ada013a6d9301f814368ed54eaa0e5480b998479c568",
+          "measured": "2026-10-17"
+        }
+      ],
+      "bandNote": "written by `npm run sockets:measure -- --bands`; never by hand"
+    }
+  }
+}

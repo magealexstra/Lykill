@@ -1,0 +1,169 @@
+{
+  "name": "Kailh Choc v1 Low Profile Switch (PG1350)",
+  "category": "switches/choc_v1",
+  "sub_category": "kailh_choc_v1",
+  "manufacturer": "Dongguan City Kaihua Electronics Co., Ltd.",
+  "part_number_series": "CPG1350",
+  "cutout_shape": "square_choc_notched",
+  "cutout_width_x_mm": 13.8,
+  "cutout_length_y_mm": 13.8,
+  "cutout_tolerance_plus_mm": 0.05,
+  "cutout_tolerance_minus_mm": 0.0,
+  "plate_thickness_nominal_mm": 1.3,
+  "plate_thickness_min_mm": 1.2,
+  "plate_thickness_max_mm": 1.4,
+  "plate_to_pcb_gap_mm": 2.2,
+  "clearance_air_gap_mm": 0.9,
+  "housing_bottom_offset_below_plate_mm": 2.2,
+  "bezel_width_x_mm": 15.0,
+  "bezel_length_y_mm": 15.0,
+  "flange_thickness_mm": 0.8,
+  "total_height_above_plate_mm": 5.8,
+  "total_height_above_pcb_mm": 8.0,
+  "upper_housing_above_plate_mm": 2.8,
+  "upper_housing_ledge_above_plate_mm": 3.3,
+  "mounting_depth_below_plate_mm": 2.2,
+  "pin_penetration_center_post_mm": 2.65,
+  "pin_penetration_side_pegs_mm": 2.65,
+  "pin_penetration_solder_pins_mm": 3.0,
+  "center_post_diameter_mm": 3.2,
+  "side_peg_diameter_mm": 1.8,
+  "side_peg_positions_mm": [[-5.5, 0.0], [5.5, 0.0]],
+  "solder_pin_positions_step_frame_mm": [[0.0, 5.9], [5.0, 3.8]],
+  "solder_pin_positions_glb_frame_mm": [[0.0, -5.87], [-5.0, -3.86]],
+  "stem_type": "kailh_choc_dual_prong",
+  "stem_prong_pitch_mm": 5.7,
+  "stem_prong_width_x_mm": 1.2,
+  "stem_prong_length_y_mm": 3.0,
+  "travel_distance_mm": 3.0,
+  "cad_model": "kailh_choc_v1.step",
+  "glb_model": "switch-choc-v1.glb",
+  "glb_origin": "plate_seating_plane_flange_underside",
+  "step_origin": "pcb_top",
+  "datasheet_reference": "kailh_choc_v1_datasheet.md",
+  "figure_sources": {
+    "SHEET": [
+      "cutout_width_x_mm",
+      "cutout_length_y_mm",
+      "cutout_tolerance_plus_mm",
+      "cutout_tolerance_minus_mm",
+      "plate_thickness_nominal_mm",
+      "plate_thickness_min_mm",
+      "plate_thickness_max_mm",
+      "stem_prong_pitch_mm",
+      "travel_distance_mm",
+      "stem_type"
+    ],
+    "MODEL": [
+      "plate_to_pcb_gap_mm",
+      "clearance_air_gap_mm",
+      "housing_bottom_offset_below_plate_mm",
+      "bezel_width_x_mm",
+      "bezel_length_y_mm",
+      "flange_thickness_mm",
+      "total_height_above_plate_mm",
+      "total_height_above_pcb_mm",
+      "upper_housing_above_plate_mm",
+      "upper_housing_ledge_above_plate_mm",
+      "mounting_depth_below_plate_mm",
+      "pin_penetration_center_post_mm",
+      "pin_penetration_side_pegs_mm",
+      "pin_penetration_solder_pins_mm",
+      "center_post_diameter_mm",
+      "side_peg_diameter_mm",
+      "side_peg_positions_mm",
+      "solder_pin_positions_step_frame_mm",
+      "solder_pin_positions_glb_frame_mm",
+      "stem_prong_width_x_mm",
+      "stem_prong_length_y_mm"
+    ]
+  },
+  "not_yet_sourced": [
+    "pre_travel_mm",
+    "stem_keycap_datum_above_plate_mm",
+    "cutout_corner_radius_max_mm",
+    "side_notches_required",
+    "hotswap_socket_depth_below_pcb_mm",
+    "pin_diameters_and_pcb_drill_mm",
+    "total_travel_tolerance_mm"
+  ],
+  "part": {
+    "kind": "keySwitch",
+    "kindName": "Switch",
+    "categories": ["keySwitches"],
+    "id": "ChocV1",
+    "label": "Kailh Choc v1 Low Profile Switch (PG1350)",
+    "desc": "The Choc v1 standard: a low profile switch with a two-prong stem on the 18 by 17 mm Choc pitch.",
+    "model": "switch-choc-v1.glb",
+    "modelFrame": "key",
+    "thumb": "thumb.png",
+    "key": {
+      "standard": "ChocV1",
+      "placement": {
+        "originBelowPlateMm": 0,
+        "seatLiftMm": 0
+      },
+      "pitchMm": {
+        "x": 18,
+        "y": 17
+      },
+      "cutoutMm": {
+        "x": 13.85,
+        "y": 13.85
+      },
+      "cutoutMeasured": {
+        "path": "assets/peripherals/sockets/choc_v1/choc_v1_solder/socket-choc-v1.glb",
+        "sha256": "b36d3011ebcb0513cc04f2522fe069ece96fb5dc3ec4962b35b3d46d248414fa",
+        "measured": "2026-10-04"
+      },
+      "flangeMm": {
+        "x": 15,
+        "y": 15,
+        "thickness": 0.8
+      },
+      "bodyMm": {
+        "x": 13.8,
+        "y": 13.8
+      },
+      "housingBottomBelowPlateMm": 2.2,
+      "housingBottomFeature": "lowest-underside-plane",
+      "plateThicknessNominalMm": 1.3,
+      "datums": {
+        "plateToPcbGapMm": 2.2,
+        "clearanceAirGapMm": 0.9,
+        "pcbLiftMm": 2.2,
+        "upperHousingAbovePlateMm": 3.93,
+        "stemAtRestAbovePlateMm": 5.8,
+        "keycapDatumAbovePlateMm": 3.93,
+        "totalHeightAbovePcbMm": 8,
+        "handwireSocketTopMm": 0,
+        "pcbSocketTopMm": -3.8
+      },
+      "pinsBelowPcbMm": {
+        "centre": 2.65,
+        "solder": 3
+      },
+      "travel": {
+        "preMm": 1.5,
+        "totalMm": 3
+      },
+      "cap": {
+        "kind": "keycap",
+        "defaultProfile": "ChocV1"
+      },
+      "pinsForLed": "north",
+      "legend": true,
+      "finger": true,
+      "notes": {
+        "placement": "the model's origin is the flange underside, the plate top; its housing's bottom is z -2.196 and its stem peak 5.80",
+        "cutoutMm": "the V1 solder socket's own opening, written by npm run sockets:measure",
+        "bodyMm": "the plate cutout above: the body is not measured apart from it",
+        "housingBottomFeature": "the centre-column rule reads a side peg's tip and a stricter radius the housing's chamfer; the lowest large downward plane is the housing's underside",
+        "preMm": "not sourced (not_yet_sourced: pre_travel_mm)",
+        "upperHousingAbovePlateMm": "3.93, the cap's resting datum: the stem peak 5.80 less the 1.87 the V1 cap's prongs hang below its cavity roof; the housing's own flat top is 2.80 and its ledge 3.30",
+        "pinsForLed": "the model's pins are drawn for the north-LED socket",
+        "cap": "the V1 two-prong cap: its stem is not an MX cross"
+      }
+    }
+  }
+}

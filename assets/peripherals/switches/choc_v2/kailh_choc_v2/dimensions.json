@@ -1,0 +1,111 @@
+{
+  "name": "Kailh Choc v2 Low Profile Switch (PG1353)",
+  "category": "switches/choc_v2",
+  "sub_category": "kailh_choc_v2",
+  "manufacturer": "Dongguan City Kaihua Electronics Co., Ltd.",
+  "part_number_series": "CPG135301Dxx",
+  "cutout_shape": "square_with_side_notches",
+  "cutout_width_x_mm": 14.0,
+  "cutout_length_y_mm": 14.0,
+  "cutout_tolerance_plus_mm": 0.05,
+  "cutout_tolerance_minus_mm": 0.0,
+  "cutout_corner_radius_max_mm": 0.3,
+  "side_notches_required": false,
+  "plate_thickness_nominal_mm": 1.3,
+  "plate_thickness_min_mm": 1.2,
+  "plate_thickness_max_mm": 1.5,
+  "plate_to_pcb_gap_mm": 2.5,
+  "clearance_air_gap_mm": 1.2,
+  "housing_bottom_offset_below_plate_mm": 2.5,
+  "bezel_width_x_mm": 15.0,
+  "bezel_length_y_mm": 15.0,
+  "flange_thickness_mm": 1.1,
+  "total_height_above_plate_mm": 6.0,
+  "stem_keycap_datum_above_plate_mm": 4.2,
+  "upper_housing_above_plate_mm": 1.1,
+  "mounting_depth_below_plate_mm": 2.5,
+  "pin_penetration_center_post_mm": 2.5,
+  "pin_penetration_solder_pins_mm": 3.0,
+  "hotswap_socket_depth_below_pcb_mm": 2.1,
+  "stem_type": "cherry_mx_cross_low_profile",
+  "pre_travel_mm": 1.3,
+  "travel_distance_mm": 3.2,
+  "datasheet_reference": "kailh_choc_v2_datasheet.md",
+  "part": {
+    "kind": "keySwitch",
+    "kindName": "Switch",
+    "categories": ["keySwitches"],
+    "id": "ChocV2",
+    "label": "Kailh Choc v2 Low Profile Switch (PG1353)",
+    "desc": "The Choc v2 standard: a low profile switch with an MX cross stem on the 18 by 17 mm Choc pitch.",
+    "model": "",
+    "modelFrame": "key",
+    "key": {
+      "standard": "ChocV2",
+      "placement": {
+        "originBelowPlateMm": 2.5,
+        "seatLiftMm": -2.5
+      },
+      "pitchMm": {
+        "x": 18,
+        "y": 17
+      },
+      "cutoutMm": {
+        "x": 13.85,
+        "y": 13.85
+      },
+      "cutoutMeasured": {
+        "path": "assets/peripherals/sockets/choc_v2/choc_v2_solder/socket-choc-v2.glb",
+        "sha256": "618fdbc170c44c7728347d6c49b8a16391f59693613da712551ce4f2de9fb483",
+        "measured": "2026-10-04"
+      },
+      "flangeMm": {
+        "x": 15,
+        "y": 15,
+        "thickness": 0.8
+      },
+      "bodyMm": {
+        "x": 14,
+        "y": 14
+      },
+      "housingBottomBelowPlateMm": 2.5,
+      "housingBottomFeature": "centre-column",
+      "plateThicknessNominalMm": 1.3,
+      "datums": {
+        "plateToPcbGapMm": 2.5,
+        "clearanceAirGapMm": 1.2,
+        "pcbLiftMm": 2.5,
+        "upperHousingAbovePlateMm": 4.2,
+        "stemAtRestAbovePlateMm": 6,
+        "keycapDatumAbovePlateMm": 4.2,
+        "totalHeightAbovePcbMm": 8.5,
+        "handwireSocketTopMm": 0,
+        "pcbSocketTopMm": -4.1
+      },
+      "pinsBelowPcbMm": {
+        "centre": 2.5,
+        "solder": 3
+      },
+      "travel": {
+        "preMm": 1.3,
+        "totalMm": 3.2
+      },
+      "cap": {
+        "kind": "keycap",
+        "defaultProfile": "XDA"
+      },
+      "pinsForLed": "north",
+      "legend": true,
+      "finger": true,
+      "notes": {
+        "placement": "the model's origin is the PCB top, its housing's bottom at z 0 by the centre-column rule (|x| over 6 mm); read about the PCB every height matches the PG1353 sheet, so the model is seated 2.5 mm down",
+        "cutoutMm": "the Choc parent socket's own opening, written by npm run sockets:measure",
+        "bodyMm": "the plate cutout: the body is not measured apart from it",
+        "flangeMm": "0.8, the figure the engines build with (the sheet's flange step is 1.1)",
+        "upperHousingAbovePlateMm": "4.20, the sheet's keycap resting shoulder datum, where the cap seats; the upper housing's top bezel is a ledge under it",
+        "pinsForLed": "the model's pins are drawn for the north-LED socket",
+        "cap": "XDA: Choc v2 has an MX stem and takes MX caps"
+      }
+    }
+  }
+}

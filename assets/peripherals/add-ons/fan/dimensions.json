@@ -1,0 +1,159 @@
+{
+  "name": "40x40 mm fan socket",
+  "category": "add-ons",
+  "cad_model": "40x40mm_fan_socket_V2.stl",
+  "mountMesh": {
+    "file": "40x40mm_fan_socket_V2.stl",
+    "pads": [],
+    "padRectangles": []
+  },
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "fanMount",
+    "kindName": "Fan mount",
+    "categories": [
+      "addOns"
+    ],
+    "id": "fan_socket_40x40",
+    "label": "40 mm fan",
+    "desc": "A socket for a 40 x 40 mm fan, printed, set into a wall of the case or the faceplate with its front flush with the outside; the fan screws to its back over the round 38 mm opening",
+    "model": "",
+    "thumb": "40x40mm_fan_socket_V2.thumb.png",
+    "modelFrame": "mount",
+    "modelNote": "the STL is drawn with its front on y 0 and its body toward -y; the GLB is the STL turned a quarter about x into the mount frame, (x, y, z) to (x, -z, y), by the repo converter (no colour, no material, flat normals): x across, y up, z along, the front face at z 0 (high z), the body behind it to z -7; the socket is the mount, the part's own model is empty so it is drawn once. Read off the GLB and the STL turned the same way (the same 1600 vertices, the same volume, 5156.6 mm3)",
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "landing": "back",
+    "mount": {
+      "file": "40x40mm_fan_socket_V2.glb",
+      "boxMm": {
+        "min": [
+          -22.0,
+          -22.0,
+          -7.0
+        ],
+        "max": [
+          22.0,
+          22.0,
+          0.0
+        ]
+      },
+      "boardSeatYMm": 0.0,
+      "faceEnd": "highZ",
+      "openings": [
+        {
+          "name": "fan opening",
+          "shape": "round",
+          "sizeMm": [
+            38.0,
+            38.0
+          ],
+          "centreMm": [
+            0.0,
+            0.0
+          ],
+          "frame": "the end face: x across, y up from the mount frame's origin; a 38.0 mm round opening through the whole socket, straight for the first 4.0 mm and then flaring to 40.0 mm across at the back face (z -7)"
+        },
+        {
+          "name": "screw hole top left",
+          "shape": "round",
+          "sizeMm": [
+            4.2,
+            4.2
+          ],
+          "centreMm": [
+            -16.3,
+            16.3
+          ],
+          "frame": "the end face: x across, y up from the mount frame's origin; a 4.2 mm blind hole from the back face, 5.0 mm deep (z -2 to -7), the front face closed over it"
+        },
+        {
+          "name": "screw hole top right",
+          "shape": "round",
+          "sizeMm": [
+            4.2,
+            4.2
+          ],
+          "centreMm": [
+            16.3,
+            16.3
+          ],
+          "frame": "the end face: x across, y up from the mount frame's origin; a 4.2 mm blind hole from the back face, 5.0 mm deep (z -2 to -7), the front face closed over it"
+        },
+        {
+          "name": "screw hole bottom left",
+          "shape": "round",
+          "sizeMm": [
+            4.2,
+            4.2
+          ],
+          "centreMm": [
+            -16.3,
+            -16.3
+          ],
+          "frame": "the end face: x across, y up from the mount frame's origin; a 4.2 mm blind hole from the back face, 5.0 mm deep (z -2 to -7), the front face closed over it"
+        },
+        {
+          "name": "screw hole bottom right",
+          "shape": "round",
+          "sizeMm": [
+            4.2,
+            4.2
+          ],
+          "centreMm": [
+            16.3,
+            -16.3
+          ],
+          "frame": "the end face: x across, y up from the mount frame's origin; a 4.2 mm blind hole from the back face, 5.0 mm deep (z -2 to -7), the front face closed over it"
+        }
+      ],
+      "bodyBoxMm": {
+        "min": [
+          -22.0,
+          -22.0,
+          -7.0
+        ],
+        "max": [
+          22.0,
+          22.0,
+          0.0
+        ]
+      },
+      "bodyBoxNote": "the socket is the mount: the keep-out is the socket's own box",
+      "arms": [],
+      "band": {
+        "widthMm": 44.0,
+        "heightMm": 44.0,
+        "depthMm": 7.0,
+        "centreMm": [
+          0.0,
+          0.0
+        ],
+        "faceZMm": 0.0,
+        "cornerMm": 0,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off 40x40mm_fan_socket_V2.glb (the converter's exact conversion of 40x40mm_fan_socket_V2.stl) with a section every 0.05 mm: the outside outline is 44.0 x 44.0 with four square corners, constant through the socket's whole 7.0 mm; the opening inside it 38.0 across, and the four screw holes 4.2 across on a 32.6 mm square"
+      }
+    }
+  }
+}

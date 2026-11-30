@@ -1,0 +1,42 @@
+{
+  "name": "Push button, 12 x 12 mm",
+  "category": "buttons",
+  "sub_category": "push_button_smt_12x12mm_pcb_peripheral",
+  "cad_model": "bouton_12x12mm.step",
+  "glb_model": "push_button_smt_12x12mm_pcb_peripheral.glb",
+  "modelFrame": "board",
+  "model_frame": "The GLB as the STEP gives it: x and y across the button (a 12 x 12 body, centred on the origin), z up, the body's underside at z 0, mm (the STEP's own axes and place, no turn or shift).",
+  "pcbFaceMm": -1.6,
+  "componentHeightMm": 13.6,
+  "pcbFaceSource": "READ, NOT STATED: the STEP names no PCB. Each of the four legs has a stop bump on its outer face (x to 7.033) whose underside is the plane z -1.6, and the leg's tail runs on below it to z -3.464, 1.864 long (a 1.6 mm board and 0.26 through): the PCB face is read as that plane, z -1.6, 1.6 below the body's underside (z 0). Mage to confirm",
+  "pinsMm": [[6.44, 2.5], [6.44, -2.5], [-6.44, 2.5], [-6.44, -2.5]],
+  "pinSource": "the four leg tails at z -3.464 on bouton_12x12mm.step (solids 3 to 6): x +-6.437 (the tail 0.25 across), y +-2.5, each leg a strip 1.0 wide (y +-2.0 to +-3.0 above z -2.23) from the body's underside down; the tails taper to about 0.17 across y at the tip (read with build123d 2026-10-17). The STEP names no pin: there is no pin 1 here (asked, not guessed: the switch's contact pairs are not in the STEP)",
+  "bodyMm": {
+    "bodyBoxMm": { "min": [-6.0, -6.0, 0.0], "max": [6.0, 6.0, 4.0] },
+    "capBoxMm": { "min": [-6.4, -6.4, 4.2], "max": [6.4, 6.4, 12.0] },
+    "source": "bouton_12x12mm.step solids 0 (the 12 x 12 body, z 0 to 4.0) and 7 (the cap, 12.8 x 12.8, z 4.2 to 12.0; round corners), read 2026-10-17"
+  },
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "planMm": { "min": [-7.033, -6.4], "max": [7.033, 6.4] },
+    "source": "bouton_12x12mm.step, the exact bounding box 2026-10-17, in its model frame: plan x -7.033 to 7.033 (the leg bumps), y -6.4 to 6.4 (the cap); the PCB's face at z -1.6 (read, see pcbFaceSource), the cap's top at z 12.0, 13.6 over the face; clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  },
+  "part": {
+    "kind": "button",
+    "kindName": "Button",
+    "categories": ["switchesAndButtons"],
+    "id": "push_button_smt_12x12",
+    "label": "Push button, 12 x 12 mm",
+    "desc": "A 12 x 12 mm push button on four legs, soldered on the face of a PCB, its cap 13.6 mm over the board",
+    "model": "",
+    "modelFrame": "board",
+    "attach": "none",
+    "faced": "single"
+  }
+}

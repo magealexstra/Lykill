@@ -1,0 +1,422 @@
+{
+  "name": "Waveshare RP2040-Zero Ultra-Compact Board and mount",
+  "manufacturer": "Waveshare Electronics",
+  "board_width_x_mm": 18.0,
+  "board_length_y_mm": 23.5,
+  "usb_connector": "USB Type-C",
+  "usb_overhang_y_mm": 1.5,
+  "board_cad_model": "rp2040_zero.step",
+  "board_mesh_model": "rp2040_zero.stl",
+  "board_glb_model": "rp2040_zero.glb",
+  "model_extents_mm": [
+    18.1,
+    25.0,
+    5.09
+  ],
+  "model_frame": "Model frame (same as promicro.glb): x width, y length with the USB port at +y, board centred on the origin, z up from the board's underside, mm.",
+  "source": "board read from rp2040_zero.stl (x 18.1, y 23.5 plus 1.5 USB overhang, z 5.09); the model is 0.1 mm wider than the datasheet's 18.0",
+  "category": "microcontrollers",
+  "cad_model": "rp2040_zero_mount_NV1.stl",
+  "pinHolesMm": [
+    [
+      -5.13,
+      -10.32
+    ],
+    [
+      -2.59,
+      -10.32
+    ],
+    [
+      -0.05,
+      -10.32
+    ],
+    [
+      2.49,
+      -10.32
+    ],
+    [
+      5.03,
+      -10.32
+    ],
+    [
+      -7.12,
+      -10.16
+    ],
+    [
+      7.12,
+      -10.16
+    ],
+    [
+      -7.12,
+      -7.62
+    ],
+    [
+      7.12,
+      -7.62
+    ],
+    [
+      -7.12,
+      -5.08
+    ],
+    [
+      7.12,
+      -5.08
+    ],
+    [
+      -7.12,
+      -2.54
+    ],
+    [
+      7.12,
+      -2.54
+    ],
+    [
+      -7.12,
+      -0.0
+    ],
+    [
+      7.12,
+      -0.0
+    ],
+    [
+      -7.12,
+      2.54
+    ],
+    [
+      7.12,
+      2.54
+    ],
+    [
+      -7.12,
+      5.08
+    ],
+    [
+      7.12,
+      5.08
+    ],
+    [
+      -7.12,
+      7.62
+    ],
+    [
+      7.12,
+      7.62
+    ],
+    [
+      -7.12,
+      10.16
+    ],
+    [
+      7.12,
+      10.16
+    ]
+  ],
+  "pin_pitch_mm": 2.54,
+  "row_spacing_mm": 15.24,
+  "pins_per_row": 9,
+  "pcb_thickness_mm": 1.9,
+  "componentHeightMm": 3.19,
+  "boardSource": "pcb_thickness_mm and componentHeightMm: rp2040_zero.glb read with trimesh 2026-10-14, in its model frame: the board's two faces at z 0 and 1.90 (402 mm2 each, the whole board less its castellations), the tallest component's top (the USB-C receptacle) at z 5.09, 3.19 over the board's top face",
+  "portProfiles": {
+    "usb-c": {
+      "shape": "rect",
+      "sizeMm": [
+        12.35,
+        6.5
+      ],
+      "cornerMm": 1.5,
+      "clearanceMm": 0.4,
+      "source": "the USB Type-C plug's overmold at the USB-IF maximum (12.35 wide, 6.5 tall), the hole one shape the whole way through; the r 1.5 corners and the 0.4 mm clearance a side are Mage's: the hole as cut 13.15 x 7.3, corners r 1.9"
+    }
+  },
+  "ports": [
+    {
+      "name": "USB-C",
+      "profile": "usb-c",
+      "faceCentreMm": [
+        0.0,
+        13.252,
+        3.51
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "widthAxis": [
+        1,
+        0,
+        0
+      ],
+      "holeStartBehindFaceMm": 0.4,
+      "shellMm": [
+        8.94,
+        3.16
+      ],
+      "source": {
+        "frame": "the MCU's board frame (its model's: x across, y along with the port at +y, z up from the board's underside)",
+        "faceCentreMm": "the USB-C receptacle on rp2040_zero.glb (x -4.47 to 4.47, its underside at z 1.93, its top at 5.09; its front face at y 13.252, trimesh 2026-10-14)",
+        "shellMm": "the receptacle's shell, 8.94 x 3.16 (the part's own size, not cut to)",
+        "holeStartBehindFaceMm": "on a PCB nothing stands at the face: the nozzle's width, 0.4 mm, as the MCUs take past their mount's end; the mount's end (rp2040_zero_mount_V2.stl) is not read here"
+      }
+    }
+  ],
+  "box": {
+    "planMm": {
+      "min": [
+        -9.05,
+        -11.75
+      ],
+      "max": [
+        9.05,
+        13.252
+      ]
+    },
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "planMm: the plan of rp2040_zero.glb (x across, y along with the port at +y) in its model frame, read with trimesh 2026-10-14; clearanceMm: the MCU box by rule, per face of its outline: 0 mm below its board (flush with its underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its port side, nothing over its tallest component, the real body (Mage 2026-10-17; componentHeightMm over the board's top face, pcb_thickness_mm over its underside)"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "mcu",
+    "kindName": "MCU",
+    "categories": ["microcontrollers"],
+    "id": "rp2040_zero",
+    "label": "Waveshare RP2040-Zero",
+    "desc": "Dual-core ARM Cortex-M0+ compact stamp controller with castellated edge pads",
+    "model": "rp2040_zero.glb",
+    "modelFrame": "board",
+    "thumb": "rp2040_zero.thumb.png",
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "faced": "double",
+    "landing": "back",
+    "mount": {
+      "file": "rp2040_zero_mount_NV1.glb",
+      "boxMm": {
+        "min": [
+          -12.412,
+          0.0,
+          -6.281
+        ],
+        "max": [
+          12.412,
+          12.0,
+          26.838
+        ]
+      },
+      "boardSeatXMm": 0,
+      "boardSeatYMm": 3.0,
+      "boardSeatZMm": 11.9,
+      "boardSeatSource": "fitted by hand in the app on 2026-10-25",
+      "boardSeatZSource": "the board model's origin (rp2040_zero.glb, port at +y 13.252) stands at the mount's z 0 unless this says otherwise, which puts its port face at z -13.252, 6.97 mm outside the mount's end face at z -6.281; set so the port face stands 3.00 mm behind the end face as the Pro Micro's stands 3.78 mm: -6.281 + 3.00 = -3.281, -3.281 + 13.252 = 9.971, 9.97 mm",
+      "faceEnd": "lowZ",
+      "openings": [
+        {
+          "name": "USB-C",
+          "shape": "rect",
+          "sizeMm": [
+            13.5,
+            7.0
+          ],
+          "centreMm": [
+            0.0,
+            6.5
+          ],
+          "frame": "the end face: x across, y up from the mount floor"
+        }
+      ],
+      "bodyBoxMm": {
+        "min": [
+          -12.412,
+          0.0,
+          -6.281
+        ],
+        "max": [
+          12.412,
+          12.0,
+          26.838
+        ]
+      },
+      "bodyBoxNote": "the mount encloses the part on its seat: the keep-out is the mount box itself",
+      "arms": [
+        {
+          "name": "pad-nx-1",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "centreMm": [
+            -12.412,
+            3.0,
+            4.719
+          ],
+          "rectMm": [
+            4.0,
+            4.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 16.0,
+          "shellOffsetMm": -11.412
+        },
+        {
+          "name": "pad-nx-2",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "centreMm": [
+            -12.412,
+            3.0,
+            18.838
+          ],
+          "rectMm": [
+            4.0,
+            4.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 16.0,
+          "shellOffsetMm": -11.412
+        },
+        {
+          "name": "pad-px-1",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "centreMm": [
+            12.412,
+            3.0,
+            4.719
+          ],
+          "rectMm": [
+            4.0,
+            4.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 16.0,
+          "shellOffsetMm": 11.412
+        },
+        {
+          "name": "pad-px-2",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "centreMm": [
+            12.412,
+            3.0,
+            18.838
+          ],
+          "rectMm": [
+            4.0,
+            4.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 16.0,
+          "shellOffsetMm": 11.412
+        },
+        {
+          "name": "pad-pz-1",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "centreMm": [
+            -6.412,
+            3.0,
+            26.838
+          ],
+          "rectMm": [
+            4.0,
+            4.0
+          ],
+          "rectAxes": [
+            "x",
+            "y"
+          ],
+          "areaMm2": 16.0,
+          "shellOffsetMm": 25.838
+        },
+        {
+          "name": "pad-pz-2",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "centreMm": [
+            6.412,
+            3.0,
+            26.838
+          ],
+          "rectMm": [
+            4.0,
+            4.0
+          ],
+          "rectAxes": [
+            "x",
+            "y"
+          ],
+          "areaMm2": 16.0,
+          "shellOffsetMm": 25.838
+        }
+      ],
+      "armsNote": "the arm roots: each a pad face of the mount in its own frame (the file axes), the engine builds the arm from it to the shell (shellOffsetMm: the plane the arm reaches); read off the old mount record 2026-10-15, every face present on this model at the same plane and size",
+      "band": {
+        "widthMm": 22.824,
+        "heightMm": 12.0,
+        "depthMm": 4.8,
+        "centreMm": [
+          0.0,
+          6.0
+        ],
+        "faceZMm": -6.281,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off rp2040_zero_mount_NV1.glb 2026-10-15: the outer outline of the section just inside the end face, constant to this depth"
+      }
+    },
+    "mcu": {
+      "architecture": "RP2040 (Dual ARM Cortex-M0+)",
+      "connectivity": "wired",
+      "pinCount": 20,
+      "headerStandoffMm": 1.0,
+      "footprintNames": [
+        "RP2040-Zero",
+        "RP2040_Zero"
+      ]
+    }
+  }
+}

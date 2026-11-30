@@ -1,0 +1,23 @@
+{
+  "id": "curved-arc-flat",
+  "builtIn": true,
+  "name": "Curved Arc Flat",
+  "hands": {
+    "left": {
+      "primaryKeyId": "L_th_1",
+      "keys": [
+        {"keyId": "L_th_0", "position": [-18.762152, -3.299114, 0], "rotationDeg": 19.945737, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Space"},
+        {"keyId": "L_th_1", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Bksp"},
+        {"keyId": "L_th_2", "position": [18.762152, -3.299114, 0], "rotationDeg": -19.945737, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Tab"}
+      ]
+    },
+    "right": {
+      "primaryKeyId": "R_th_1",
+      "keys": [
+        {"keyId": "R_th_0", "position": [18.762152, -3.299114, 0], "rotationDeg": -19.945737, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Space"},
+        {"keyId": "R_th_1", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Bksp"},
+        {"keyId": "R_th_2", "position": [-18.762152, -3.299114, 0], "rotationDeg": 19.945737, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Tab"}
+      ]
+    }
+  }
+}

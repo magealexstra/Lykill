@@ -1,0 +1,234 @@
+{
+  "name": "Large",
+  "description": "Calibrated from direct caliper measurements (2026-09-21, revised 2026-09-22, segment/wrist record added 2026-09-23). Index 121mm, Middle 133mm, Ring 128mm, Pinky 103mm (MCP to tip). Thumb 85mm (MCP to tip, 2026-09-23 measured). Palm width 100mm at metacarpal heads, 97mm at the knuckle crest.",
+  "facts": {
+    "handLengthMm": {
+      "value": 220,
+      "entry": "measured"
+    },
+    "palmWidthMm": {
+      "value": 100,
+      "entry": "measured"
+    },
+    "palmAtKnuckleCrestMm": {
+      "value": 97,
+      "entry": "measured"
+    },
+    "pointerWristToTipMm": {
+      "value": 210,
+      "entry": "measured"
+    },
+    "pointerMcpToTipMm": {
+      "value": 121,
+      "entry": "measured"
+    },
+    "pointerPipToTipMm": {
+      "value": 65,
+      "entry": "measured"
+    },
+    "pointerDipToTipMm": {
+      "value": 32,
+      "entry": "measured"
+    },
+    "middleWristToTipMm": {
+      "value": 220,
+      "entry": "measured"
+    },
+    "middleMcpToTipMm": {
+      "value": 133,
+      "entry": "measured"
+    },
+    "middlePipToTipMm": {
+      "value": 72,
+      "entry": "measured"
+    },
+    "middleDipToTipMm": {
+      "value": 34,
+      "entry": "measured"
+    },
+    "ringWristToTipMm": {
+      "value": 206,
+      "entry": "measured"
+    },
+    "ringMcpToTipMm": {
+      "value": 128,
+      "entry": "measured"
+    },
+    "ringPipToTipMm": {
+      "value": 71,
+      "entry": "measured"
+    },
+    "ringDipToTipMm": {
+      "value": 33,
+      "entry": "measured"
+    },
+    "pinkyWristToTipMm": {
+      "value": 166,
+      "entry": "measured"
+    },
+    "pinkyMcpToTipMm": {
+      "value": 103,
+      "entry": "measured"
+    },
+    "pinkyPipToTipMm": {
+      "value": 57,
+      "entry": "measured"
+    },
+    "pinkyDipToTipMm": {
+      "value": 28,
+      "entry": "measured"
+    },
+    "thumbWristToTipMm": {
+      "value": 140,
+      "entry": "measured"
+    },
+    "thumbCmcToTipMm": {
+      "value": 126,
+      "entry": "measured"
+    },
+    "thumbMcpToTipMm": {
+      "value": 85,
+      "entry": "measured"
+    },
+    "thumbIpToTipMm": {
+      "value": 42,
+      "entry": "measured"
+    },
+    "pointerRestSpreadMm": {
+      "value": 21,
+      "entry": "measured"
+    },
+    "pointerRestSetbackMm": {
+      "value": -4,
+      "entry": "measured"
+    },
+    "pointerRestHeightMm": {
+      "value": 10,
+      "entry": "measured"
+    },
+    "ringRestSpreadMm": {
+      "value": -18,
+      "entry": "measured"
+    },
+    "ringRestSetbackMm": {
+      "value": -10,
+      "entry": "measured"
+    },
+    "ringRestHeightMm": {
+      "value": 5,
+      "entry": "measured"
+    },
+    "pinkyRestSpreadMm": {
+      "value": -30,
+      "entry": "measured"
+    },
+    "pinkyRestSetbackMm": {
+      "value": -20,
+      "entry": "measured"
+    },
+    "pinkyRestHeightMm": {
+      "value": 20,
+      "entry": "measured"
+    },
+    "thumbRestSpreadMm": {
+      "value": 70,
+      "entry": "measured"
+    },
+    "thumbRestSetbackMm": {
+      "value": -80,
+      "entry": "measured"
+    },
+    "thumbRestHeightMm": {
+      "value": -8,
+      "entry": "measured"
+    }
+  },
+  "preferences": {
+    "rowGapMm": 0,
+    "columnGapMm": 0.5,
+    "heightDisparityScale": 0.5,
+    "staggerDisparityScale": 1.0,
+    "fingerArcOffsetDeg": {
+      "pointer": {
+        "near": 4,
+        "far": 5
+      },
+      "middle": {
+        "near": 5,
+        "far": 4
+      },
+      "ring": {
+        "near": 7,
+        "far": 5
+      },
+      "pinky": {
+        "near": 6,
+        "far": 4
+      }
+    },
+    "fingerSplayDeg": {
+      "pointer": 0,
+      "middle": 0,
+      "ring": 0,
+      "pinky": 2
+    },
+    "extendedSplayDeg": {
+      "xpi": 1.5
+    },
+    "tipOffsets": {
+      "digits": {
+        "pointer": {
+          "spreadMm": -0.6,
+          "setbackMm": -1.0,
+          "heightMm": -2.0
+        },
+        "middle": {
+          "spreadMm": 0,
+          "setbackMm": 0,
+          "heightMm": 0
+        },
+        "ring": {
+          "spreadMm": 0.5,
+          "setbackMm": 0,
+          "heightMm": 0
+        },
+        "pinky": {
+          "spreadMm": -0.9,
+          "setbackMm": -3.0,
+          "heightMm": 1.5
+        },
+        "thumb": {
+          "spreadMm": 1.0,
+          "setbackMm": 0,
+          "heightMm": 0
+        }
+      },
+      "extended": {
+        "xpi": {
+          "linked": false,
+          "offset": {
+            "spreadMm": 0.2,
+            "setbackMm": -0.9,
+            "heightMm": 0.6
+          }
+        },
+        "xpo1": {
+          "linked": false,
+          "offset": {
+            "spreadMm": -1.0,
+            "setbackMm": 0,
+            "heightMm": 1.7
+          }
+        },
+        "xpo": {
+          "linked": false,
+          "offset": {
+            "spreadMm": -0.05,
+            "setbackMm": 0.4,
+            "heightMm": 1.6
+          }
+        }
+      }
+    }
+  }
+}

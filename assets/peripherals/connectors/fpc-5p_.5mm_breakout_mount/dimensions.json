@@ -1,0 +1,119 @@
+{
+  "name": "FPC 5-pin 0.5 mm breakout and mount",
+  "category": "connectors",
+  "cad_model": "fcp-5p_breakout_mount.stl",
+  "faces": [
+    {
+      "file": "fcp-5p_breakout.stl",
+      "pads": [
+        {
+          "name": "face1-negY-at-y-1.60",
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "centreMm": [
+            -0.0,
+            -1.6,
+            0.0
+          ],
+          "rectMm": [
+            18.0,
+            26.0
+          ],
+          "rectAxes": [
+            "x",
+            "z"
+          ],
+          "areaMm2": 453.9,
+          "confirmed": false
+        },
+        {
+          "name": "face2-posY-at-y0.00",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "centreMm": [
+            -0.0,
+            0.0,
+            -0.84
+          ],
+          "rectMm": [
+            18.0,
+            26.0
+          ],
+          "rectAxes": [
+            "x",
+            "z"
+          ],
+          "areaMm2": 407.2,
+          "confirmed": false
+        },
+        {
+          "name": "face3-posY-at-y2.00",
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "centreMm": [
+            0.0,
+            2.0,
+            9.0
+          ],
+          "rectMm": [
+            7.0,
+            6.0
+          ],
+          "rectAxes": [
+            "x",
+            "z"
+          ],
+          "areaMm2": 42.0,
+          "confirmed": false
+        },
+        {
+          "name": "face4-negX-at-x-9.00",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "centreMm": [
+            -9.0,
+            -0.8,
+            -0.0
+          ],
+          "rectMm": [
+            1.6,
+            26.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ],
+          "areaMm2": 41.6,
+          "confirmed": false
+        }
+      ]
+    }
+  ],
+  "mountMesh": {
+    "file": "fcp-5p_breakout_mount.stl",
+    "pads": [],
+    "padRectangles": []
+  },
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  }
+}

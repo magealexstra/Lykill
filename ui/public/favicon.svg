@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <!-- Top dish gradient -->
+    <linearGradient id="lykill-top" x1="14" y1="10" x2="50" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#88C0D0"/>
+      <stop offset="50%" stop-color="#A3D8E8"/>
+      <stop offset="100%" stop-color="#72A9B8"/>
+    </linearGradient>
+    
+    <!-- Dish inner concavity gradient -->
+    <linearGradient id="lykill-dish" x1="32" y1="12" x2="32" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6DA4B4"/>
+      <stop offset="100%" stop-color="#B8E6F4"/>
+    </linearGradient>
+
+    <!-- Left facet gradient (medium light) -->
+    <linearGradient id="lykill-left" x1="10" y1="20" x2="32" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5E81AC"/>
+      <stop offset="100%" stop-color="#43668E"/>
+    </linearGradient>
+
+    <!-- Right facet gradient (shadow) -->
+    <linearGradient id="lykill-right" x1="32" y1="30" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4C6E97"/>
+      <stop offset="100%" stop-color="#2E4A6F"/>
+    </linearGradient>
+
+    <!-- Base glow / shadow -->
+    <radialGradient id="lykill-glow" cx="32" cy="48" r="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#88C0D0" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#88C0D0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ambient Under-Glow -->
+  <ellipse cx="32" cy="50" rx="22" ry="9" fill="url(#lykill-glow)"/>
+
+  <!-- Left Facet -->
+  <path d="M10 41 L32 54 L32 30 L14 20 Z" fill="url(#lykill-left)"/>
+
+  <!-- Right Facet -->
+  <path d="M32 54 L54 41 L50 20 L32 30 Z" fill="url(#lykill-right)"/>
+
+  <!-- Top Face Perimeter -->
+  <path d="M32 10 L50 20 L32 30 L14 20 Z" fill="url(#lykill-top)"/>
+
+  <!-- Ergonomic Spherical Dish (Indented Top Surface) -->
+  <path d="M32 13 C42 13 46 17 46 20 C46 23 40 27 32 27 C24 27 18 23 18 20 C18 17 22 13 32 13 Z" fill="url(#lykill-dish)"/>
+
+  <!-- Subtle Homing / Ridge Accent -->
+  <path d="M28 23 C30 23.8 34 23.8 36 23" stroke="#F0F4F8" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"/>
+
+  <!-- Keycap Specular Edge Highlights -->
+  <path d="M14 20 L32 10 L50 20" stroke="#E5F3F8" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.9"/>
+  <path d="M14 20 L32 30 L32 54" stroke="#88C0D0" stroke-width="1" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <path d="M32 30 L50 20" stroke="#72A9B8" stroke-width="1" stroke-opacity="0.6"/>
+  <path d="M10 41 L32 54 L54 41" stroke="#3B597B" stroke-width="1" stroke-linejoin="round" stroke-opacity="0.5"/>
+</svg>

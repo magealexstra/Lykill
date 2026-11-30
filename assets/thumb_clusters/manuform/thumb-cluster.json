@@ -1,0 +1,29 @@
+{
+  "id": "manuform",
+  "builtIn": true,
+  "name": "Manuform",
+  "hands": {
+    "left": {
+      "primaryKeyId": "L_th_0",
+      "keys": [
+        {"keyId": "L_th_0", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1.5, "unitHeight": 1, "legend": "Space"},
+        {"keyId": "L_th_1", "position": [-6.658886, -21.135689, -0.769339], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1.5, "unitHeight": 1, "legend": "Bksp"},
+        {"keyId": "L_th_2", "position": [-7.849499, 21.791276, 0.188834], "rotationDeg": -60.658917, "tiltXDeg": -1.451995, "tiltYDeg": 6.141723, "unitWidth": 1, "unitHeight": 1, "legend": "Tab"},
+        {"keyId": "L_th_3", "position": [-29.108371, 4.554299, 0.105383], "rotationDeg": -53.918089, "tiltXDeg": 1.829823, "tiltYDeg": 13.89167, "unitWidth": 1, "unitHeight": 1, "legend": "Ctrl"},
+        {"keyId": "L_th_4", "position": [-25.644154, 34.557211, -0.791547], "rotationDeg": -50.241758, "tiltXDeg": 1.689581, "tiltYDeg": 9.889263, "unitWidth": 1, "unitHeight": 1, "legend": "Alt"},
+        {"keyId": "L_th_5", "position": [-43.426178, 19.525008, -2.163598], "rotationDeg": -47.819131, "tiltXDeg": 7.182463, "tiltYDeg": 19.789451, "unitWidth": 1, "unitHeight": 1, "legend": "Gui"}
+      ]
+    },
+    "right": {
+      "primaryKeyId": "R_th_0",
+      "keys": [
+        {"keyId": "R_th_0", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1.5, "unitHeight": 1, "legend": "Space"},
+        {"keyId": "R_th_1", "position": [6.658886, -21.135689, -0.769339], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1.5, "unitHeight": 1, "legend": "Bksp"},
+        {"keyId": "R_th_2", "position": [7.849499, 21.791276, 0.188834], "rotationDeg": 60.658917, "tiltXDeg": -1.451995, "tiltYDeg": -6.141723, "unitWidth": 1, "unitHeight": 1, "legend": "Tab"},
+        {"keyId": "R_th_3", "position": [29.108371, 4.554299, 0.105383], "rotationDeg": 53.918089, "tiltXDeg": 1.829823, "tiltYDeg": -13.89167, "unitWidth": 1, "unitHeight": 1, "legend": "Ctrl"},
+        {"keyId": "R_th_4", "position": [25.644154, 34.557211, -0.791547], "rotationDeg": 50.241758, "tiltXDeg": 1.689581, "tiltYDeg": -9.889263, "unitWidth": 1, "unitHeight": 1, "legend": "Alt"},
+        {"keyId": "R_th_5", "position": [43.426178, 19.525008, -2.163598], "rotationDeg": 47.819131, "tiltXDeg": 7.182463, "tiltYDeg": -19.789451, "unitWidth": 1, "unitHeight": 1, "legend": "Gui"}
+      ]
+    }
+  }
+}

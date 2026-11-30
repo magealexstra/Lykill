@@ -1,0 +1,60 @@
+{
+  "name": "HanRun HR911105A RJ45 jack",
+  "category": "connectors",
+  "glb_model": "rj45_hanrun_hr911105a_pcb_peripheral.glb",
+  "modelFrame": "mount",
+  "model_frame": "The GLB as the STEP gives it: x across the jack, y up from the PCB's face, z along it with its mouth at -z, mm.",
+  "pcbFaceMm": 0.0,
+  "componentHeightMm": 13.5,
+  "pin1Mm": [4.45, 0.0, 3.30],
+  "pinSource": "pin 1 (its row of four nearer the pegs, the end at +x) on rj45_hanrun_hr911105a_pcb_peripheral.glb: the eight signal pins at x -3.17, -0.63, 1.91, 4.45 (z 3.30) and -4.44, -1.90, 0.64, 3.18 (z 5.84), 1.27 apart across, the two rows 2.54 apart, the 3.25 mm pegs about 6.35 toward the mouth from the z 3.30 row (trimesh 2026-10-14): the KiCad Connector_RJ layout, the footprint's origin on pin 1",
+  "part": {
+    "kind": "pcbAddon",
+    "kindName": "PCB add-on",
+    "categories": ["rj45"],
+    "id": "rj45_hanrun_hr911105a",
+    "label": "HanRun HR911105A RJ45 jack",
+    "desc": "A HanRun HR911105A RJ45 jack soldered through the face of a PCB, 13.5 mm over the board, its mouth cut through the case; the split link of the Cheapino's PCB",
+    "model": "",
+    "modelFrame": "mount",
+    "attach": "none",
+    "faced": "single"
+  },
+  "portProfiles": {
+    "rj45": {
+      "shape": "rect",
+      "sizeMm": [14.5, 13.5],
+      "cornerMm": 2.0,
+      "clearanceMm": 0.4,
+      "source": "a pre-made snagless jumper's boot with its latch hood, the top of the generally accepted range (Mage's numbers): 14.5 x 13.5 with r 2.0 corners, 0.4 mm clearance a side: the hole as cut 15.3 x 14.3, corners r 2.4, about the jack's face"
+    }
+  },
+  "ports": [
+    {
+      "name": "RJ45",
+      "profile": "rj45",
+      "faceCentreMm": [0.0, 6.75, -13.95],
+      "axis": [0, 0, -1],
+      "widthAxis": [-1, 0, 0],
+      "holeStartBehindFaceMm": 0.4,
+      "shellMm": [16.04, 13.5],
+      "source": {
+        "frame": "the model frame (x across, y up from the PCB's face, z along with the mouth at -z)",
+        "faceCentreMm": "the centre of the jack's front face on rj45_hanrun_hr911105a_pcb_peripheral.glb (x -8.02 to 8.02, y 0 to 13.50, at z -13.95, trimesh 2026-10-14): the hole is centred on the face it is about",
+        "shellMm": "the jack's face, 16.04 x 13.5 (the part's own size, not cut to)",
+        "holeStartBehindFaceMm": "on a PCB nothing stands at the face: the nozzle's width, 0.4 mm, as the MCUs take past their mount's end"
+      }
+    }
+  ],
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "planMm": { "min": [-8.02, -13.95], "max": [8.02, 7.35] },
+    "source": "rj45_hanrun_hr911105a_pcb_peripheral.glb read with trimesh 2026-10-14, in its model frame: plan x -8.02 to 8.02, z -13.95 (the mouth's face) to 7.35 (the back); the PCB's face at y 0 (the housing's underside, the pins and pegs below it to -3.05), the housing's top at y 13.50; clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  }
+}

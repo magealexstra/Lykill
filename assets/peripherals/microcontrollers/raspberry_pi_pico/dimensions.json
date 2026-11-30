@@ -1,0 +1,474 @@
+{
+  "name": "Raspberry Pi Pico RP2040 Microcontroller Board",
+  "category": "microcontrollers",
+  "sub_category": "raspberry_pi_pico",
+  "manufacturer": "Raspberry Pi Ltd",
+  "footprint_type": "40_pin_castellated_dip",
+  "pcb_width_x_mm": 21.0,
+  "pcb_length_y_mm": 51.0,
+  "pcb_thickness_mm": 1.0,
+  "pin_count": 40,
+  "pin_pitch_mm": 2.54,
+  "row_spacing_mm": 17.78,
+  "usb_connector": "Micro-USB Type-B",
+  "cad_model": "raspberry_pi_pico.step",
+  "mesh_model": "raspberry_pi_pico.stl",
+  "glb_model": "raspberry_pi_pico.glb",
+  "model_extents_mm": [
+    21.0,
+    52.3,
+    3.7
+  ],
+  "model_frame": "Model frame (same as promicro.glb): x width, y length with the USB port at +y, board centred on the origin, z up from the board's underside, mm.",
+  "source": "board size and height read from raspberry_pi_pico.stl (x 21.0, y 51.0 plus 1.3 USB overhang, z 3.7); matches the datasheet's 21 x 51 mm",
+  "pinHolesMm": [
+    [
+      -8.89,
+      -24.13
+    ],
+    [
+      8.89,
+      -24.13
+    ],
+    [
+      -8.89,
+      -21.59
+    ],
+    [
+      8.89,
+      -21.59
+    ],
+    [
+      -8.89,
+      -19.05
+    ],
+    [
+      8.89,
+      -19.05
+    ],
+    [
+      -8.89,
+      -16.51
+    ],
+    [
+      8.89,
+      -16.51
+    ],
+    [
+      -8.89,
+      -13.97
+    ],
+    [
+      8.89,
+      -13.97
+    ],
+    [
+      -8.89,
+      -11.43
+    ],
+    [
+      8.89,
+      -11.43
+    ],
+    [
+      -8.89,
+      -8.89
+    ],
+    [
+      8.89,
+      -8.89
+    ],
+    [
+      -8.89,
+      -6.35
+    ],
+    [
+      8.89,
+      -6.35
+    ],
+    [
+      -8.89,
+      -3.81
+    ],
+    [
+      8.89,
+      -3.81
+    ],
+    [
+      -8.89,
+      -1.27
+    ],
+    [
+      8.89,
+      -1.27
+    ],
+    [
+      -8.89,
+      1.27
+    ],
+    [
+      8.89,
+      1.27
+    ],
+    [
+      -8.89,
+      3.81
+    ],
+    [
+      8.89,
+      3.81
+    ],
+    [
+      -8.89,
+      6.35
+    ],
+    [
+      8.89,
+      6.35
+    ],
+    [
+      -8.89,
+      8.89
+    ],
+    [
+      8.89,
+      8.89
+    ],
+    [
+      -8.89,
+      11.43
+    ],
+    [
+      8.89,
+      11.43
+    ],
+    [
+      -8.89,
+      13.97
+    ],
+    [
+      8.89,
+      13.97
+    ],
+    [
+      -8.89,
+      16.51
+    ],
+    [
+      8.89,
+      16.51
+    ],
+    [
+      -8.89,
+      19.05
+    ],
+    [
+      8.89,
+      19.05
+    ],
+    [
+      -8.89,
+      21.59
+    ],
+    [
+      8.89,
+      21.59
+    ],
+    [
+      -8.89,
+      24.13
+    ],
+    [
+      8.89,
+      24.13
+    ]
+  ],
+  "componentHeightMm": 2.7,
+  "box": {
+    "planMm": {
+      "min": [
+        -10.5,
+        -25.5
+      ],
+      "max": [
+        10.5,
+        26.8
+      ]
+    },
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "planMm: the plan of raspberry_pi_pico.glb (x across, y along with the port at +y) in its model frame, read with trimesh 2026-10-14; clearanceMm: the MCU box by rule, per face of its outline: 0 mm below its board (flush with its underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its port side, nothing over its tallest component, the real body (Mage 2026-10-17; componentHeightMm over the board's top face, pcb_thickness_mm over its underside)"
+  },
+  "portProfiles": {
+    "usb-c": {
+      "shape": "rect",
+      "sizeMm": [
+        12.35,
+        6.5
+      ],
+      "cornerMm": 1.5,
+      "clearanceMm": 0.4,
+      "source": "the USB Type-C plug's overmold at the USB-IF maximum (12.35 wide, 6.5 tall), the hole one shape the whole way through; the r 1.5 corners and the 0.4 mm clearance a side are Mage's: the hole as cut 13.15 x 7.3, corners r 1.9. The Pico's port is a micro-USB; Mage 2026-10-17: 'just use the type-c' cutter for it"
+    }
+  },
+  "ports": [
+    {
+      "name": "Micro-USB",
+      "profile": "usb-c",
+      "faceCentreMm": [
+        0.0,
+        26.8,
+        2.225
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "widthAxis": [
+        1,
+        0,
+        0
+      ],
+      "holeStartBehindFaceMm": 0.4,
+      "shellMm": [
+        7.5,
+        2.45
+      ],
+      "source": {
+        "frame": "the MCU's board frame (its model's: x across, y along with the port at +y, z up from the board's underside)",
+        "faceCentreMm": "the micro-USB receptacle on raspberry_pi_pico.glb (x -3.75 to 3.75, z 1.0 to 3.45, so its centre at z 2.225; its front face at y 26.80; the 1114 Task 5 agent, 2026-10-17)",
+        "shellMm": "the receptacle's front face, 7.5 x 2.45 (the part's own size, not cut to; its flange at y 26.5 is 7.82 x 2.54)",
+        "holeStartBehindFaceMm": "the nozzle's width, 0.4 mm, as the XIAO's"
+      }
+    }
+  ],
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "mcu",
+    "kindName": "MCU",
+    "categories": ["microcontrollers"],
+    "id": "raspberry_pi_pico",
+    "label": "Raspberry Pi Pico (RP2040)",
+    "desc": "Full-size RP2040 dual-core controller board with 26 GPIO pins",
+    "model": "raspberry_pi_pico.glb",
+    "modelFrame": "board",
+    "thumb": "raspberry_pi_pico.thumb.png",
+    "attach": "wall",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "faced": "double",
+    "landing": "back",
+    "mount": {
+      "file": "raspberry_pi_pico_rp_2040_Mount_NV1.glb",
+      "boxMm": {
+        "min": [
+          -13.75,
+          0.0,
+          -6.25
+        ],
+        "max": [
+          13.75,
+          12.0,
+          54.041
+        ]
+      },
+      "boardSeatYMm": 3.0,
+      "boardSeatZMm": 23.5,
+      "boardSeatSource": "Mage's figure, 2026-10-27, in the range of every other MCU mount (3.25 to 4.98 mm behind the end face)",
+      "boardSeatZSource": "the board model's origin (raspberry_pi_pico.glb, port at +y 26.8) stands at the mount's z 0 unless this says otherwise, which puts its port face at z -26.8, 20.55 mm outside the mount's end face at z -6.25; set so the port face stands 3.05 mm behind the end face: -6.25 + 3.05 = -3.2, -3.2 + 26.8 = 23.6, 23.5 mm",
+      "faceEnd": "lowZ",
+      "openings": [
+        {
+          "name": "USB",
+          "shape": "rect",
+          "sizeMm": [
+            13.0,
+            7.0
+          ],
+          "centreMm": [
+            0.0,
+            5.5
+          ],
+          "frame": "the end face: x across, y up from the mount floor"
+        }
+      ],
+      "bodyBoxMm": {
+        "min": [
+          -13.75,
+          0.0,
+          -6.25
+        ],
+        "max": [
+          13.75,
+          12.0,
+          54.041
+        ]
+      },
+      "bodyBoxNote": "the mount encloses the part on its seat: the keep-out is the mount box itself",
+      "armsNote": "the arm roots: the six 4 x 4 pads on the mount's two sides, read off raspberry_pi_pico_rp_2040_Mount_NV1.glb 2026-10-16",
+      "arms": [
+        {
+          "name": "pad-nx-1",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "centreMm": [
+            -13.75,
+            2.625,
+            3.325
+          ],
+          "rectMm": [
+            4.0,
+            4.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ]
+        },
+        {
+          "name": "pad-nx-2",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "centreMm": [
+            -13.75,
+            2.625,
+            25.375
+          ],
+          "rectMm": [
+            4.0,
+            4.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ]
+        },
+        {
+          "name": "pad-nx-3",
+          "normal": [
+            -1,
+            0,
+            0
+          ],
+          "centreMm": [
+            -13.75,
+            2.625,
+            52.041
+          ],
+          "rectMm": [
+            4.0,
+            4.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ]
+        },
+        {
+          "name": "pad-px-1",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "centreMm": [
+            13.75,
+            2.625,
+            3.325
+          ],
+          "rectMm": [
+            4.0,
+            4.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ]
+        },
+        {
+          "name": "pad-px-2",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "centreMm": [
+            13.75,
+            2.625,
+            25.375
+          ],
+          "rectMm": [
+            4.0,
+            4.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ]
+        },
+        {
+          "name": "pad-px-3",
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "centreMm": [
+            13.75,
+            2.625,
+            52.041
+          ],
+          "rectMm": [
+            4.0,
+            4.0
+          ],
+          "rectAxes": [
+            "y",
+            "z"
+          ]
+        }
+      ],
+      "band": {
+        "widthMm": 25.5,
+        "heightMm": 12.0,
+        "depthMm": 5.0,
+        "centreMm": [
+          0.0,
+          6.0
+        ],
+        "faceZMm": -6.25,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "read off raspberry_pi_pico_rp_2040_Mount_NV1.glb 2026-10-16: the outer outline of the section just inside the end face, constant 5.0 mm deep"
+      },
+      "source": "raspberry_pi_pico_rp_2040_Mount_NV1.glb is Mage's STL converted at full quality, no turn or lift (its floor at y 0, its end face at z -6.25); the board seat the floor plane at y 3.0; the opening the bore's constant section 1.5 to 3 mm in from the face (x -6.5 to 6.5, y 2 to 9), chamfered to 14.9 x 8.9 at the face and stepping down to 10 x 4 at 4.5 mm in; read with trimesh and Manifold 2026-10-16"
+    },
+    "mcu": {
+      "architecture": "RP2040 (Dual ARM Cortex-M0+)",
+      "connectivity": "wired",
+      "pinCount": 40,
+      "headerStandoffMm": 1.0,
+      "footprintNames": []
+    }
+  }
+}

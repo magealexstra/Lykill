@@ -1,0 +1,8 @@
+{
+  "name": "Kailh MX PCB Hotswap Socket (CPG151101S11)",
+  "category": "sockets/mx",
+  "sub_category": "kailh_mx_hotswap",
+  "socket_type": "kailh_cpg151101s11",
+  "cad_model": "kailh_mx_hotswap.step",
+  "datasheet_reference": "kailh_mx_hotswap_datasheet.md"
+}

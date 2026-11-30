@@ -1,0 +1,88 @@
+{
+  "name": "Round momentary switch, 11.75 mm",
+  "category": "buttons",
+  "sub_category": "round",
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box rule, per face of its outline: 0 mm below it (flush with the body's underside; raised on the Part Fit card), 2 mm on its two sides and its back end, 1 mm on its face side (toward the wall or the port), nothing over its tallest component, the real body"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "button",
+    "kindName": "Button",
+    "categories": [
+      "switchesAndButtons"
+    ],
+    "id": "round_momentary_11_75",
+    "label": "Round momentary switch, 11.75 mm",
+    "desc": "An 11.75 mm round momentary switch in its socket, set through a wall of the case with its bezel flush with the wall's outside",
+    "model": "11.75mm_round_momentary_switch.glb",
+    "modelFrame": "mount",
+    "thumb": "11.75mm_round_momentary_switch.thumb.png",
+    "modelNote": "the switch in the socket's axes, from 11.75mm_round_momentary_switch.stl (the STL stands y up: turned a quarter about x into the socket's axes, full quality, and lowered 14.75 mm): its bezel's underside (13.9 mm across) on the socket's front face (z 0), the 11.8 mm barrel and the two contacts behind it (z to -16.75), the bezel and the cap in front (z to 2.0). boxMm is the part behind the front face: what the keys keep clear of.",
+    "attach": "wall",
+    "landing": "back",
+    "mounting": {
+      "rule": "topFaceDown",
+      "note": "a normal socket, its front face flush with the plate's top, covered down by the plate's thickness, never past its 5 mm band"
+    },
+    "mount": {
+      "file": "11.75mm_round_momentary_switch_mount.glb",
+      "boxMm": {
+        "min": [
+          -9.0,
+          -9.0,
+          -5.0
+        ],
+        "max": [
+          9.0,
+          9.0,
+          0.0
+        ]
+      },
+      "boardSeatYMm": 0.0,
+      "faceEnd": "highZ",
+      "bodyBoxMm": {
+        "min": [
+          -6.95,
+          -6.94,
+          -16.75
+        ],
+        "max": [
+          6.95,
+          6.94,
+          0.0
+        ]
+      },
+      "bodyBoxNote": "the switch behind the socket's front face, from its model: what the keys keep clear of",
+      "frameNote": "The file's own axes: x across, y along the band, z through the socket; the front face (the wall's outside) at z 0, the back face at z -5.",
+      "band": {
+        "widthMm": 18.0,
+        "heightMm": 18.0,
+        "depthMm": 5.0,
+        "centreMm": [
+          0.0,
+          0.0
+        ],
+        "faceZMm": 0.0,
+        "cornerMm": 0,
+        "frame": "the socket file axes: width along x, height along y (the band), the front face at z 0, the body to z -5",
+        "source": "the socket's own box: a socket is its band, set in whole (the 11.75 round 18 x 18, 5 deep), read from 11.75mm_round_momentary_switch_mount.glb 2026-10-18"
+      },
+      "arms": []
+    }
+  }
+}

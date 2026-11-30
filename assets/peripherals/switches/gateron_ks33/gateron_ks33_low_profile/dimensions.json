@@ -1,0 +1,159 @@
+{
+  "name": "Gateron KS-33 Low Profile 2.0 Switch",
+  "category": "switches/gateron_ks33",
+  "sub_category": "gateron_ks33_low_profile",
+  "manufacturer": "Huizhou Gateron Electronic Technology Co., Ltd.",
+  "part_number_series": "KS-33 Series",
+  "cutout_shape": "square_with_side_notches",
+  "cutout_width_x_mm": 14.0,
+  "cutout_length_y_mm": 14.0,
+  "cutout_tolerance_plus_mm": 0.05,
+  "cutout_tolerance_minus_mm": 0.0,
+  "cutout_corner_radius_max_mm": 0.3,
+  "side_notches_required": false,
+  "plate_thickness_nominal_mm": 1.2,
+  "plate_thickness_min_mm": 1.2,
+  "plate_thickness_max_mm": 1.5,
+  "plate_to_pcb_gap_mm": 2.5,
+  "clearance_air_gap_mm": 1.3,
+  "housing_bottom_offset_below_plate_mm": 2.5,
+  "bezel_width_x_mm": 15.0,
+  "bezel_length_y_mm": 15.0,
+  "flange_thickness_mm": 1.0,
+  "total_height_above_plate_mm": 6.0,
+  "stem_keycap_datum_above_plate_mm": 3.0,
+  "upper_housing_above_plate_mm": 3.0,
+  "mounting_depth_below_plate_mm": 2.5,
+  "pin_penetration_center_post_mm": 3.5,
+  "pin_penetration_solder_pins_mm": 3.0,
+  "hotswap_socket_depth_below_pcb_mm": 1.84,
+  "stem_type": "cherry_mx_cross_low_profile",
+  "pre_travel_mm": 1.7,
+  "travel_distance_mm": 2.0,
+  "datasheet_reference": "gateron_ks33_datasheet.md",
+  "body_width_x_mm": 14.0,
+  "body_length_y_mm": 14.0,
+  "body_height_mm": 5.6,
+  "center_post_diameter_mm": 5.0,
+  "center_post_height_below_body_mm": 3.5,
+  "center_post_foot_below_plate_mm": 6.0,
+  "cap_rest_datum_note": "the XDA skirt sits level with the housing top (3.0 above the plate) at rest; fully pressed it lands on the flange top (1.0 above the plate), so the cap travels 2.0",
+  "stem_top_above_plate_mm": 6.0,
+  "cad_model": "gateron_ks33.step",
+  "glb_model": "switch-gateron-ks33.glb",
+  "glb_origin": "NOT the plate seating plane: the flange underside stands at z +2.2 in the file (housing bottom z 0.0, flange 0.8 thick z 2.2 to 3.0, stem peak z 8.6, centre post foot z -3.55); the app frame has the flange underside at 0",
+  "figure_sources": {
+    "CALIPERS": [
+      "bezel_length_y_mm",
+      "bezel_width_x_mm",
+      "body_height_mm",
+      "body_length_y_mm",
+      "body_width_x_mm",
+      "center_post_diameter_mm",
+      "center_post_foot_below_plate_mm",
+      "center_post_height_below_body_mm",
+      "clearance_air_gap_mm",
+      "flange_thickness_mm",
+      "housing_bottom_offset_below_plate_mm",
+      "mounting_depth_below_plate_mm",
+      "pin_penetration_center_post_mm",
+      "pin_penetration_solder_pins_mm",
+      "plate_to_pcb_gap_mm",
+      "stem_keycap_datum_above_plate_mm",
+      "stem_top_above_plate_mm",
+      "total_height_above_plate_mm",
+      "travel_distance_mm",
+      "upper_housing_above_plate_mm"
+    ],
+    "curated_by": "Mage, a KS-33 in hand, 2026-10-07; the calipers beat the sheet, which was compiled, not scanned"
+  },
+  "sheet": {
+    "plate_to_pcb_gap_mm": 2.4,
+    "clearance_air_gap_mm": 1.2,
+    "housing_bottom_offset_below_plate_mm": 2.4,
+    "bezel_width_x_mm": 15.6,
+    "bezel_length_y_mm": 15.6,
+    "flange_thickness_mm": 1.2,
+    "total_height_above_plate_mm": 7.4,
+    "stem_keycap_datum_above_plate_mm": 4.8,
+    "upper_housing_above_plate_mm": 2.4,
+    "mounting_depth_below_plate_mm": 2.4,
+    "pin_penetration_center_post_mm": 2.8,
+    "pin_penetration_solder_pins_mm": 3.1,
+    "travel_distance_mm": 3.0,
+    "note": "the datasheet's figures as skemma held them (gateron_ks33_datasheet.md), kept for the record; the values above are Mage's calipers, 2026-10-07"
+  },
+  "part": {
+    "kind": "keySwitch",
+    "kindName": "Switch",
+    "categories": ["keySwitches"],
+    "id": "KS33",
+    "label": "Gateron KS-33 Low Profile 2.0 Switch",
+    "desc": "The KS-33 standard: a low profile switch with an MX cross stem on the 19.05 mm MX pitch.",
+    "model": "",
+    "modelFrame": "key",
+    "key": {
+      "standard": "KS33",
+      "placement": {
+        "originBelowPlateMm": 2.2,
+        "seatLiftMm": -2.2
+      },
+      "pitchMm": {
+        "x": 19.05,
+        "y": 19.05
+      },
+      "cutoutMm": {
+        "x": 14,
+        "y": 14
+      },
+      "flangeMm": {
+        "x": 15,
+        "y": 15,
+        "thickness": 1
+      },
+      "bodyMm": {
+        "x": 14,
+        "y": 14
+      },
+      "housingBottomBelowPlateMm": 2.5,
+      "housingBottomFeature": "centre-column",
+      "plateThicknessNominalMm": 1.2,
+      "datums": {
+        "plateToPcbGapMm": 2.5,
+        "clearanceAirGapMm": 1.3,
+        "pcbLiftMm": 2.5,
+        "upperHousingAbovePlateMm": 3,
+        "stemAtRestAbovePlateMm": 6,
+        "keycapDatumAbovePlateMm": 3,
+        "totalHeightAbovePcbMm": 8.5,
+        "handwireSocketTopMm": 0,
+        "pcbSocketTopMm": -2.5
+      },
+      "pinsBelowPcbMm": {
+        "centre": 3.5,
+        "solder": 3
+      },
+      "travel": {
+        "preMm": 1.7,
+        "totalMm": 2
+      },
+      "cap": {
+        "kind": "keycap",
+        "defaultProfile": "XDA"
+      },
+      "pinsForLed": "north",
+      "legend": true,
+      "finger": true,
+      "notes": {
+        "figures": "every figure is Mage's calipers on a KS-33 in hand about the plate top (the sheet's are in the sheet block above), except modelFigures, the model file's own",
+        "placement": "the model's flange underside stands at z +2.2 in the file, so it is seated 2.2 mm down; the model is used as it came",
+        "modelFigures": "the file's own figures about its origin (housing bottom at z 0.0, stem peak at z 8.6), which the load check reads in place of the calipers",
+        "cutoutMm": "the sheet's and the body's 14.0",
+        "travel": "the cap travels 2.0, not the stem's 3.0: fully pressed, the skirt lands on the flange top, 1.0 above the plate",
+        "upperHousingAbovePlateMm": "3.00, the housing top, where the XDA's skirt sits at rest",
+        "pinsForLed": "the model's pins are drawn for the north-LED socket",
+        "cap": "XDA: an MX cross stem"
+      }
+    }
+  }
+}

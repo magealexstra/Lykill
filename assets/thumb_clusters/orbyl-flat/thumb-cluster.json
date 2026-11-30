@@ -1,0 +1,25 @@
+{
+  "id": "orbyl-flat",
+  "builtIn": true,
+  "name": "Orbyl Flat",
+  "hands": {
+    "left": {
+      "primaryKeyId": "L_th_1",
+      "keys": [
+        {"keyId": "L_th_0", "position": [-9.621794, -22.449328, 0], "rotationDeg": -46.4, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Tab"},
+        {"keyId": "L_th_1", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Space"},
+        {"keyId": "L_th_2", "position": [-9.621794, 22.449328, 0], "rotationDeg": 46.4, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Bksp"},
+        {"keyId": "L_th_3", "position": [-32.514343, 30.96299, 0], "rotationDeg": 92.8, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Ctrl"}
+      ]
+    },
+    "right": {
+      "primaryKeyId": "R_th_1",
+      "keys": [
+        {"keyId": "R_th_0", "position": [9.621794, -22.449328, 0], "rotationDeg": 46.4, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Tab"},
+        {"keyId": "R_th_1", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Space"},
+        {"keyId": "R_th_2", "position": [9.621794, 22.449328, 0], "rotationDeg": -46.4, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Bksp"},
+        {"keyId": "R_th_3", "position": [32.514343, 30.96299, 0], "rotationDeg": -92.8, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Ctrl"}
+      ]
+    }
+  }
+}

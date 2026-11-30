@@ -1,0 +1,233 @@
+{
+  "name": "C14 power inlet",
+  "category": "connectors",
+  "sub_category": "c14_power_inlet",
+  "box": {
+    "clearanceMm": {
+      "sides": 2.0,
+      "face": 1.0,
+      "back": 2.0,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: the MCU box rule (the same for both variants), Below 0 (flush with the body's underside; raised on the Part Fit card); each variant's planMm is under variants"
+  },
+  "variants": {
+    "c14_power_inlet_plain": {
+      "box": {
+        "planMm": {
+          "min": [
+            -24.743,
+            -26.2
+          ],
+          "max": [
+            24.743,
+            1.75
+          ]
+        },
+        "source": "planMm: the plain inlet c14_panel_adapter_NV1.glb after the roll and the seat of 2026-10-24 (x across, z along, the connector end at high z), bounds x and z, trimesh 2026-10-24"
+      }
+    },
+    "c14_power_inlet_fused_switched": {
+      "box": {
+        "planMm": {
+          "min": [
+            -29.5,
+            -28.6
+          ],
+          "max": [
+            29.5,
+            8.311
+          ]
+        },
+        "source": "planMm: the fused switched inlet c14_fused_switched_panel_adapter_NV1.glb (the STL turned a quarter about x into the mount frame, x across, z along, the connector end at high z), bounds x and z, trimesh 2026-10-24"
+      }
+    }
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part: landing 2 mm off the parts seated before it, its sleeve cut round the keys 1 mm over its body's top, its arm blocks 1 mm short of the case's outer face; set per part on the Part fit card"
+  },
+  "part": {
+    "kind": "powerInlet",
+    "kindName": "Power inlet",
+    "categories": [
+      "power"
+    ],
+    "attach": "wall",
+    "landing": "back",
+    "modelFrame": "mount",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "in the faceplate a part that goes through a wall follows the faceplate's depth: its connector face at the plate's top, the plate holding its band over the plate's own thickness from that face down, the rest hanging below"
+    },
+    "variants": {
+      "c14_power_inlet_plain": {
+        "id": "c14_power_inlet_plain",
+        "label": "C14 power inlet",
+        "variantLabel": "Plain",
+        "desc": "A plain C14 mains inlet in its mount, its flange in the recess of the wall's outside face and its connector standing out of the case",
+        "model": "c14_panel_adapter_NV1.glb",
+        "thumb": "c14_panel_adapter_NV1.thumb.png",
+        "modelNote": "the GLB is the STL turned a quarter about x into the mount frame, (x, y, z) to (x, -z, y): x across, y up, z along, the connector standing out past the mount's face (high z), the pins behind it; no shift, 2026-10-24; BUG-446 (Mage's looks, 2026-10-24): the part's STL stood half a turn off its mount about the mount's axis (its chamfered corner in the recess's fillet) and proud of it, so the GLB is further turned half a turn about z through its own centre and pushed 4.9 mm into the mount, the wings' tops flush with the mount's face (z 0) as Mage designed and printed them; in the GLBs the wings' undersides then sit 1.9 mm inside the mount's recess floor (the mount model's floor reads 3.0 mm down, the wings 4.9 thick), hidden in the solid; Mage's word over the model read (the Architect)",
+        "mount": {
+          "file": "c14_panel_adapter_mount_NV2.glb",
+          "boxMm": {
+            "min": [
+              -27.0,
+              -13.0,
+              -8.0
+            ],
+            "max": [
+              27.0,
+              13.0,
+              0.0
+            ]
+          },
+          "boardSeatYMm": 0.0,
+          "faceEnd": "highZ",
+          "openings": [
+            {
+              "name": "inlet recess",
+              "shape": "rect",
+              "sizeMm": [
+                49.48,
+                22.1
+              ],
+              "centreMm": [
+                0.0,
+                0.0
+              ],
+              "frame": "the end face: x across, y up from the mount's seat (y 0); the flange pocket, 3.0 mm deep, with a 0.5 mm lead-in at the face (50.4 x 23.0 at the face itself)"
+            },
+            {
+              "name": "inlet window",
+              "shape": "rect",
+              "sizeMm": [
+                26.5,
+                18.5
+              ],
+              "centreMm": [
+                0.0,
+                0.0
+              ],
+              "frame": "the end face: x across, y up from the mount's seat (y 0); the window through the mount behind the recess, from 3.0 mm to 8.0 mm deep"
+            }
+          ],
+          "bodyBoxMm": {
+            "min": [
+              -27.0,
+              -13.0,
+              -8.0
+            ],
+            "max": [
+              27.0,
+              13.0,
+              0.0
+            ]
+          },
+          "bodyBoxNote": "the mount encloses the part on its seat: the keep-out is the mount box itself",
+          "arms": [],
+          "band": {
+            "widthMm": 54.0,
+            "heightMm": 26.0,
+            "depthMm": 8.0,
+            "centreMm": [
+              0.0,
+              0.0
+            ],
+            "faceZMm": 0.0,
+            "cornerMm": 0,
+            "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+            "source": "read off c14_panel_adapter_mount_NV2.glb (the exact conversion of c14_panel_adapter_mount_NV2.stl) 2026-10-24: the outer outline of the section just inside the end face, 54.0 x 26.0, unchanged in slices every 0.05 mm through the mount's whole 8.0 mm"
+          }
+        }
+      },
+      "c14_power_inlet_fused_switched": {
+        "id": "c14_power_inlet_fused_switched",
+        "label": "C14 fused switched power inlet",
+        "variantLabel": "Fused, switched",
+        "desc": "A C14 mains inlet with a fuse drawer and a rocker switch in its mount, its flange in the recess of the wall's outside face and its connector, fuse and switch standing out of the case",
+        "model": "c14_fused_switched_panel_adapter_NV1.glb",
+        "thumb": "c14_fused_switched_panel_adapter_NV1.thumb.png",
+        "modelNote": "the GLB is the STL turned a quarter about x into the mount frame, (x, y, z) to (x, -z, y): x across, y up, z along, the connector standing out past the mount's face (high z), the pins behind it; no shift, 2026-10-24",
+        "mount": {
+          "file": "c14_fused_switched_panel_mount_NV1.glb",
+          "boxMm": {
+            "min": [
+              -31.5,
+              -26.383,
+              -6.0
+            ],
+            "max": [
+              31.5,
+              26.383,
+              2.8
+            ]
+          },
+          "boardSeatYMm": 0.0,
+          "faceEnd": "highZ",
+          "openings": [
+            {
+              "name": "inlet recess",
+              "shape": "rect",
+              "sizeMm": [
+                60.0,
+                49.76
+              ],
+              "centreMm": [
+                0.0,
+                0.0
+              ],
+              "frame": "the end face: x across, y up from the mount's seat (y 0); the flange pocket, 2.8 mm deep, carrying the connector, the fuse drawer and the rocker through it as one window"
+            },
+            {
+              "name": "inlet window",
+              "shape": "rect",
+              "sizeMm": [
+                48.0,
+                28.3
+              ],
+              "centreMm": [
+                0.0,
+                0.0
+              ],
+              "frame": "the end face: x across, y up from the mount's seat (y 0); the window through the mount behind the recess, from 2.8 mm to 8.8 mm deep"
+            }
+          ],
+          "bodyBoxMm": {
+            "min": [
+              -31.5,
+              -26.383,
+              -6.0
+            ],
+            "max": [
+              31.5,
+              26.383,
+              2.8
+            ]
+          },
+          "bodyBoxNote": "the mount encloses the part on its seat: the keep-out is the mount box itself",
+          "arms": [],
+          "band": {
+            "widthMm": 63.0,
+            "heightMm": 52.765,
+            "depthMm": 8.8,
+            "centreMm": [
+              0.0,
+              0.0
+            ],
+            "faceZMm": 2.8,
+            "cornerMm": 0,
+            "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+            "source": "read off c14_fused_switched_panel_mount_NV1.glb (the exact conversion of c14_fused_switched_panel_mount_NV1.stl) 2026-10-24: the outer outline of the section just inside the end face, 63.0 x 52.765, unchanged in slices every 0.05 mm through the mount's whole 8.8 mm"
+          }
+        }
+      }
+    }
+  }
+}

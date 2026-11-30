@@ -1,0 +1,43 @@
+{
+  "category": "sockets",
+  "sub_category": "mx",
+  "part": {
+    "kind": "keySocket",
+    "kindName": "Key socket",
+    "id": "mx_inset_all",
+    "label": "MX Inset All",
+    "desc": "The MX inset socket for switches whose shoulder lip is the same size all the way round, for hand-wired and PCB boards: 18 x 18 x 5 mm, the switch inset: its 1 mm shoulder in the 1 mm recess, the shoulder's top level with the socket's top face",
+    "model": "socket-mx_inset_all.glb",
+    "modelFrame": "socket",
+    "socket": {
+      "sublabel": "Inset socket, shoulder lip even all round",
+      "takes": [
+        "MX"
+      ],
+      "pcbOnly": false,
+      "handWiredOnly": false,
+      "clearanceMm": 5,
+      "modelHeightMm": 5,
+      "seatAboveMm": -1,
+      "band": [
+        {
+          "path": "assets/peripherals/sockets/mx/mx_inset_all/socket-mx_inset_all.glb",
+          "widthXMm": 18,
+          "lengthYMm": 18,
+          "centreXMm": 0,
+          "centreYMm": 0,
+          "bandBottomZMm": -5,
+          "bandTopZMm": 0,
+          "heightMm": 5,
+          "datumShiftMm": 0,
+          "aboveMm": 0,
+          "belowMm": 0,
+          "solids": 1,
+          "sha256": "09986b37e16b5e09943f987c9291d31c75b2204962f5d73eecc47fdcdb67e3bf",
+          "measured": "2026-11-08"
+        }
+      ],
+      "bandNote": "written by `npm run sockets:measure -- --bands`; never by hand"
+    }
+  }
+}

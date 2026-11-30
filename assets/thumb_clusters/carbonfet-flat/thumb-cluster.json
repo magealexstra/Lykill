@@ -1,0 +1,29 @@
+{
+  "id": "carbonfet-flat",
+  "builtIn": true,
+  "name": "Carbonfet Flat",
+  "hands": {
+    "left": {
+      "primaryKeyId": "L_th_2",
+      "keys": [
+        {"keyId": "L_th_0", "position": [-2.4375, -19.5, 0], "rotationDeg": 90, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Ctrl"},
+        {"keyId": "L_th_1", "position": [17.0625, -19.5, 0], "rotationDeg": 90, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Alt"},
+        {"keyId": "L_th_2", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Space"},
+        {"keyId": "L_th_3", "position": [24.375, 0, 0], "rotationDeg": 90, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Bksp"},
+        {"keyId": "L_th_4", "position": [2.4375, 19.5, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Tab"},
+        {"keyId": "L_th_5", "position": [26.8125, 19.5, 0], "rotationDeg": 90, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Gui"}
+      ]
+    },
+    "right": {
+      "primaryKeyId": "R_th_2",
+      "keys": [
+        {"keyId": "R_th_0", "position": [2.4375, -19.5, 0], "rotationDeg": -90, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Ctrl"},
+        {"keyId": "R_th_1", "position": [-17.0625, -19.5, 0], "rotationDeg": -90, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Alt"},
+        {"keyId": "R_th_2", "position": [0, 0, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Space"},
+        {"keyId": "R_th_3", "position": [-24.375, 0, 0], "rotationDeg": -90, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Bksp"},
+        {"keyId": "R_th_4", "position": [-2.4375, 19.5, 0], "rotationDeg": 0, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Tab"},
+        {"keyId": "R_th_5", "position": [-26.8125, 19.5, 0], "rotationDeg": -90, "tiltXDeg": 0, "tiltYDeg": 0, "unitWidth": 1, "unitHeight": 1, "legend": "Gui"}
+      ]
+    }
+  }
+}

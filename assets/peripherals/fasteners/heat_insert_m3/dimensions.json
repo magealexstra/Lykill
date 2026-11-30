@@ -1,0 +1,90 @@
+{
+  "name": "Heat insert M3",
+  "category": "fasteners",
+  "cad_model": "G_heat_insert_m3.stl",
+  "box": {
+    "clearanceMm": {
+      "sides": 0.4,
+      "face": 0.4,
+      "back": 0.4,
+      "below": 0.0,
+      "over": 0.0
+    },
+    "source": "clearanceMm: 0.4 mm round the insert's body on its sides, face and back (the printed-part tolerance, Mage's figure; also the room Align leaves a part, so an aligned part is never inside its own keep-out); nothing below it or over it, the real body"
+  },
+  "wall": {
+    "fitMm": {
+      "landing": 2.0,
+      "keepOutOver": 1.0,
+      "blockOuterMargin": 1.0
+    },
+    "source": "the wall rule's own figures for a part on a wall, the starting figures every wall part takes, not measured off this part; an insert is set in the faceplate"
+  },
+  "part": {
+    "kind": "heatInsert",
+    "kindName": "Heat insert",
+    "categories": [
+      "fasteners"
+    ],
+    "id": "heat_insert_m3",
+    "label": "Heat insert M3",
+    "desc": "An M3 heat-set insert hole: the case cuts a round blind hole, the size of the M3 insert bore on the Export tab's hardware tolerance, as deep as the Export tab's M3 Insert Length (3.0, 4.0 or 5.0 mm) and a 1.0 mm melt chamber more, from the face the part is set on; the insert itself is not drawn. A standoff, a cover or a screw threads into it where the case cuts no hole for one",
+    "model": "",
+    "thumb": "G_heat_insert_m3.thumb.png",
+    "modelFrame": "mount",
+    "modelNote": "the STL is drawn with its top face on y 0 and its body toward -y, a plain cylinder with the knurl left off; the GLB is the STL turned a quarter about x into the mount frame, (x, y, z) to (x, -z, y), by the repo converter: the top face at z 0 (high z), the body behind it to z -5.0; the model is not drawn (the insert is a hole the case cuts, not a body) and its length is no cut depth: the hole's depth is the Export tab's M3 Insert Length",
+    "insert": {
+      "screw": "M3"
+    },
+    "attach": "plate",
+    "mounting": {
+      "rule": "plateThickness",
+      "note": "the bore is cut from the face the part is set on, round and the size the fastener card gives the insert, never the box, as deep as the Export tab's M3 Insert Length and the melt chamber; a bore deeper than the material opens through it"
+    },
+    "landing": "back",
+    "mount": {
+      "file": "G_heat_insert_m3.glb",
+      "boxMm": {
+        "min": [
+          -2.1,
+          -2.1,
+          -5.0
+        ],
+        "max": [
+          2.1,
+          2.1,
+          0.0
+        ]
+      },
+      "boardSeatYMm": 0.0,
+      "faceEnd": "highZ",
+      "bodyBoxMm": {
+        "min": [
+          -2.1,
+          -2.1,
+          -5.0
+        ],
+        "max": [
+          2.1,
+          2.1,
+          0.0
+        ]
+      },
+      "bodyBoxNote": "the keep-out is a box of the bore across and the longest M3 insert (5.0 mm) deep behind the face; it is no cut depth (the hole's depth is the Export tab's M3 Insert Length)",
+      "arms": [],
+      "band": {
+        "widthMm": 4.2,
+        "heightMm": 4.2,
+        "depthMm": 5.0,
+        "centreMm": [
+          0.0,
+          0.0
+        ],
+        "faceZMm": 0.0,
+        "cornerMm": 2.1,
+        "frame": "the mount frame: width along x, height along y, the face at faceZMm; depth along the mount from the face",
+        "source": "the fastener card's M3 insert (SCREW_HARDWARE_SPECS in data/hardwareCatalog.ts): the pilot bore 4.2 mm across; the band is the bore and its corner is half its width, a circle, its depth the longest M3 insert (5.0 mm) and no cut depth (the hole is cut to the Export tab's M3 Insert Length over a 1.0 mm melt chamber). The plate cuts the bore at the card's figure plus the Export tab's tolerance, so this band is the nominal one"
+      }
+    }
+  }
+}
